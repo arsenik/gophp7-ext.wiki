@@ -12,21 +12,21 @@ This page holds everything we know about every extension we know about.  Instruc
 | COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  |  |  | yes |  |  |  |
 | Curl | [php.net](http://php.net/manual/en/book.curl.php) |  |  |  | yes |  |  |  |
-| Date/Time | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes | [php.net](http://php.net/manual/en/book.datetime.php) |  |  |
+| Date/Time | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes |  |  |  |
 | DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
 | DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
 | Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) |  |  |  | yes |  |  |  |
-| ereg |  |  |  |  | yes |  |  |  |
-| exif |  |  |  |  | yes |  |  |  |
-| fileinfo |  |  |  |  | yes |  |  |  |
-| filter |  |  |  |  | yes |  |  |  |
-| ftp |  |  |  |  | yes |  |  |  |
-| gd |  |  |  |  | yes |  |  |  |
-| gettext |  |  |  |  | yes |  |  |  |
-| gmp |  |  |  |  | yes |  |  |  |
-| hash |  |  |  |  | yes |  |  |  |
-| iconv |  |  |  |  | yes |  |  |  |
-| imap |  |  |  |  | yes |  |  |  |
+| POSIX Regex | [php.net](http://php.net/manual/en/book.regex.php) |  |  |  | yes |  |  |  |
+| Exif | [php.net](http://php.net/manual/en/extensions.membership.php) |  |  |  | yes |  |  |  |
+| File Information | [php.net](http://php.net/manual/en/book.fileinfo.php) |  |  |  | yes |  |  |  |
+| Filter | [php.net](http://php.net/manual/en/book.filter.php) |  |  |  | yes |  |  |  |
+| FTP | [php.net](http://php.net/manual/en/book.ftp.php) |  |  |  | yes |  |  |  |
+| GD | [homepage](http://www.boutell.com/gd/), [php.net](http://php.net/manual/en/book.image.php) |  |  |  | yes |  |  |  |
+| Gettext | [php.net](http://php.net/manual/en/book.gettext.php) |  |  |  | yes |  |  |  |
+| GMP | [homepage](https://gmplib.org/), [php.net](http://php.net/manual/en/book.gmp.php) |  |  |  | yes |  |  |  |
+| HASH | [php.net](http://php.net/manual/en/book.hash.php) |  |  |  | yes |  |  |  |
+| iconv | [php.net](http://php.net/manual/en/book.iconv.php) |  |  |  | yes |  |  |  |
+| IMAP | [php.net](http://php.net/manual/en/book.imap.php) |  |  |  | yes |  |  |  |
 | interbase |  |  |  |  | yes |  |  |  |
 | intl |  |  |  |  | yes |  |  |  |
 | json |  |  |  |  | yes |  |  |  |
