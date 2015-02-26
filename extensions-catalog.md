@@ -11,8 +11,8 @@ This page holds everything we know about every extension we know about.  Instruc
 | Calendar | [php.net](http://php.net/manual/en/book.calendar.php) |  |  |  | yes |  |  |  |
 | COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  |  |  | yes |  |  |  |
-| Curl | [php.net](http://php.net/manual/en/book.curl.php) |  |  |  | yes |  |  |  |
-| Date/Time | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes |  |  |  |
+| Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  |  |  | yes |  |  |  |
+| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes |  |  |  |
 | DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
 | DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
 | Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) |  |  |  | yes |  |  |  |
