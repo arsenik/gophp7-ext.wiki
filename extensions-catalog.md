@@ -4,8 +4,84 @@ This page holds everything we know about every extension we know about.  Instruc
 
 ## Core Extensions
 
-| Homepage/location | Has maintainers | Has tests | Has docs | Works on PHP5 | Works on PHP7 | Is good on PHP 7 | Details |
-|----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|
+| Name | Homepage/location | Has maintainers | Has tests | Has docs | Works on PHP5 | Works on PHP7 | Is good on PHP 7 | Details |
+|----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
+| bcmath |  |  |  |  | yes |  |  |  |
+| bz2 |  |  |  |  | yes |  |  |  |
+| calendar |  |  |  |  | yes |  |  |  |
+| com_dotnet |  |  |  |  | yes |  |  |  |
+| ctype |  |  |  |  | yes |  |  |  |
+| curl |  |  |  |  | yes |  |  |  |
+| date |  |  |  |  | yes |  |  |  |
+| dba |  |  |  |  | yes |  |  |  |
+| dom |  |  |  |  | yes |  |  |  |
+| enchant |  |  |  |  | yes |  |  |  |
+| ereg |  |  |  |  | yes |  |  |  |
+| exif |  |  |  |  | yes |  |  |  |
+| fileinfo |  |  |  |  | yes |  |  |  |
+| filter |  |  |  |  | yes |  |  |  |
+| ftp |  |  |  |  | yes |  |  |  |
+| gd |  |  |  |  | yes |  |  |  |
+| gettext |  |  |  |  | yes |  |  |  |
+| gmp |  |  |  |  | yes |  |  |  |
+| hash |  |  |  |  | yes |  |  |  |
+| iconv |  |  |  |  | yes |  |  |  |
+| imap |  |  |  |  | yes |  |  |  |
+| interbase |  |  |  |  | yes |  |  |  |
+| intl |  |  |  |  | yes |  |  |  |
+| json |  |  |  |  | yes |  |  |  |
+| ldap |  |  |  |  | yes |  |  |  |
+| libxml |  |  |  |  | yes |  |  |  |
+| mbstring |  |  |  |  | yes |  |  |  |
+| mcrypt |  |  |  |  | yes |  |  |  |
+| mysql |  |  |  |  | yes |  |  |  |
+| mysqli |  |  |  |  | yes |  |  |  |
+| mysqlnd |  |  |  |  | yes |  |  |  |
+| oci8 |  |  |  |  | yes |  |  |  |
+| odbc |  |  |  |  | yes |  |  |  |
+| opcache |  |  |  |  | yes |  |  |  |
+| openssl |  |  |  |  | yes |  |  |  |
+| pcntl |  |  |  |  | yes |  |  |  |
+| pcre |  |  |  |  | yes |  |  |  |
+| pdo |  |  |  |  | yes |  |  |  |
+| pdo_dblib |  |  |  |  | yes |  |  |  |
+| pdo_firebird |  |  |  |  | yes |  |  |  |
+| pdo_mysql |  |  |  |  | yes |  |  |  |
+| pdo_oci |  |  |  |  | yes |  |  |  |
+| pdo_odbc |  |  |  |  | yes |  |  |  |
+| pdo_pgsql |  |  |  |  | yes |  |  |  |
+| pdo_sqlite |  |  |  |  | yes |  |  |  |
+| pgsql |  |  |  |  | yes |  |  |  |
+| phar |  |  |  |  | yes |  |  |  |
+| posix |  |  |  |  | yes |  |  |  |
+| pspell |  |  |  |  | yes |  |  |  |
+| readline |  |  |  |  | yes |  |  |  |
+| recode |  |  |  |  | yes |  |  |  |
+| reflection |  |  |  |  | yes |  |  |  |
+| session |  |  |  |  | yes |  |  |  |
+| shmop |  |  |  |  | yes |  |  |  |
+| simplexml |  |  |  |  | yes |  |  |  |
+| skeleton |  |  |  |  | yes |  |  |  |
+| snmp |  |  |  |  | yes |  |  |  |
+| soap |  |  |  |  | yes |  |  |  |
+| sockets |  |  |  |  | yes |  |  |  |
+| spl |  |  |  |  | yes |  |  |  |
+| sqlite3 |  |  |  |  | yes |  |  |  |
+| standard |  |  |  |  | yes |  |  |  |
+| sysvmsg |  |  |  |  | yes |  |  |  |
+| sysvsem |  |  |  |  | yes |  |  |  |
+| sysvshm |  |  |  |  | yes |  |  |  |
+| tidy |  |  |  |  | yes |  |  |  |
+| tokenizer |  |  |  |  | yes |  |  |  |
+| wddx |  |  |  |  | yes |  |  |  |
+| xml |  |  |  |  | yes |  |  |  |
+| xmlreader |  |  |  |  | yes |  |  |  |
+| xmlrpc |  |  |  |  | yes |  |  |  |
+| xmlwriter |  |  |  |  | yes |  |  |  |
+| xsl |  |  |  |  | yes |  |  |  |
+| zip |  |  |  |  | yes |  |  |  |
+| zlib |  |  |  |  | yes |  |  |  |
+
 
 # Pecl Extensions from PHP.net
 
