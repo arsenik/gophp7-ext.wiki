@@ -6,16 +6,16 @@ This page holds everything we know about every extension we know about.  Instruc
 
 | Name | Homepage/location | Has maintainers | Has tests | Has docs | Works on PHP5 | Works on PHP7 | Is good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| bcmath |  |  |  |  | yes |  |  |  |
-| bz2 |  |  |  |  | yes |  |  |  |
-| calendar |  |  |  |  | yes |  |  |  |
-| com_dotnet |  |  |  |  | yes |  |  |  |
-| ctype |  |  |  |  | yes |  |  |  |
-| curl |  |  |  |  | yes |  |  |  |
-| date |  |  |  |  | yes |  |  |  |
-| dba |  |  |  |  | yes |  |  |  |
-| dom |  |  |  |  | yes |  |  |  |
-| enchant |  |  |  |  | yes |  |  |  |
+| BC Math | [php.net](http://php.net/manual/en/book.bc.php) |  |  |  | yes |  |  |  |
+| Bzip2 | [homepage](http://www.bzip.org/), [php.net](http://php.net/manual/en/book.bzip2.php) |  |  |  | yes |  |  |  |
+| Calendar | [php.net](http://php.net/manual/en/book.calendar.php) |  |  |  | yes |  |  |  |
+| COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
+| Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  |  |  | yes |  |  |  |
+| Curl | [php.net](http://php.net/manual/en/book.curl.php) |  |  |  | yes |  |  |  |
+| Date/Time | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes | [php.net](http://php.net/manual/en/book.datetime.php) |  |  |
+| DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
+| DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
+| Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) |  |  |  | yes |  |  |  |
 | ereg |  |  |  |  | yes |  |  |  |
 | exif |  |  |  |  | yes |  |  |  |
 | fileinfo |  |  |  |  | yes |  |  |  |
