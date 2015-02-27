@@ -51,22 +51,22 @@ This page holds everything we know about every extension we know about.  Instruc
 | pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
 | pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) |  |  |  | yes |  |  |  |
 | pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  |  |  | yes |  |  |  |
-| pgsql |  |  |  |  | yes |  |  |  |
-| phar |  |  |  |  | yes |  |  |  |
-| posix |  |  |  |  | yes |  |  |  |
-| pspell |  |  |  |  | yes |  |  |  |
-| readline |  |  |  |  | yes |  |  |  |
-| recode |  |  |  |  | yes |  |  |  |
-| reflection |  |  |  |  | yes |  |  |  |
-| session |  |  |  |  | yes |  |  |  |
-| shmop |  |  |  |  | yes |  |  |  |
-| simplexml |  |  |  |  | yes |  |  |  |
+| pgsql | [php.net](http://php.net/manual/en/ref.pgsql.php) |  |  |  | yes |  |  |  |
+| phar | [php.net](http://php.net/manual/en/book.phar.php) |  |  |  | yes |  |  |  |
+| posix | [php.net](http://php.net/manual/en/book.posix.php) |  |  |  | yes |  |  |  |
+| pspell | [php.net](http://php.net/manual/en/book.pspell.php) |  |  |  | yes |  |  |  |
+| readline | [php.net](http://php.net/manual/en/book.readline.php) |  |  |  | yes |  |  |  |
+| recode | [php.net](http://php.net/manual/en/book.recode.php) |  |  |  | yes |  |  |  |
+| reflection | [php.net](http://php.net/manual/en/book.reflection.php) |  |  |  | yes |  |  |  |
+| session | [php.net](http://php.net/manual/en/book.session.php) |  |  |  | yes |  |  |  |
+| shmop | [php.net](http://php.net/manual/en/book.shmop.php) |  |  |  | yes |  |  | Shared memory |
+| simplexml | [php.net](http://php.net/manual/en/book.simplexml.php) |  |  |  | yes |  |  |  |
 | skeleton |  |  |  |  | yes |  |  |  |
-| snmp |  |  |  |  | yes |  |  |  |
-| soap |  |  |  |  | yes |  |  |  |
-| sockets |  |  |  |  | yes |  |  |  |
-| spl |  |  |  |  | yes |  |  |  |
-| sqlite3 |  |  |  |  | yes |  |  |  |
+| snmp | [php.net](http://php.net/manual/en/book.snmp.php) |  |  |  | yes |  |  |  |
+| soap | [php.net](http://php.net/manual/en/book.soap.php) |  |  |  | yes |  |  |  |
+| sockets | [php.net](http://php.net/manual/en/book.sockets.php) |  |  |  | yes |  |  |  |
+| spl | [php.net](http://php.net/manual/en/book.spl.php) |  |  |  | yes |  |  |  |
+| sqlite3 | [php.net](http://php.net/manual/en/book.sqlite3.php) |  |  |  | yes |  |  |  |
 | standard |  |  |  |  | yes |  |  |  |
 | sysvmsg |  |  |  |  | yes |  |  |  |
 | sysvsem |  |  |  |  | yes |  |  |  |
