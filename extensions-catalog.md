@@ -85,6 +85,11 @@ This page holds everything we know about every extension we know about.  Instruc
 
 # Pecl Extensions from PHP.net
 
+| Name | Homepage/location | Has maintainers | Has tests | Has docs | Works on PHP5 | Works on PHP7 | Is good on PHP 7 | Details |
+|----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
+| pecl_http | [pecl.php.net](http://pecl.php.net/package/pecl_http) |  | yes | yes | yes | no |  | Depends on [[raphf|ext-raphf]] and [[propro|ext-propro]]|
+| propro | [pecl.php.net](http://pecl.php.net/package/propro) |  | yes | yes | yes | no |  | [[Build fails|ext-propro]] |
+| raphf | [pecl.php.net](http://pecl.php.net/package/raphf) |  | yes | yes | yes | no |  | [[Build fails|ext-raphf]] |
 
 # Pecl Extensions from other places
 
