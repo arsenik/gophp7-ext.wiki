@@ -27,7 +27,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | HASH | [php.net](http://php.net/manual/en/book.hash.php) |  |  |  | yes |  |  |  |
 | iconv | [php.net](http://php.net/manual/en/book.iconv.php) |  |  |  | yes |  |  |  |
 | IMAP | [php.net](http://php.net/manual/en/book.imap.php) |  |  |  | yes |  |  |  |
-| interbase |  |  |  |  | yes |  |  |  |
+| interbase | [php.net](http://php.net/manual/en/intro.ibase.php) |  |  |  | yes |  |  |  |
 | intl |  |  |  |  | yes |  |  |  |
 | json |  |  |  |  | yes |  |  |  |
 | ldap |  |  |  |  | yes |  |  |  |
