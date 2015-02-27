@@ -71,16 +71,16 @@ This page holds everything we know about every extension we know about.  Instruc
 | sysvmsg |  |  |  |  | yes |  |  |  |
 | sysvsem |  |  |  |  | yes |  |  |  |
 | sysvshm |  |  |  |  | yes |  |  |  |
-| tidy |  |  |  |  | yes |  |  |  |
-| tokenizer |  |  |  |  | yes |  |  |  |
-| wddx |  |  |  |  | yes |  |  |  |
-| xml |  |  |  |  | yes |  |  |  |
-| xmlreader |  |  |  |  | yes |  |  |  |
-| xmlrpc |  |  |  |  | yes |  |  |  |
-| xmlwriter |  |  |  |  | yes |  |  |  |
-| xsl |  |  |  |  | yes |  |  |  |
-| zip |  |  |  |  | yes |  |  |  |
-| zlib |  |  |  |  | yes |  |  |  |
+| tidy | [php.net](http://php.net/manual/en/book.tidy.php) |  |  |  | yes |  |  |  |
+| tokenizer | [php.net](http://php.net/manual/en/book.tokenizer.php) |  |  |  | yes |  |  |  |
+| wddx | [php.net](http://php.net/manual/en/book.wddx.php) |  |  |  | yes |  |  |  |
+| xml | [php.net](http://php.net/manual/en/book.xml.php) |  |  |  | yes |  |  |  |
+| xmlreader | [php.net](http://php.net/manual/en/book.xmlreader.php) |  |  |  | yes |  |  |  |
+| xmlrpc | [php.net](http://php.net/manual/en/book.xmlrpc.php) |  |  |  | yes |  |  |  |
+| xmlwriter | [php.net](http://php.net/manual/en/book.xmlwriter.php) |  |  |  | yes |  |  |  |
+| xsl | [php.net](http://php.net/manual/en/book.xsl.php) |  |  |  | yes |  |  |  |
+| zip | [php.net](http://php.net/manual/en/book.zip.php) |  |  |  | yes |  |  |  |
+| zlib | [php.net](http://php.net/manual/en/book.zlib.php) |  |  |  | yes |  |  |  |
 
 
 # Pecl Extensions from PHP.net
