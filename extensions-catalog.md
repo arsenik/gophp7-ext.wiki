@@ -28,14 +28,14 @@ This page holds everything we know about every extension we know about.  Instruc
 | iconv | [php.net](http://php.net/manual/en/book.iconv.php) |  |  |  | yes |  |  |  |
 | IMAP | [php.net](http://php.net/manual/en/book.imap.php) |  |  |  | yes |  |  |  |
 | interbase | [php.net](http://php.net/manual/en/intro.ibase.php) |  |  |  | yes |  |  | Appears active [on github](https://github.com/php/php-src/commits/master/ext/interbase)  |
-| intl |  |  |  |  | yes |  |  |  |
-| json |  |  |  |  | yes |  |  |  |
-| ldap |  |  |  |  | yes |  |  |  |
-| libxml |  |  |  |  | yes |  |  |  |
-| mbstring |  |  |  |  | yes |  |  |  |
-| mcrypt |  |  |  |  | yes |  |  |  |
-| mysql |  |  |  |  | yes |  |  |  |
-| mysqli |  |  |  |  | yes |  |  |  |
+| intl | [php.net](http://php.net/manual/en/book.intl.php) |  |  |  | yes |  |  |  |
+| json | [php.net](http://php.net/manual/en/book.json.php)  |  |  |  | yes |  |  |  |
+| ldap | [php.net](http://php.net/manual/en/book.ldap.php) |  |  |  | yes |  |  |  |
+| libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  |  |  | yes |  |  |  |
+| mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  |  |  | yes |  |  |  |
+| mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  |  |  | yes |  |  |  |
+| mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
+| mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  |  |  | yes |  |  |  |
 | mysqlnd |  |  |  |  | yes |  |  |  |
 | oci8 |  |  |  |  | yes |  |  |  |
 | odbc |  |  |  |  | yes |  |  |  |
