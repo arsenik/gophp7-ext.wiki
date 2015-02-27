@@ -36,21 +36,21 @@ This page holds everything we know about every extension we know about.  Instruc
 | mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  |  |  | yes |  |  |  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
 | mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  |  |  | yes |  |  |  |
-| mysqlnd |  |  |  |  | yes |  |  |  |
-| oci8 |  |  |  |  | yes |  |  |  |
-| odbc |  |  |  |  | yes |  |  |  |
-| opcache |  |  |  |  | yes |  |  |  |
-| openssl |  |  |  |  | yes |  |  |  |
-| pcntl |  |  |  |  | yes |  |  |  |
-| pcre |  |  |  |  | yes |  |  |  |
-| pdo |  |  |  |  | yes |  |  |  |
+| mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  |  |  | yes |  |  |  |
+| oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
+| odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
+| opcache | [php.net](http://php.net/manual/en/book.opcache.php) |  |  |  | yes |  |  |  |
+| openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  |  |  | yes |  |  |  |
+| pcntl | [php.net](http://php.net/manual/en/book.pcntl.php) |  |  |  | yes |  |  |  |
+| pcre | [php.net](http://php.net/manual/en/book.pcre.php)  |  |  |  | yes |  |  |  |
+| pdo | [php.net](http://php.net/manual/en/book.pdo.php) |  |  |  | yes |  |  |  |
 | pdo_dblib |  |  |  |  | yes |  |  |  |
-| pdo_firebird |  |  |  |  | yes |  |  |  |
-| pdo_mysql |  |  |  |  | yes |  |  |  |
-| pdo_oci |  |  |  |  | yes |  |  |  |
-| pdo_odbc |  |  |  |  | yes |  |  |  |
-| pdo_pgsql |  |  |  |  | yes |  |  |  |
-| pdo_sqlite |  |  |  |  | yes |  |  |  |
+| pdo_firebird | [php.net](http://php.net/manual/en/ref.pdo-firebird.php) |  |  |  | yes |  |  |  |
+| pdo_mysql | [php.net](http://php.net/manual/en/ref.pdo-mysql.php) |  |  |  | yes |  |  |  |
+| pdo_oci | [php.net](http://php.net/manual/en/ref.pdo-oci.php) |  |  |  | yes |  |  | Experimental |
+| pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
+| pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) |  |  |  | yes |  |  |  |
+| pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  |  |  | yes |  |  |  |
 | pgsql |  |  |  |  | yes |  |  |  |
 | phar |  |  |  |  | yes |  |  |  |
 | posix |  |  |  |  | yes |  |  |  |
