@@ -8,7 +8,7 @@ This page holds everything we know about every extension we know about.  Instruc
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | BC Math | [php.net](http://php.net/manual/en/book.bc.php) |  | yes | yes | yes |  |  |  |
 | Bzip2 | [homepage](http://www.bzip.org/), [php.net](http://php.net/manual/en/book.bzip2.php) |  |  |  | yes |  |  |  |
-| Calendar | [php.net](http://php.net/manual/en/book.calendar.php) |  |  |  | yes |  |  |  |
+| Calendar | [php.net](http://php.net/manual/en/book.calendar.php) |  |  | | yes | [think so](../ext-calendar)  |  |  |
 | COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  |  |  | yes |  |  |  |
 | Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  |  |  | yes |  |  |  |
