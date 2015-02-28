@@ -85,11 +85,11 @@ This page holds everything we know about every extension we know about.  Instruc
 
 # Pecl Extensions from PHP.net
 
-| Name | Homepage/location | Has maintainers | Has tests | Has docs | Works on PHP5 | Builds on PHP7 | Is good on PHP 7 | Details |
+| Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| [[pecl_http|ext-pecl_http]] | [pecl.php.net](http://pecl.php.net/package/pecl_http) |  | yes | yes | yes | no |  | Build fails. Use the `phpng` branch. |
-| [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) |  | yes | yes | yes | yes |  | Use the `phpng` branch |
-| [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) |  | yes | yes | yes | yes |  | Use the `phpng` branch |
+| [[pecl_http|ext-pecl_http]] | [pecl.php.net](http://pecl.php.net/package/pecl_http) | yes | yes | yes | yes | no |  | Build fails. Use the `phpng` branch. |
+| [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
+| [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 
 # Pecl Extensions from other places
 
