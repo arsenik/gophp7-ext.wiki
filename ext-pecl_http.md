@@ -29,11 +29,11 @@ Exts tested     :   59
 Number of tests :  177               173
 Tests skipped   :    4 (  2.3%) --------
 Tests warned    :    0 (  0.0%) (  0.0%)
-Tests failed    :   19 ( 10.7%) ( 11.0%)
+Tests failed    :   23 ( 13.0%) ( 13.3%)
 Expected fail   :    1 (  0.6%) (  0.6%)
-Tests passed    :  153 ( 86.4%) ( 88.4%)
+Tests passed    :  149 ( 84.2%) ( 86.1%)
 ---------------------------------------------------------------------
-Time taken      :  592 seconds
+Time taken      :  897 seconds
 =====================================================================
 
 =====================================================================
@@ -55,11 +55,15 @@ client static cookies [tests/client009.phpt]
 client upload [tests/client010.phpt]
 client history [tests/client011.phpt]
 client ssl [tests/client012.phpt]
+client observers [tests/client013.phpt]
+http client event base [tests/client015.phpt]
 client once & wait with events [tests/client016.phpt]
 client request gzip [tests/client017.phpt]
 client pipelining [tests/client018.phpt]
 client proxy - send proxy headers for a proxy request [tests/client019.phpt]
 client proxy - don't send proxy headers for a standard request [tests/client020.phpt]
+client cookies [tests/client021.phpt]
+client seek [tests/client025.phpt]
 client response cookie [tests/clientresponse001.phpt]
 client response cookies [tests/clientresponse002.phpt]
 client response transfer info [tests/clientresponse003.phpt]
