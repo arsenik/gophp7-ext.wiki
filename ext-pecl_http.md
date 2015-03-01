@@ -4,14 +4,65 @@ Use the `phpng` branch.
 
 - [Michael Wallner](http://pecl.php.net/user/mike)
 
-### Module load failure
+### Tests fail
 ```
-$ php --version
-PHP Warning:  PHP Startup: Unable to load dynamic library '/usr/local/php70-debug/lib/php/extensions/debug-non-zts-20141001/http.so' - /usr/local/php70-debug/lib/php/extensions/debug-non-zts-20141001/http.so: undefined symbol: php_persistent_handle_abandon in Unknown on line 0
+$ TEST_PHP_EXECUTABLE=`which php` php run-tests.php
 
-Warning: PHP Startup: Unable to load dynamic library '/usr/local/php70-debug/lib/php/extensions/debug-non-zts-20141001/http.so' - /usr/local/php70-debug/lib/php/extensions/debug-non-zts-20141001/http.so: undefined symbol: php_persistent_handle_abandon in Unknown on line 0
-PHP 7.0.0-dev (cli) (built: Feb 28 2015 20:36:56) (DEBUG)
-Copyright (c) 1997-2015 The PHP Group
-Zend Engine v3.0.0-dev, Copyright (c) 1998-2015 Zend Technologies
-    with Zend OPcache v7.0.4-dev, Copyright (c) 1999-2015, by Zend Technologies
+=====================================================================
+PHP         : /usr/local/bin/php
+PHP_SAPI    : cli
+PHP_VERSION : 7.0.0-dev
+ZEND_VERSION: 3.0.0-dev
+PHP_OS      : Linux - Linux php7dev 3.2.0-4-amd64 #1 SMP Debian 3.2.65-1+deb7u2 x86_64
+INI actual  : /etc/php7/php-cli.ini
+More .INIs  :
+CWD         : /home/vagrant/src/pecl_http
+Extra dirs  :
+VALGRIND    : Not used
+=====================================================================
+TEST RESULT SUMMARY
+---------------------------------------------------------------------
+Exts skipped    :    0
+Exts tested     :   59
+---------------------------------------------------------------------
+
+Number of tests :  177               173
+Tests skipped   :    4 (  2.3%) --------
+Tests warned    :    0 (  0.0%) (  0.0%)
+Tests failed    :   19 ( 10.7%) ( 11.0%)
+Expected fail   :    1 (  0.6%) (  0.6%)
+Tests passed    :  153 ( 86.4%) ( 88.4%)
+---------------------------------------------------------------------
+Time taken      :  592 seconds
+=====================================================================
+
+=====================================================================
+EXPECTED FAILED TEST SUMMARY
+---------------------------------------------------------------------
+property proxy [tests/propertyproxy001.phpt]  XFAIL REASON: TBD
+=====================================================================
+
+=====================================================================
+FAILED TEST SUMMARY
+---------------------------------------------------------------------
+Bug #66388 (Crash on POST with Content-Length:0 and untouched body) [tests/bug66388.phpt]
+client observer [tests/client002.phpt]
+client once & wait [tests/client003.phpt]
+client reset [tests/client004.phpt]
+client response callback [tests/client005.phpt]
+client features [tests/client008.phpt]
+client static cookies [tests/client009.phpt]
+client upload [tests/client010.phpt]
+client history [tests/client011.phpt]
+client ssl [tests/client012.phpt]
+client once & wait with events [tests/client016.phpt]
+client request gzip [tests/client017.phpt]
+client pipelining [tests/client018.phpt]
+client proxy - send proxy headers for a proxy request [tests/client019.phpt]
+client proxy - don't send proxy headers for a standard request [tests/client020.phpt]
+client response cookie [tests/clientresponse001.phpt]
+client response cookies [tests/clientresponse002.phpt]
+client response transfer info [tests/clientresponse003.phpt]
+env request message [tests/message002.phpt]
+=====================================================================
 ```
