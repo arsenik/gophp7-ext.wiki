@@ -87,10 +87,133 @@ This page holds everything we know about every extension we know about.  Instruc
 
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
+| amfext | [pecl.php.net](http://pecl.php.net/package/amfext) |  |  |  |  |  |  |  |
+| apfd | [pecl.php.net](http://pecl.php.net/package/apfd) |  |  |  |  |  |  |  |
+| augeas | [pecl.php.net](http://pecl.php.net/package/augeas) |  |  |  |  |  |  |  |
+| axis2 | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  |  |
+| big_int | [pecl.php.net](http://pecl.php.net/package/big_int) |  |  |  |  |  |  |  |
+| binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
+| bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  |  |
+| bz2_filter | [pecl.php.net](http://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
+| cld | [pecl.php.net](http://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
+| clips | [pecl.php.net](http://pecl.php.net/package/clips) |  |  |  |  |  |  |  |
+| clucene | [pecl.php.net](http://pecl.php.net/package/clucene) |  |  |  |  |  |  |  |
+| coin_acceptor | [pecl.php.net](http://pecl.php.net/package/coin_acceptor) |  |  |  |  |  |  |  |
+| crack | [pecl.php.net](http://pecl.php.net/package/crack) |  |  |  |  |  |  |  |
+| crack_dll | [pecl.php.net](http://pecl.php.net/package/crack_dll) |  |  |  |  |  |  |  |
+| crypto | [pecl.php.net](http://pecl.php.net/package/crypto) |  |  |  |  |  |  |  |
+| cybercash | [pecl.php.net](http://pecl.php.net/package/cybercash) | no |  |  |  |  |  |  |
+| cybermut | [pecl.php.net](http://pecl.php.net/package/cybermut) |  |  |  |  |  |  |  |
+| date_time | [pecl.php.net](http://pecl.php.net/package/date_time) | no |  |  |  |  |  |  |
+| dazuko | [pecl.php.net](http://pecl.php.net/package/dazuko) |  |  |  |  |  |  |  |
+| DTrace | [pecl.php.net](http://pecl.php.net/package/DTrace) | no |  |  |  |  |  |  |
+| ecasound | [pecl.php.net](http://pecl.php.net/package/ecasound) |  |  |  |  |  |  |  |
+| eio | [pecl.php.net](http://pecl.php.net/package/eio) |  |  |  |  |  |  |  |
+| ev | [pecl.php.net](http://pecl.php.net/package/ev) |  |  |  |  |  |  |  |
+| fann | [pecl.php.net](http://pecl.php.net/package/fann) |  |  |  |  |  |  |  |
+| filter | [pecl.php.net](http://pecl.php.net/package/filter) | no |  |  |  |  |  |  |
+| FliteTTS | [pecl.php.net](http://pecl.php.net/package/FliteTTS) |  |  |  |  |  |  |  |
+| fribidi | [pecl.php.net](http://pecl.php.net/package/fribidi) |  |  |  |  |  |  |  |
+| functional | [pecl.php.net](http://pecl.php.net/package/functional) |  |  |  |  |  |  |  |
+| fuse | [pecl.php.net](http://pecl.php.net/package/fuse) |  |  |  |  |  |  |  |
+| gender | [pecl.php.net](http://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
+| gnupg | [pecl.php.net](http://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
+| graphdat | [pecl.php.net](http://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
+| hash | [pecl.php.net](http://pecl.php.net/package/hash) | no |  |  |  |  |  |  |
+| hrtime | [pecl.php.net](http://pecl.php.net/package/hrtime) |  |  |  |  |  |  |  |
+| html_parse | [pecl.php.net](http://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
+| huffman | [pecl.php.net](http://pecl.php.net/package/huffman) |  |  |  |  |  |  |  |
 | [[imagick|ext-imagick]] | [pecl.php.net](http://pecl.php.net/package/imagick) | yes | yes | yes | no | no |  | Tests fail. Use the `phpseven` branch. |
+| inclued | [pecl.php.net](http://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
+| inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
+| intl | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  |  |
+| json | [pecl.php.net](http://pecl.php.net/package/json) |  |  |  |  |  |  |  |
+| jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) |  |  |  |  |  |  |  |
+| jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  |  |
+| json_post | [pecl.php.net](http://pecl.php.net/package/json_post) |  |  |  |  |  |  |  |
+| Judy | [pecl.php.net](http://pecl.php.net/package/Judy) |  |  |  |  |  |  |  |
+| KTaglib | [pecl.php.net](http://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
+| lapack | [pecl.php.net](http://pecl.php.net/package/lapack) |  |  |  |  |  |  |  |
+| libevent | [pecl.php.net](http://pecl.php.net/package/libevent) |  |  |  |  |  |  |  |
+| libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) |  |  |  |  |  |  |  |
+| libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
+| lua | [pecl.php.net](http://pecl.php.net/package/lua) |  |  |  |  |  |  |  |
+| mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
+| mcrypt_filter | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  |  |
+| mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
+| memprof | [pecl.php.net](http://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
+| ming | [pecl.php.net](http://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
+| mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
+| mogilefs | [pecl.php.net](http://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
+| msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  |  |  |  |  |  |  |
+| ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
+| newt | [pecl.php.net](http://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
+| oauth | [pecl.php.net](http://pecl.php.net/package/oauth) |  |  |  |  |  |  |  |
+| oggvorbis | [pecl.php.net](http://pecl.php.net/package/oggvorbis) |  |  |  |  |  |  |  |
+| openal | [pecl.php.net](http://pecl.php.net/package/openal) |  |  |  |  |  |  |  |
+| opengl | [pecl.php.net](http://pecl.php.net/package/opengl) |  |  |  |  |  |  |  |
+| pcsc | [pecl.php.net](http://pecl.php.net/package/pcsc) |  |  |  |  |  |  |  |
+| PECL_Gen | [pecl.php.net](http://pecl.php.net/package/PECL_Gen) |  |  |  |  |  |  |  |
 | [[pecl_http|ext-pecl_http]] | [pecl.php.net](http://pecl.php.net/package/pecl_http) | yes | yes | yes | yes | no |  | Tests fail. Use the `phpng` branch. |
+| perl | [pecl.php.net](http://pecl.php.net/package/perl) |  |  |  |  |  |  |  |
+| phdfs | [pecl.php.net](http://pecl.php.net/package/phdfs) |  |  |  |  |  |  |  |
+| php_xcb | [pecl.php.net](http://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
+| POP3 | [pecl.php.net](http://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
 | [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
+| protocolbuffers | [pecl.php.net](http://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
+| python | [pecl.php.net](http://pecl.php.net/package/python) |  |  |  |  |  |  |  |
+| quickhash | [pecl.php.net](http://pecl.php.net/package/quickhash) |  |  |  |  |  |  |  |
 | [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
+| rrd | [pecl.php.net](http://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
+| rsync | [pecl.php.net](http://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
+| SCA_SDO | [pecl.php.net](http://pecl.php.net/package/SCA_SDO) |  |  |  |  |  |  |  |
+| scrypt | [pecl.php.net](http://pecl.php.net/package/scrypt) |  |  |  |  |  |  |  |
+| sdl | [pecl.php.net](http://pecl.php.net/package/sdl) |  |  |  |  |  |  |  |
+| SeasLog | [pecl.php.net](http://pecl.php.net/package/SeasLog) |  |  |  |  |  |  |  |
+| selinux | [pecl.php.net](http://pecl.php.net/package/selinux) |  |  |  |  |  |  |  |
+| shape | [pecl.php.net](http://pecl.php.net/package/shape) |  |  |  |  |  |  |  |
+| solr | [pecl.php.net](http://pecl.php.net/package/solr) |  |  |  |  |  |  |  |
+| sphinx | [pecl.php.net](http://pecl.php.net/package/sphinx) |  |  |  |  |  |  |  |
+| spidermonkey | [pecl.php.net](http://pecl.php.net/package/spidermonkey) |  |  |  |  |  |  |  |
+| SPL | [pecl.php.net](http://pecl.php.net/package/SPL) |  |  |  |  |  |  |  |
+| SPL_Types | [pecl.php.net](http://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
+| spplus | [pecl.php.net](http://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
+| stats | [pecl.php.net](http://pecl.php.net/package/stats) |  |  |  |  |  |  |  |
+| stomp | [pecl.php.net](http://pecl.php.net/package/stomp) |  |  |  |  |  |  |  |
+| svm | [pecl.php.net](http://pecl.php.net/package/svm) |  |  |  |  |  |  |  |
+| svn | [pecl.php.net](http://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
+| swish | [pecl.php.net](http://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
+| swoole | [pecl.php.net](http://pecl.php.net/package/swoole) |  |  |  |  |  |  |  |
+| taint | [pecl.php.net](http://pecl.php.net/package/taint) |  |  |  |  |  |  |  |
+| TCLink | [pecl.php.net](http://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
+| termbox | [pecl.php.net](http://pecl.php.net/package/termbox) |  |  |  |  |  |  |  |
+| tidy | [pecl.php.net](http://pecl.php.net/package/tidy) |  |  |  |  |  |  |  |
+| timezonedb | [pecl.php.net](http://pecl.php.net/package/timezonedb) |  |  |  |  |  |  |  |
+| tk | [pecl.php.net](http://pecl.php.net/package/tk) |  |  |  |  |  |  |  |
+| trader | [pecl.php.net](http://pecl.php.net/package/trader) |  |  |  |  |  |  |  |
+| translit | [pecl.php.net](http://pecl.php.net/package/translit) |  |  |  |  |  |  |  |
+| tvision | [pecl.php.net](http://pecl.php.net/package/tvision) |  |  |  |  |  |  |  |
+| txforward | [pecl.php.net](http://pecl.php.net/package/txforward) |  |  |  |  |  |  |  |
+| udis86 | [pecl.php.net](http://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
+| unicode | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  |  |
+| unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
+| uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
+| v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
+| Valkyrie | [pecl.php.net](http://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
+| vpopmail | [pecl.php.net](http://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
+| Weakref | [pecl.php.net](http://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
+| win32std | [pecl.php.net](http://pecl.php.net/package/win32std) |  |  |  |  |  |  |  |
+| WinBinder | [pecl.php.net](http://pecl.php.net/package/WinBinder) |  |  |  |  |  |  |  |
+| wxwidgets | [pecl.php.net](http://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
+| xattr | [pecl.php.net](http://pecl.php.net/package/xattr) |  |  |  |  |  |  |  |
+| xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  |  |
+| xhprof | [pecl.php.net](http://pecl.php.net/package/xhprof) |  |  |  |  |  |  |  |
+| xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  |  |
+| xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
+| xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
+| yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
+| zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
+| zookeeper | [pecl.php.net](http://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
 
 # Pecl Extensions from other places
 
