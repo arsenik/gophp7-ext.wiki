@@ -95,6 +95,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
 | bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  |  |
 | bz2_filter | [pecl.php.net](http://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
+| cairo | [pecl.php.net](http://pecl.php.net/package/cairo) |  |  |  |  |  |  |  |
 | cld | [pecl.php.net](http://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
 | clips | [pecl.php.net](http://pecl.php.net/package/clips) |  |  |  |  |  |  |  |
 | clucene | [pecl.php.net](http://pecl.php.net/package/clucene) |  |  |  |  |  |  |  |
@@ -152,6 +153,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | oggvorbis | [pecl.php.net](http://pecl.php.net/package/oggvorbis) |  |  |  |  |  |  |  |
 | openal | [pecl.php.net](http://pecl.php.net/package/openal) |  |  |  |  |  |  |  |
 | opengl | [pecl.php.net](http://pecl.php.net/package/opengl) |  |  |  |  |  |  |  |
+| pango | [pecl.php.net](http://pecl.php.net/package/pango) |  |  |  |  |  |  | unstable, git only |
 | pcsc | [pecl.php.net](http://pecl.php.net/package/pcsc) |  |  |  |  |  |  |  |
 | PECL_Gen | [pecl.php.net](http://pecl.php.net/package/PECL_Gen) |  |  |  |  |  |  |  |
 | [[pecl_http|ext-pecl_http]] | [pecl.php.net](http://pecl.php.net/package/pecl_http) | yes | yes | yes | yes | no |  | Tests fail. Use the `phpng` branch. |
@@ -222,5 +224,5 @@ This page holds everything we know about every extension we know about.  Instruc
 # Other Extensions
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  |  |  |  |  |
-| xdebug | [xdebug.org](http://xdebug.org/) |  |  |  |  |  |  |  |
+| phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
+| xdebug | [xdebug.org](http://xdebug.org/) |  |  |  | yes |  |  |  |
