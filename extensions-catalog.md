@@ -105,14 +105,14 @@ This page holds everything we know about every extension we know about.  Instruc
 | crypto | [pecl.php.net](http://pecl.php.net/package/crypto) |  |  |  |  |  |  |  |
 | cybercash | [pecl.php.net](http://pecl.php.net/package/cybercash) | no |  |  |  |  |  |  |
 | cybermut | [pecl.php.net](http://pecl.php.net/package/cybermut) |  |  |  |  |  |  |  |
-| date_time | [pecl.php.net](http://pecl.php.net/package/date_time) | no |  |  |  |  |  |  |
+| ~~date_time~~ | [pecl.php.net](http://pecl.php.net/package/date_time) | no |  |  |  |  |  | Superseded by `ext/datetime` |
 | dazuko | [pecl.php.net](http://pecl.php.net/package/dazuko) |  |  |  |  |  |  |  |
-| DTrace | [pecl.php.net](http://pecl.php.net/package/DTrace) | no |  |  |  |  |  |  |
+| ~~DTrace~~ | [pecl.php.net](http://pecl.php.net/package/DTrace) | no |  |  |  |  |  | DTrace is now a core feature |
 | ecasound | [pecl.php.net](http://pecl.php.net/package/ecasound) |  |  |  |  |  |  |  |
 | eio | [pecl.php.net](http://pecl.php.net/package/eio) |  |  |  |  |  |  |  |
 | ev | [pecl.php.net](http://pecl.php.net/package/ev) |  |  |  |  |  |  |  |
 | fann | [pecl.php.net](http://pecl.php.net/package/fann) |  |  |  |  |  |  |  |
-| filter | [pecl.php.net](http://pecl.php.net/package/filter) | no |  |  |  |  |  |  |
+| ~~filter~~ | [pecl.php.net](http://pecl.php.net/package/filter) | no |  |  |  |  |  | Superseded by `ext/filter` |
 | FliteTTS | [pecl.php.net](http://pecl.php.net/package/FliteTTS) |  |  |  |  |  |  |  |
 | fribidi | [pecl.php.net](http://pecl.php.net/package/fribidi) |  |  |  |  |  |  |  |
 | functional | [pecl.php.net](http://pecl.php.net/package/functional) |  |  |  |  |  |  |  |
@@ -120,7 +120,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | gender | [pecl.php.net](http://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
 | gnupg | [pecl.php.net](http://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
 | graphdat | [pecl.php.net](http://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
-| hash | [pecl.php.net](http://pecl.php.net/package/hash) | no |  |  |  |  |  |  |
+| ~~hash~~ | [pecl.php.net](http://pecl.php.net/package/hash) | no |  |  |  |  |  | Superseded by `ext/hash` |
 | hrtime | [pecl.php.net](http://pecl.php.net/package/hrtime) |  |  |  |  |  |  |  |
 | html_parse | [pecl.php.net](http://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
 | huffman | [pecl.php.net](http://pecl.php.net/package/huffman) |  |  |  |  |  |  |  |
@@ -128,9 +128,9 @@ This page holds everything we know about every extension we know about.  Instruc
 | inclued | [pecl.php.net](http://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
 | inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
 | intl | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  |  |
-| json | [pecl.php.net](http://pecl.php.net/package/json) |  |  |  |  |  |  |  |
+| ~~json~~ | [pecl.php.net](http://pecl.php.net/package/json) |  |  |  |  |  |  | Superseded by `ext/json` |
 | jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) |  |  |  |  |  |  |  |
-| jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  |  |
+| jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  | Integrated into `ext/json` |
 | json_post | [pecl.php.net](http://pecl.php.net/package/json_post) |  |  |  |  |  |  |  |
 | Judy | [pecl.php.net](http://pecl.php.net/package/Judy) |  |  |  |  |  |  |  |
 | KTaglib | [pecl.php.net](http://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
@@ -140,7 +140,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
 | lua | [pecl.php.net](http://pecl.php.net/package/lua) |  |  |  |  |  |  |  |
 | mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
-| mcrypt_filter | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  |  |
+| ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
 | mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
 | memprof | [pecl.php.net](http://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
 | ming | [pecl.php.net](http://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
@@ -177,7 +177,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | solr | [pecl.php.net](http://pecl.php.net/package/solr) |  |  |  |  |  |  |  |
 | sphinx | [pecl.php.net](http://pecl.php.net/package/sphinx) |  |  |  |  |  |  |  |
 | spidermonkey | [pecl.php.net](http://pecl.php.net/package/spidermonkey) |  |  |  |  |  |  |  |
-| SPL | [pecl.php.net](http://pecl.php.net/package/SPL) |  |  |  |  |  |  |  |
+| ~~SPL~~ | [pecl.php.net](http://pecl.php.net/package/SPL) |  |  |  |  |  |  | No releases or commits *ever* |
 | SPL_Types | [pecl.php.net](http://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
 | spplus | [pecl.php.net](http://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
 | stats | [pecl.php.net](http://pecl.php.net/package/stats) |  |  |  |  |  |  |  |
@@ -189,7 +189,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | taint | [pecl.php.net](http://pecl.php.net/package/taint) |  |  |  |  |  |  |  |
 | TCLink | [pecl.php.net](http://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
 | termbox | [pecl.php.net](http://pecl.php.net/package/termbox) |  |  |  |  |  |  |  |
-| tidy | [pecl.php.net](http://pecl.php.net/package/tidy) |  |  |  |  |  |  |  |
+| ~~tidy~~ | [pecl.php.net](http://pecl.php.net/package/tidy) |  |  |  |  |  |  | Superseded by `ext/tidy` |
 | timezonedb | [pecl.php.net](http://pecl.php.net/package/timezonedb) |  |  |  |  |  |  |  |
 | tk | [pecl.php.net](http://pecl.php.net/package/tk) |  |  |  |  |  |  |  |
 | trader | [pecl.php.net](http://pecl.php.net/package/trader) |  |  |  |  |  |  |  |
@@ -197,7 +197,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | tvision | [pecl.php.net](http://pecl.php.net/package/tvision) |  |  |  |  |  |  |  |
 | txforward | [pecl.php.net](http://pecl.php.net/package/txforward) |  |  |  |  |  |  |  |
 | udis86 | [pecl.php.net](http://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
-| unicode | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  |  |
+| ~~unicode~~ | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
 | unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
 | uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
