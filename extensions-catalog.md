@@ -219,4 +219,6 @@ This page holds everything we know about every extension we know about.  Instruc
 
 
 # Other Extensions
-
+| Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
+|----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
+| phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  |  |  |  |  |
