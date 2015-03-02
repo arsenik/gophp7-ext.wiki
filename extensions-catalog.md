@@ -211,6 +211,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  |  |
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
+| yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  |  |
 | yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
 | zookeeper | [pecl.php.net](http://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
