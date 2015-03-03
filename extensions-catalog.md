@@ -213,7 +213,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  |  |
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
-| yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  |  |
+| yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
 | yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
 | zookeeper | [pecl.php.net](http://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
@@ -225,5 +225,5 @@ This page holds everything we know about every extension we know about.  Instruc
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
-| xdebug | [xdebug.org](http://xdebug.org/) |  |  |  | yes |  |  |  |
 | sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
+| xdebug | [xdebug.org](http://xdebug.org/) |  |  |  | yes |  |  |  |
