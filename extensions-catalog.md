@@ -89,7 +89,7 @@ This page holds everything we know about every extension we know about.  Instruc
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
 | [[apfd|ext-apfd]] | [pecl.php.net](http://pecl.php.net/package/apfd) | yes |  | [docs](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
-| augeas | [pecl.php.net](http://pecl.php.net/package/augeas) |  |  |  |  |  |  |  |
+| [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecl.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
 | axis2 | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  |  |
 | big_int | [pecl.php.net](http://pecl.php.net/package/big_int) |  |  |  |  |  |  |  |
 | binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
@@ -203,7 +203,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
 | Valkyrie | [pecl.php.net](http://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
 | vpopmail | [pecl.php.net](http://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
-| Weakref | [pecl.php.net](http://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
+| Weakref | [pecl.php.net](hhttps://github.com/ppadron/php-augeas/wikittp://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
 | win32std | [pecl.php.net](http://pecl.php.net/package/win32std) |  |  |  |  |  |  |  |
 | WinBinder | [pecl.php.net](http://pecl.php.net/package/WinBinder) |  |  |  |  |  |  |  |
 | wxwidgets | [pecl.php.net](http://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
