@@ -226,3 +226,4 @@ This page holds everything we know about every extension we know about.  Instruc
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
 | xdebug | [xdebug.org](http://xdebug.org/) |  |  |  | yes |  |  |  |
+| sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
