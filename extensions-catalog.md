@@ -39,7 +39,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  |  |  | yes |  |  |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
 | odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
-| opcache | [php.net](http://php.net/manual/en/book.opcache.php) |  |  |  | yes |  |  |  |
+| opcache | [php.net](htthttp://devel-m6w6.rhcloud.com/mdref/apfdp://php.net/manual/en/book.opcache.php) |  |  |  | yes |  |  |  |
 | openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  |  |  | yes |  |  |  |
 | pcntl | [php.net](http://php.net/manual/en/book.pcntl.php) |  |  |  | yes |  |  |  |
 | pcre | [php.net](http://php.net/manual/en/book.pcre.php)  |  |  |  | yes |  |  |  |
@@ -87,8 +87,8 @@ This page holds everything we know about every extension we know about.  Instruc
 
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | possibly inactive |  |  |  |  |  |  |
-| apfd | [pecl.php.net](http://pecl.php.net/package/apfd) |  |  |  |  |  |  |  |
+| [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | inactive? |  |  |  |  |  |  |
+| [[apfd|ext-apfd]] | [pecl.php.net](http://pecl.php.net/package/apfd) | yes |  | [docs](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
 | augeas | [pecl.php.net](http://pecl.php.net/package/augeas) |  |  |  |  |  |  |  |
 | axis2 | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  |  |
 | big_int | [pecl.php.net](http://pecl.php.net/package/big_int) |  |  |  |  |  |  |  |
