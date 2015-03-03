@@ -87,7 +87,7 @@ This page holds everything we know about every extension we know about.  Instruc
 
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | inactive? |  |  |  |  |  |  |
+| [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
 | [[apfd|ext-apfd]] | [pecl.php.net](http://pecl.php.net/package/apfd) | yes |  | [docs](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
 | augeas | [pecl.php.net](http://pecl.php.net/package/augeas) |  |  |  |  |  |  |  |
 | axis2 | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  |  |
