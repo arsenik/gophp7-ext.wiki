@@ -90,7 +90,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
 | [[apfd|ext-apfd]] | [pecl.php.net](http://pecl.php.net/package/apfd) | yes |  | [yes](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
 | [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecl.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
-| axis2 | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  |  |
+| ~~axis2~~ | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  | [Superseded](http://wso2.com/products/web-services-framework/php/) |
 | big_int | [pecl.php.net](http://pecl.php.net/package/big_int) |  |  |  |  |  |  |  |
 | binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
 | bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  |  |
@@ -226,4 +226,5 @@ This page holds everything we know about every extension we know about.  Instruc
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
 | sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
+| [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) |  |  |  | yes |  |  |  |
