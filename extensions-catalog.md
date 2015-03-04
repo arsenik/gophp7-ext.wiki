@@ -38,6 +38,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  |  |  | yes |  |  |  |
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  |  |  | yes |  |  |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
+| oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client |
 | odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
 | opcache | [php.net](htthttp://devel-m6w6.rhcloud.com/mdref/apfdp://php.net/manual/en/book.opcache.php) |  |  |  | yes |  |  |  |
 | openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  |  |  | yes |  |  |  |
