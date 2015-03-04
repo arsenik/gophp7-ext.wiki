@@ -206,6 +206,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | Weakref | [pecl.php.net](hhttps://github.com/ppadron/php-augeas/wikittp://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
 | win32std | [pecl.php.net](http://pecl.php.net/package/win32std) |  |  |  |  |  |  |  |
 | WinBinder | [pecl.php.net](http://pecl.php.net/package/WinBinder) |  |  |  |  |  |  |  |
+| wincache | [pecl.php.net](http://pecl.php.net/package/WinCache) | yes |  | yes | yes |  |  | Windows cache extension |
 | wxwidgets | [pecl.php.net](http://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
 | xattr | [pecl.php.net](http://pecl.php.net/package/xattr) |  |  |  |  |  |  |  |
 | xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  |  |
