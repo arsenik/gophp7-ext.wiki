@@ -182,7 +182,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | SPL_Types | [pecl.php.net](http://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
 | spplus | [pecl.php.net](http://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
 | stats | [pecl.php.net](http://pecl.php.net/package/stats) |  |  |  |  |  |  |  |
-| stomp | [pecl.php.net](http://pecl.php.net/package/stomp) | yes | yes | yes | yes |  |  |  |
+| stomp | [pecl.php.net](http://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
 | svm | [pecl.php.net](http://pecl.php.net/package/svm) |  |  |  |  |  |  |  |
 | svn | [pecl.php.net](http://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
 | swish | [pecl.php.net](http://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
