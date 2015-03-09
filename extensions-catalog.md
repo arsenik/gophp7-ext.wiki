@@ -15,7 +15,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes |  |  |  |
 | DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
 | DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
-| Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | Yes |  |  | yes | yes |  |  |
+| Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | Yes |  |  | yes | yes |  | [ext-enchant](https://github.com/gophp7/gophp7-ext/wiki/ext-enchant) |
 | ~~POSIX Regex~~ | [php.net](http://php.net/manual/en/book.regex.php) |  |  |  | yes |  |  | [Will be removed](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
 | Exif | [php.net](http://php.net/manual/en/extensions.membership.php) |  |  |  | yes |  |  |  |
 | File Information | [php.net](http://php.net/manual/en/book.fileinfo.php) |  |  |  | yes |  |  |  |
