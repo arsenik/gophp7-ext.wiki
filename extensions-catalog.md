@@ -212,7 +212,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xattr | [pecl.php.net](http://pecl.php.net/package/xattr) |  |  |  |  |  |  |  |
 | xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  |  |
 | xhprof | [pecl.php.net](http://pecl.php.net/package/xhprof) |  |  |  |  |  |  |  |
-| xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  |  |
+| xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  | libxmms has been abandoned since 2004 |
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
 | yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
