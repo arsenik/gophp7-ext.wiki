@@ -150,7 +150,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
 | newt | [pecl.php.net](http://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
-| oauth | [pecl.php.net](http://pecl.php.net/package/oauth) |  |  |  |  |  |  |  |
+| oauth | [pecl.php.net](http://pecl.php.net/package/oauth) |  |  |  |  | no |  | Use phpng branch |
 | oggvorbis | [pecl.php.net](http://pecl.php.net/package/oggvorbis) |  |  |  |  |  |  |  |
 | openal | [pecl.php.net](http://pecl.php.net/package/openal) |  |  |  |  |  |  |  |
 | opengl | [pecl.php.net](http://pecl.php.net/package/opengl) |  |  |  |  |  |  |  |
