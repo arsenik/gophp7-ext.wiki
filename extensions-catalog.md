@@ -210,7 +210,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | wincache | [pecl.php.net](http://pecl.php.net/package/WinCache) | yes |  | yes | yes |  |  | Windows cache extension |
 | wxwidgets | [pecl.php.net](http://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
 | xattr | [pecl.php.net](http://pecl.php.net/package/xattr) |  |  |  |  |  |  |  |
-| xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  |  |
+| xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  | "The x.commerce ecosystem will be discontinued by Feb. 2013." |
 | xhprof | [pecl.php.net](http://pecl.php.net/package/xhprof) |  |  |  |  |  |  |  |
 | xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  | libxmms has been abandoned since 2004 |
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
