@@ -23,7 +23,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | FTP | [php.net](http://php.net/manual/en/book.ftp.php) |  | yes | yes | yes | yes | yes |  |
 | GD | [homepage](http://www.boutell.com/gd/), [php.net](http://php.net/manual/en/book.image.php) |  | yes | yes | yes | yes | yes |  |
 | Gettext | [php.net](http://php.net/manual/en/book.gettext.php) |  | yes | yes | yes | yes | yes |  |
-| GMP | [homepage](https://gmplib.org/), [php.net](http://php.net/manual/en/book.gmp.php) |  | yes | yes | yes |  | yes | no |  |
+| GMP | [homepage](https://gmplib.org/), [php.net](http://php.net/manual/en/book.gmp.php) |  | yes | yes | yes | yes | no | |
 | hash | [php.net](http://php.net/manual/en/book.hash.php) |  | yes | yes | yes | yes | yes |  |
 | iconv | [php.net](http://php.net/manual/en/book.iconv.php) |  | yes | yes | yes | yes | yes |  |
 | IMAP | [php.net](http://php.net/manual/en/book.imap.php) |  | yes | yes | yes | yes | yes |  |
