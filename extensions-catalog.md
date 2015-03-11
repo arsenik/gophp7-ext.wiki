@@ -165,7 +165,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | protocolbuffers | [pecl.php.net](http://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
 | python | [pecl.php.net](http://pecl.php.net/package/python) |  |  |  |  |  |  |  |
-| quickhash | [pecl.php.net](http://pecl.php.net/package/quickhash) |  |  |  |  | yes |  | Tests fail |
+| quickhash | [pecl.php.net](http://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
 | [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | rrd | [pecl.php.net](http://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
 | rsync | [pecl.php.net](http://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
