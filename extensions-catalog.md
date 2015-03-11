@@ -41,7 +41,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client |
 | odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
 | opcache | [php.net](htthttp://devel-m6w6.rhcloud.com/mdref/apfdp://php.net/manual/en/book.opcache.php) |  |  |  | yes |  |  |  |
-| openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  | yes | yes | yes | yes | no |  |
+| openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  | yes | yes | yes | yes | no | [ext-openssl](ext-openssl) |
 | pcntl | [php.net](http://php.net/manual/en/book.pcntl.php) |  |  |  | yes |  |  |  |
 | pcre | [php.net](http://php.net/manual/en/book.pcre.php)  |  |  |  | yes |  |  |  |
 | pdo | [php.net](http://php.net/manual/en/book.pdo.php) |  |  |  | yes |  |  |  |
