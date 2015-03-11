@@ -12,7 +12,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  | yes | yes | yes | yes | yes |  |
 | Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  | yes | yes | yes | yes | yes |  |
-| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  | yes | yes | yes | yes | no |  |
+| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  | yes | yes | yes | yes | no | [ext-datetime](ext-datetime) |
 | DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
 | DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
 | Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | Yes |  |  | yes | yes |  | [ext-enchant](https://github.com/gophp7/gophp7-ext/wiki/ext-enchant) |
