@@ -1,6 +1,6 @@
 # Extensions Catalog
 
-This page holds everything we know about every extension we know about.  Instructions for working with this page can be found on our website.
+This page holds everything we know about every extension we know about.  Instructions for working with this page can be found [on our main website](http://gophp7.org/gophp7-ext/extensions-catalog.html).
 
 ## Core Extensions
 
