@@ -8,11 +8,11 @@ This page holds everything we know about every extension we know about.  Instruc
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | BC Math | [php.net](http://php.net/manual/en/book.bc.php) |  | yes | yes | yes | yes | yes |  |
 | Bzip2 | [homepage](http://www.bzip.org/), [php.net](http://php.net/manual/en/book.bzip2.php) |  | yes | yes | yes | yes | yes |  |
-| Calendar | [php.net](http://php.net/manual/en/book.calendar.php) |  | yes | yes | yes | [think so](../ext-calendar)  | yes |  |
+| Calendar | [php.net](http://php.net/manual/en/book.calendar.php) |  | yes | yes | yes | yes | yes | [ext-calendar](ext-calendar) |
 | COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  | yes | yes | yes | yes | yes |  |
-| Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  |  |  | yes |  |  |  |
-| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  |  |  | yes |  |  |  |
+| Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  | yes | yes | yes | yes | yes |  |
+| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  | yes | yes | yes | yes | no |  |
 | DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
 | DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
 | Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | Yes |  |  | yes | yes |  | [ext-enchant](https://github.com/gophp7/gophp7-ext/wiki/ext-enchant) |
