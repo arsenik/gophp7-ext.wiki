@@ -13,23 +13,23 @@ This page holds everything we know about every extension we know about.  Instruc
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  | yes | yes | yes | yes | yes |  |
 | Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  | yes | yes | yes | yes | yes |  |
 | Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  | yes | yes | yes | yes | no | [ext-datetime](ext-datetime) |
-| DBA | [php.net](http://php.net/manual/en/book.dba.php) |  |  |  | yes |  |  |  |
-| DOM | [php.net](http://php.net/manual/en/book.dom.php) |  |  |  | yes |  |  |  |
-| Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | Yes |  |  | yes | yes |  | [ext-enchant](https://github.com/gophp7/gophp7-ext/wiki/ext-enchant) |
+| DBA | [php.net](http://php.net/manual/en/book.dba.php) |  | yes | yes | yes | yes | no |  |
+| DOM | [php.net](http://php.net/manual/en/book.dom.php) |  | yes | yes | yes | yes | yes | depends on ext-libxml |
+| Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | yes | yes | yes | yes | yes | yes | [ext-enchant](ext-enchant) |
 | ~~POSIX Regex~~ | [php.net](http://php.net/manual/en/book.regex.php) |  |  |  | yes |  |  | [Will be removed](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
-| Exif | [php.net](http://php.net/manual/en/extensions.membership.php) |  |  |  | yes |  |  |  |
-| File Information | [php.net](http://php.net/manual/en/book.fileinfo.php) |  |  |  | yes |  |  |  |
-| Filter | [php.net](http://php.net/manual/en/book.filter.php) |  |  |  | yes |  |  |  |
-| FTP | [php.net](http://php.net/manual/en/book.ftp.php) |  |  |  | yes |  |  |  |
-| GD | [homepage](http://www.boutell.com/gd/), [php.net](http://php.net/manual/en/book.image.php) |  |  |  | yes |  |  |  |
-| Gettext | [php.net](http://php.net/manual/en/book.gettext.php) |  |  |  | yes |  |  |  |
-| GMP | [homepage](https://gmplib.org/), [php.net](http://php.net/manual/en/book.gmp.php) |  |  |  | yes |  |  |  |
-| HASH | [php.net](http://php.net/manual/en/book.hash.php) |  |  |  | yes |  |  |  |
-| iconv | [php.net](http://php.net/manual/en/book.iconv.php) |  |  |  | yes |  |  |  |
-| IMAP | [php.net](http://php.net/manual/en/book.imap.php) |  |  |  | yes |  |  |  |
-| interbase | [php.net](http://php.net/manual/en/intro.ibase.php) |  |  |  | yes |  |  | Appears active [on github](https://github.com/php/php-src/commits/master/ext/interbase)  |
-| intl | [php.net](http://php.net/manual/en/book.intl.php) |  |  |  | yes |  |  |  |
-| json | [php.net](http://php.net/manual/en/book.json.php)  |  |  |  | yes |  |  |  |
+| Exif | [php.net](http://php.net/manual/en/book.exif.php) |  | yes | yes | yes | yes | yes |  |
+| File Information | [php.net](http://php.net/manual/en/book.fileinfo.php) |  | yes | yes | yes | yes | yes |  |
+| Filter | [php.net](http://php.net/manual/en/book.filter.php) |  | yes | yes | yes | yes | no |  |
+| FTP | [php.net](http://php.net/manual/en/book.ftp.php) |  | yes | yes | yes | yes | yes |  |
+| GD | [homepage](http://www.boutell.com/gd/), [php.net](http://php.net/manual/en/book.image.php) |  | yes | yes | yes | yes | yes |  |
+| Gettext | [php.net](http://php.net/manual/en/book.gettext.php) |  | yes | yes | yes | yes | yes |  |
+| GMP | [homepage](https://gmplib.org/), [php.net](http://php.net/manual/en/book.gmp.php) |  | yes | yes | yes |  | yes | no |  |
+| hash | [php.net](http://php.net/manual/en/book.hash.php) |  | yes | yes | yes | yes | yes |  |
+| iconv | [php.net](http://php.net/manual/en/book.iconv.php) |  | yes | yes | yes | yes | yes |  |
+| IMAP | [php.net](http://php.net/manual/en/book.imap.php) |  | yes | yes | yes | yes | yes |  |
+| interbase | [php.net](http://php.net/manual/en/intro.ibase.php) |  | yes | yes | yes | yes | no | Appears active [on github](https://github.com/php/php-src/commits/master/ext/interbase). Builds, but all tests fail. |
+| intl | [php.net](http://php.net/manual/en/book.intl.php) |  | yes | yes | yes | yes | yes |  |
+| json | [php.net](http://php.net/manual/en/book.json.php)  |  | yes | yes | yes | yes | yes |  |
 | ldap | [php.net](http://php.net/manual/en/book.ldap.php) |  |  |  | yes |  |  |  |
 | libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  |  |  | yes |  |  |  |
 | mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  |  |  | yes |  |  |  |
