@@ -4,6 +4,11 @@ Use the `phpng` branch.
 
 - [Michael Wallner](http://pecl.php.net/user/mike)
 
+### todo
+
+- `$ php --ri http` to get the libcurl version
+- Add the detailed test failure output with `$ run-tests.php --show-diff`
+
 ### Tests fail
 ```
 $ TEST_PHP_EXECUTABLE=`which php` php run-tests.php
