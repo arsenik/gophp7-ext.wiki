@@ -162,6 +162,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | phdfs | [pecl.php.net](http://pecl.php.net/package/phdfs) |  |  |  |  |  |  |  |
 | php_xcb | [pecl.php.net](http://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
 | POP3 | [pecl.php.net](http://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
+| pq | [pecl.php.net](http://pecl.php.net/package/pq)  |  |  |  |  |  |  |  |
 | [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | protocolbuffers | [pecl.php.net](http://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
 | python | [pecl.php.net](http://pecl.php.net/package/python) |  |  |  |  |  |  |  |
