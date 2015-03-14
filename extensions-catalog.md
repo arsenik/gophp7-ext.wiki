@@ -80,8 +80,8 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmlrpc | [php.net](http://php.net/manual/en/book.xmlrpc.php) |  |  |  | yes |  |  |  |
 | xmlwriter | [php.net](http://php.net/manual/en/book.xmlwriter.php) |  |  |  | yes |  |  |  |
 | xsl | [php.net](http://php.net/manual/en/book.xsl.php) |  |  |  | yes |  |  |  |
-| zip | [php.net](http://php.net/manual/en/book.zip.php) |  |  |  | yes |  |  |  |
-| zlib | [php.net](http://php.net/manual/en/book.zlib.php) |  |  |  | yes |  |  |  |
+| zip | [php.net](http://php.net/manual/en/book.zip.php) | yes | yes | yes | yes | yes | yes | In php7 source tree configure with --enable-zip will build as shared module passes phpt tests |
+| zlib | [php.net](http://php.net/manual/en/book.zlib.php) | yes | yes | yes | yes | yes | yes | In php7 source tree configure with --with-zlib will build as shared module passes phpt tests |
 
 
 # Pecl Extensions from PHP.net
