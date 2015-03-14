@@ -78,7 +78,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xml | [php.net](http://php.net/manual/en/book.xml.php) |  |  |  | yes |  |  |  |
 | xmlreader | [php.net](http://php.net/manual/en/book.xmlreader.php) |  |  |  | yes |  |  |  |
 | xmlrpc | [php.net](http://php.net/manual/en/book.xmlrpc.php) |  |  |  | yes |  |  |  |
-| xmlwriter | [php.net](http://php.net/manual/en/book.xmlwriter.php) |  |  |  | yes |  |  |  |
+| xmlwriter | [php.net](http://php.net/manual/en/book.xmlwriter.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xmlwriter  |
 | xsl | [php.net](http://php.net/manual/en/book.xsl.php) | yes | yes | yes | yes | yes | yes | In php7 source tree configure with --with-xsl will build as shared module passes phpt tests |
 | zip | [php.net](http://php.net/manual/en/book.zip.php) | yes | yes | yes | yes | yes | yes | In php7 source tree configure with --enable-zip will build as shared module passes phpt tests |
 | zlib | [php.net](http://php.net/manual/en/book.zlib.php) | yes | yes | yes | yes | yes | yes | In php7 source tree configure with --with-zlib will build as shared module passes phpt tests |
