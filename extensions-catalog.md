@@ -75,7 +75,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | tidy | [php.net](http://php.net/manual/en/book.tidy.php) |  |  |  | yes |  |  |  |
 | tokenizer | [php.net](http://php.net/manual/en/book.tokenizer.php) |  |  |  | yes |  |  |  |
 | wddx | [php.net](http://php.net/manual/en/book.wddx.php) |  |  |  | yes |  |  |  |
-| xml | [php.net](http://php.net/manual/en/book.xml.php) |  |  |  | yes |  |  |  |
+| xml | [php.net](http://php.net/manual/en/book.xml.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xml. Package shipped in ext/xml |
 | xmlreader | [php.net](http://php.net/manual/en/book.xmlreader.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xmlreader |
 | xmlrpc | [php.net](http://php.net/manual/en/book.xmlrpc.php) | yes | yes | yes | yes | yes | yes | Shipped in php7 repo builds and passes all included tests |
 | xmlwriter | [php.net](http://php.net/manual/en/book.xmlwriter.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xmlwriter  |
