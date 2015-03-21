@@ -118,6 +118,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | fribidi | [pecl.php.net](http://pecl.php.net/package/fribidi) |  |  |  |  |  |  |  |
 | functional | [pecl.php.net](http://pecl.php.net/package/functional) |  |  |  |  |  |  |  |
 | fuse | [pecl.php.net](http://pecl.php.net/package/fuse) |  |  |  |  |  |  |  |
+| gearman | [pecl.php.net](http://pecl.php.net/package/gearman) |  |  |  |  |  |  |  |
 | gender | [pecl.php.net](http://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
 | gnupg | [pecl.php.net](http://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
 | graphdat | [pecl.php.net](http://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
@@ -143,6 +144,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
 | ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
 | mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
+| memcached | [pecl.php.net](http://pecl.php.net/package/memcached) |  |  |  |  |  |  |  |
 | memprof | [pecl.php.net](http://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
 | ming | [pecl.php.net](http://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
 | mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
