@@ -37,7 +37,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  |  |  | yes |  |  |  |
 | mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  |  |  | yes |  |  | [will/should be refactored](https://twitter.com/ircmaxell/status/564919926700658689), [libmcrypt is abandoned since 2003](http://thefsb.tumblr.com/post/110639027905/custodians-of-php-vote-to-keep-a-crypto-lib)
 | ~~mysql~~ | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
-| mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  |  |  | yes |  |  |  |
+| mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  | yes | yes | yes | yes | yes | [ext-mysqli](ext-mysqli) |
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  |  |  | yes |  |  |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
 | oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client |
