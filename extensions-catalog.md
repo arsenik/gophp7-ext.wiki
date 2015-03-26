@@ -232,7 +232,7 @@ This page holds everything we know about every extension we know about.  Instruc
 # Other Extensions
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers |
+| mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
