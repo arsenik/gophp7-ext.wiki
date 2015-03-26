@@ -1,3 +1,4 @@
+```
 =====================================================================
 PHP         : /home/rasmus/php-src/sapi/cli/php 
 PHP_SAPI    : cli
@@ -125,3 +126,4 @@ Basic bitwise stream crypto context flag assignment [ext/openssl/tests/stream_cr
 Server bitwise stream crypto flag assignment [ext/openssl/tests/stream_crypto_flags_003.phpt]
 Specific crypto method for ssl:// transports. [ext/openssl/tests/streams_crypto_method.phpt]
 =====================================================================
+```
