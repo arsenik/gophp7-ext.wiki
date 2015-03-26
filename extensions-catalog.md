@@ -70,10 +70,10 @@ This page holds everything we know about every extension we know about.  Instruc
 | sockets | [php.net](http://php.net/manual/en/book.sockets.php) |  |  |  | yes |  |  |  |
 | spl | [php.net](http://php.net/manual/en/book.spl.php) |  |  |  | yes |  |  |  |
 | sqlite3 | [php.net](http://php.net/manual/en/book.sqlite3.php) |  |  |  | yes |  |  |  |
-| standard |  |  |  |  | yes |  |  |  |
+| standard |  | yes | yes | yes | yes | yes | yes |  |
 | sysvmsg |  |  |  |  | yes |  |  |  |
-| sysvsem |  |  |  |  | yes |  |  |  |
-| sysvshm |  |  |  |  | yes |  |  |  |
+| sysvsem |  | yes | yes | yes | yes | yes | yes | [ext-sysvsem](ext-sysvsem) |
+| sysvshm |  | yes | yes | yes | yes | yes | yes | [ext-sysvshm](ext-sysvshm) |
 | tidy | [php.net](http://php.net/manual/en/book.tidy.php) |  | yes | yes | yes | yes | yes | [ext-tidy](ext-tidy) |
 | tokenizer | [php.net](http://php.net/manual/en/book.tokenizer.php) |  | yes | yes | yes | yes | yes | [ext-tokenizer](ext-tokenizer) |
 | wddx | [php.net](http://php.net/manual/en/book.wddx.php) |  |  |  | yes |  |  |  |
