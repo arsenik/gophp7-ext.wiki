@@ -2,6 +2,8 @@
 
 This page holds everything we know about every extension we know about.  Instructions for working with this page can be found [on our main website](http://gophp7.org/gophp7-ext/extensions-catalog.html).
 
+**If this page is annoyingly narrow to read, try this [Chrome extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)**
+
 ## Core Extensions
 
 | Name | Homepage/location | Has maintainers | Has tests | Has docs | Works on PHP5 | Works on PHP7 | Is good on PHP 7 | Details |
