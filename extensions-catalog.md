@@ -2,7 +2,7 @@
 
 This page holds everything we know about every extension we know about.  Instructions for working with this page can be found [on our main website](http://gophp7.org/gophp7-ext/extensions-catalog.html).
 
-**If this page is annoyingly narrow to read, try this [Chrome extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)**
+**If this page is annoyingly narrow to read, try this: [https://github.com/xthexder/wide-github](https://github.com/xthexder/wide-github)**
 
 ## Core Extensions
 
@@ -146,7 +146,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
 | ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
 | mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
-| memcached | [pecl.php.net](http://pecl.php.net/package/memcached) |  |  |  |  | yes |  |  |
+| memcached | [pecl.php.net](http://pecl.php.net/package/memcached), [github](https://github.com/php-memcached-dev/php-memcached/tree/php7) |  |  |  |  | yes |  | php7 branch on github |
 | memprof | [pecl.php.net](http://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
 | ming | [pecl.php.net](http://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
 | mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
@@ -240,3 +240,5 @@ This page holds everything we know about every extension we know about.  Instruc
 | wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes |  |  | UTF-8 filename support for PHP >=5.4 on Windows |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
+| incpath | [github](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
+| uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
