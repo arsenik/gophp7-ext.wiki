@@ -58,12 +58,12 @@ This page holds everything we know about every extension we know about.  Instruc
 | phar | [php.net](http://php.net/manual/en/book.phar.php) |  | yes | yes | yes | yes | yes | [ext-phar](ext-phar) |
 | posix | [php.net](http://php.net/manual/en/book.posix.php) |  | yes | yes | yes | yes | yes | [ext-posix](ext-posix) |
 | pspell | [php.net](http://php.net/manual/en/book.pspell.php) |  |  |  | yes |  |  |  |
-| readline | [php.net](http://php.net/manual/en/book.readline.php) |  |  |  | yes |  |  |  |
+| readline | [php.net](http://php.net/manual/en/book.readline.php) |  | yes | yes | yes | yes | yes | [ext-readline](ext-readline) |
 | recode | [php.net](http://php.net/manual/en/book.recode.php) |  |  |  | yes |  |  |  |
 | reflection | [php.net](http://php.net/manual/en/book.reflection.php) |  |  |  | yes |  |  |  |
 | session | [php.net](http://php.net/manual/en/book.session.php) |  |  |  | yes |  |  |  |
 | shmop | [php.net](http://php.net/manual/en/book.shmop.php) |  |  |  | yes |  |  | Shared memory |
-| simplexml | [php.net](http://php.net/manual/en/book.simplexml.php) |  |  |  | yes |  |  |  |
+| simplexml | [php.net](http://php.net/manual/en/book.simplexml.php) |  | yes | yes | yes | yes | yes | [ext-simplexml](ext-simplexml) |
 | skeleton |  |  |  |  | yes |  |  |  |
 | snmp | [php.net](http://php.net/manual/en/book.snmp.php) |  |  |  | yes |  |  |  |
 | soap | [php.net](http://php.net/manual/en/book.soap.php) |  |  |  | yes |  |  |  |
