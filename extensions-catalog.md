@@ -33,12 +33,12 @@ This page holds everything we know about every extension we know about.  Instruc
 | intl | [php.net](http://php.net/manual/en/book.intl.php) |  | yes | yes | yes | yes | yes |  |
 | json | [php.net](http://php.net/manual/en/book.json.php)  |  | yes | yes | yes | yes | yes |  |
 | ldap | [php.net](http://php.net/manual/en/book.ldap.php) |  |  |  | yes |  |  |  |
-| libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  |  |  | yes |  |  |  |
+| libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  | yes | yes | yes | yes | yes | [ext-libxml](ext-libxml) |
 | mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  | yes | yes | yes | yes | yes | [ext-mbstring](ext-mbstring) |
 | mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  |  |  | yes |  |  | [will/should be refactored](https://twitter.com/ircmaxell/status/564919926700658689), [libmcrypt is abandoned since 2003](http://thefsb.tumblr.com/post/110639027905/custodians-of-php-vote-to-keep-a-crypto-lib)
 | ~~mysql~~ | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed from Core](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
 | mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  | yes | yes | yes | yes | yes | [ext-mysqli](ext-mysqli) |
-| mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  |  |  | yes |  |  |  |
+| mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  | yes | yes | yes | yes | yes |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
 | oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client |
 | odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
