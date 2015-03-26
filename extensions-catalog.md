@@ -45,7 +45,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | opcache | [php.net](htthttp://devel-m6w6.rhcloud.com/mdref/apfdp://php.net/manual/en/book.opcache.php) |  |  |  | yes |  |  |  |
 | openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  | yes | yes | yes | yes | no | [ext-openssl](ext-openssl) |
 | pcntl | [php.net](http://php.net/manual/en/book.pcntl.php) |  |  |  | yes |  |  |  |
-| pcre | [php.net](http://php.net/manual/en/book.pcre.php)  |  |  |  | yes |  |  |  |
+| pcre | [php.net](http://php.net/manual/en/book.pcre.php)  |  |  |  | yes | yes | yes | [ext-pcre](ext-pcre) |
 | pdo | [php.net](http://php.net/manual/en/book.pdo.php) |  |  |  | yes |  |  |  |
 | pdo_dblib |  |  |  |  | yes |  |  |  |
 | pdo_firebird | [php.net](http://php.net/manual/en/ref.pdo-firebird.php) |  |  |  | yes |  |  |  |
