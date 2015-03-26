@@ -74,8 +74,8 @@ This page holds everything we know about every extension we know about.  Instruc
 | sysvmsg |  |  |  |  | yes |  |  |  |
 | sysvsem |  |  |  |  | yes |  |  |  |
 | sysvshm |  |  |  |  | yes |  |  |  |
-| tidy | [php.net](http://php.net/manual/en/book.tidy.php) |  |  |  | yes |  |  |  |
-| tokenizer | [php.net](http://php.net/manual/en/book.tokenizer.php) |  |  |  | yes |  |  |  |
+| tidy | [php.net](http://php.net/manual/en/book.tidy.php) |  | yes | yes | yes | yes | yes | [ext-tidy](ext-tidy) |
+| tokenizer | [php.net](http://php.net/manual/en/book.tokenizer.php) |  | yes | yes | yes | yes | yes | [ext-tokenizer](ext-tokenizer) |
 | wddx | [php.net](http://php.net/manual/en/book.wddx.php) |  |  |  | yes |  |  |  |
 | xml | [php.net](http://php.net/manual/en/book.xml.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xml. Package shipped in ext/xml |
 | xmlreader | [php.net](http://php.net/manual/en/book.xmlreader.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xmlreader |
