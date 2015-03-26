@@ -53,7 +53,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | pdo_oci | [php.net](http://php.net/manual/en/ref.pdo-oci.php) |  |  |  | yes |  |  | Experimental |
 | pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
 | pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) |  |  |  | yes |  |  |  |
-| pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  |  |  | yes |  |  |  |
+| pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  | yes | yes | yes | yes | yes | [ext-pdo_sqlite](ext-pdo_sqlite) |
 | pgsql | [php.net](http://php.net/manual/en/ref.pgsql.php) |  |  |  | yes |  |  |  |
 | phar | [php.net](http://php.net/manual/en/book.phar.php) |  |  |  | yes |  |  |  |
 | posix | [php.net](http://php.net/manual/en/book.posix.php) |  |  |  | yes |  |  |  |
