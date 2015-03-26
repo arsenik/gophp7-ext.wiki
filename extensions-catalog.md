@@ -35,7 +35,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | ldap | [php.net](http://php.net/manual/en/book.ldap.php) |  |  |  | yes |  |  |  |
 | libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  | yes | yes | yes | yes | yes | [ext-libxml](ext-libxml) |
 | mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  | yes | yes | yes | yes | yes | [ext-mbstring](ext-mbstring) |
-| mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  |  |  | yes |  |  | [will/should be refactored](https://twitter.com/ircmaxell/status/564919926700658689), [libmcrypt is abandoned since 2003](http://thefsb.tumblr.com/post/110639027905/custodians-of-php-vote-to-keep-a-crypto-lib)
+| mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  | yes | yes | yes | yes | yes | [will/should be refactored](https://twitter.com/ircmaxell/status/564919926700658689), [libmcrypt is abandoned since 2003](http://thefsb.tumblr.com/post/110639027905/custodians-of-php-vote-to-keep-a-crypto-lib)
 | ~~mysql~~ | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed from Core](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
 | mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  | yes | yes | yes | yes | yes | [ext-mysqli](ext-mysqli) |
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  | yes | yes | yes | yes | yes |  |
@@ -55,8 +55,8 @@ This page holds everything we know about every extension we know about.  Instruc
 | pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) |  |  |  | yes |  |  |  |
 | pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  | yes | yes | yes | yes | yes | [ext-pdo_sqlite](ext-pdo_sqlite) |
 | pgsql | [php.net](http://php.net/manual/en/ref.pgsql.php) |  |  |  | yes |  |  |  |
-| phar | [php.net](http://php.net/manual/en/book.phar.php) |  |  |  | yes |  |  |  |
-| posix | [php.net](http://php.net/manual/en/book.posix.php) |  |  |  | yes |  |  |  |
+| phar | [php.net](http://php.net/manual/en/book.phar.php) |  | yes | yes | yes | yes | yes | [ext-phar](ext-phar) |
+| posix | [php.net](http://php.net/manual/en/book.posix.php) |  | yes | yes | yes | yes | yes | [ext-posix](ext-posix) |
 | pspell | [php.net](http://php.net/manual/en/book.pspell.php) |  |  |  | yes |  |  |  |
 | readline | [php.net](http://php.net/manual/en/book.readline.php) |  |  |  | yes |  |  |  |
 | recode | [php.net](http://php.net/manual/en/book.recode.php) |  |  |  | yes |  |  |  |
