@@ -46,10 +46,10 @@ This page holds everything we know about every extension we know about.  Instruc
 | openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  | yes | yes | yes | yes | no | [ext-openssl](ext-openssl) |
 | pcntl | [php.net](http://php.net/manual/en/book.pcntl.php) |  | yes | yes | yes | yes | yes | [ext-pcntl](ext-pcntl) |
 | pcre | [php.net](http://php.net/manual/en/book.pcre.php)  |  | yes | yes | yes | yes | yes | [ext-pcre](ext-pcre) |
-| pdo | [php.net](http://php.net/manual/en/book.pdo.php) |  |  |  | yes |  |  |  |
+| pdo | [php.net](http://php.net/manual/en/book.pdo.php) |  | yes |yes  | yes | yes | yes |  |
 | pdo_dblib |  |  |  |  | yes |  |  |  |
 | pdo_firebird | [php.net](http://php.net/manual/en/ref.pdo-firebird.php) |  |  |  | yes |  |  |  |
-| pdo_mysql | [php.net](http://php.net/manual/en/ref.pdo-mysql.php) |  |  |  | yes |  |  |  |
+| pdo_mysql | [php.net](http://php.net/manual/en/ref.pdo-mysql.php) |  | yes | yes | yes | yes | yes | [ext-pdo_mysql](ext-pdo-mysql) |
 | pdo_oci | [php.net](http://php.net/manual/en/ref.pdo-oci.php) |  |  |  | yes |  |  | Experimental |
 | pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
 | pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) |  |  |  | yes |  |  |  |
