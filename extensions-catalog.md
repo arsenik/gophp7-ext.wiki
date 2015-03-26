@@ -36,7 +36,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  |  |  | yes |  |  |  |
 | mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  |  |  | yes |  |  |  |
 | mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  |  |  | yes |  |  | [will/should be refactored](https://twitter.com/ircmaxell/status/564919926700658689), [libmcrypt is abandoned since 2003](http://thefsb.tumblr.com/post/110639027905/custodians-of-php-vote-to-keep-a-crypto-lib)
-| ~~mysql~~ | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
+| ~~mysql~~ | [php.net](http://php.net/manual/en/book.mysql.php) |  |  |  | yes |  |  | [Will be removed from Core](https://wiki.php.net/rfc/remove_deprecated_functionality_in_php7) |
 | mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  | yes | yes | yes | yes | yes | [ext-mysqli](ext-mysqli) |
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  |  |  | yes |  |  |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
@@ -152,6 +152,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
 | mogilefs | [pecl.php.net](http://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
 | msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  |  |  |  |  |  |  |
+| mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
 | ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
 | newt | [pecl.php.net](http://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
 | oauth | [pecl.php.net](http://pecl.php.net/package/oauth) |  |  |  |  | no |  | Use phpng branch |
