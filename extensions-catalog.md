@@ -122,6 +122,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | fuse | [pecl.php.net](http://pecl.php.net/package/fuse) |  |  |  |  |  |  |  |
 | gearman | [pecl.php.net](http://pecl.php.net/package/gearman) |  |  |  |  |  |  |  |
 | gender | [pecl.php.net](http://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
+| geoip | [php.net](http://php.net/manual/en/book.geoip.php) |  | yes | yes | yes | yes | yes |  |
 | gnupg | [pecl.php.net](http://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
 | graphdat | [pecl.php.net](http://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
 | ~~hash~~ | [pecl.php.net](http://pecl.php.net/package/hash) | no |  |  |  |  |  | Superseded by `ext/hash` |
