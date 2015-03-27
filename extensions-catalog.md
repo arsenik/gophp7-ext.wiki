@@ -240,6 +240,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
 | sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
+| sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
 | wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes |  |  | UTF-8 filename support for PHP >=5.4 on Windows |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
