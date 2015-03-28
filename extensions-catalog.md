@@ -197,7 +197,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | swoole | [pecl.php.net](http://pecl.php.net/package/swoole) |  |  |  |  |  |  |  |
 | taint | [pecl.php.net](http://pecl.php.net/package/taint) |  |  |  |  |  |  |  |
 | TCLink | [pecl.php.net](http://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
-| termbox | [pecl.php.net](http://pecl.php.net/package/termbox) |  |  |  |  |  |  |  |
+| termbox | [pecl.php.net](http://pecl.php.net/package/termbox) | yes | yes |  | yes | yes | yes | in git/master |
 | ~~tidy~~ | [pecl.php.net](http://pecl.php.net/package/tidy) |  |  |  |  |  |  | Superseded by `ext/tidy` |
 | timezonedb | [pecl.php.net](http://pecl.php.net/package/timezonedb) |  |  |  |  |  |  |  |
 | tk | [pecl.php.net](http://pecl.php.net/package/tk) |  |  |  |  |  |  |  |
