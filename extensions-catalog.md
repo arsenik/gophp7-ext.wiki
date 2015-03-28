@@ -134,7 +134,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
 | intl | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  |  |
 | ~~json~~ | [pecl.php.net](http://pecl.php.net/package/json) |  |  |  |  |  |  | Superseded by `ext/json` |
-| jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) |  |  |  |  |  |  |  |
+| jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) | Yes | Yes |  | Yes | No | No | No plan for update, Superseded by `ext/json` |
 | jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  | Integrated into `ext/json` |
 | json_post | [pecl.php.net](http://pecl.php.net/package/json_post) |  |  |  |  |  |  |  |
 | Judy | [pecl.php.net](http://pecl.php.net/package/Judy) |  |  |  |  |  |  |  |
