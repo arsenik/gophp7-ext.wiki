@@ -120,7 +120,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | fribidi | [pecl.php.net](http://pecl.php.net/package/fribidi) |  |  |  |  |  |  |  |
 | functional | [pecl.php.net](http://pecl.php.net/package/functional) |  |  |  |  |  |  |  |
 | fuse | [pecl.php.net](http://pecl.php.net/package/fuse) |  |  |  |  |  |  |  |
-| gearman | [pecl.php.net](http://pecl.php.net/package/gearman) |  | no | yes | yes | no | no | Does not compile on PHP7. @mariano is taking over to fix on [mariano/pecl-gearman](https://github.com/mariano/pecl-gearman) |
+| gearman | [pecl.php.net](http://pecl.php.net/package/gearman) |  | no | yes | yes | no | no | Does not compile on PHP7. [mariano](https://github.com/mariano) is taking over to fix issues. See [pecl-gearman](pecl-gearman) |
 | gender | [pecl.php.net](http://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
 | geoip | [php.net](http://php.net/manual/en/book.geoip.php) |  | yes | yes | yes | yes | yes |  |
 | gnupg | [pecl.php.net](http://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
