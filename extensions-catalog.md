@@ -14,7 +14,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | COM | [php.net](http://php.net/manual/en/book.com.php) |  |  |  | yes |  |  |  |
 | Ctype | [php.net](http://php.net/manual/en/book.ctype.php) |  | yes | yes | yes | yes | yes |  |
 | Curl | [homepage](http://curl.haxx.se/), [php.net](http://php.net/manual/en/book.curl.php) |  | yes | yes | yes | yes | yes |  |
-| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  | yes | yes | yes | yes | no | [ext-datetime](ext-datetime) |
+| Date/Time | [php.net](http://php.net/manual/en/book.datetime.php) |  | yes | yes | yes | yes | yes | [ext-datetime](ext-datetime) (same issues as in PHP 5, and *not* simple) |
 | DBA | [php.net](http://php.net/manual/en/book.dba.php) |  | yes | yes | yes | yes | no | [ext-dba](ext-dba) |
 | DOM | [php.net](http://php.net/manual/en/book.dom.php) |  | yes | yes | yes | yes | yes | depends on ext-libxml |
 | Enchant | [homepage](http://www.abisource.com/projects/enchant/), [php.net](http://php.net/manual/en/book.enchant.php) | yes | yes | yes | yes | yes | yes | [ext-enchant](ext-enchant) |
