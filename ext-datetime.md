@@ -1,4 +1,4 @@
-20 XFAILS:
+20 XFAILS — but they all fail on PHP 5 as well (XFAIL = eXpected FAIL). These issues with DST changeover, are, just like DST itself, a major pain.
 
     =====================================================================
     EXPECTED FAILED TEST SUMMARY
