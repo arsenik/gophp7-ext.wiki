@@ -76,7 +76,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | sysvshm |  | yes | yes | yes | yes | yes | yes | [ext-sysvshm](ext-sysvshm) |
 | tidy | [php.net](http://php.net/manual/en/book.tidy.php) |  | yes | yes | yes | yes | yes | [ext-tidy](ext-tidy) |
 | tokenizer | [php.net](http://php.net/manual/en/book.tokenizer.php) |  | yes | yes | yes | yes | yes | [ext-tokenizer](ext-tokenizer) |
-| wddx | [php.net](http://php.net/manual/en/book.wddx.php) |  |  |  | yes |  |  |  |
+| wddx | [php.net](http://php.net/manual/en/book.wddx.php) |  | yes | yes | yes | yes | yes | Part of php7 repository, builds and passes all included tests for 64bits env (not tested on 32bits) |
 | xml | [php.net](http://php.net/manual/en/book.xml.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xml. Package shipped in ext/xml |
 | xmlreader | [php.net](http://php.net/manual/en/book.xmlreader.php) | yes | yes | yes | yes | yes | yes | Appears to be part of core php7 enabled by default disable with following config param --disable-xmlreader |
 | xmlrpc | [php.net](http://php.net/manual/en/book.xmlrpc.php) | yes | yes | yes | yes | yes | yes | Shipped in php7 repo builds and passes all included tests |
