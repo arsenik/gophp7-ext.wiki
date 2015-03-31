@@ -130,6 +130,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | html_parse | [pecl.php.net](http://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
 | huffman | [pecl.php.net](http://pecl.php.net/package/huffman) |  |  |  |  |  |  |  |
 | [[imagick|ext-imagick]] | [pecl.php.net](http://pecl.php.net/package/imagick) | yes | yes | yes | no | no |  | Tests fail. Use the `phpseven` branch. |
+| igbinary | [pecl.php.net](http://pecl.php.net/package/igbinary) |  |  |  |  |  |  |  |
 | inclued | [pecl.php.net](http://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
 | inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
 | intl | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  |  |
@@ -174,6 +175,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | python | [pecl.php.net](http://pecl.php.net/package/python) |  |  |  |  |  |  |  |
 | quickhash | [pecl.php.net](http://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
 | [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
+| redis | [pecl.php.net](http://pecl.php.net/package/redis) |  |  |  |  |  |  |  |
 | rrd | [pecl.php.net](http://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
 | rsync | [pecl.php.net](http://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
 | SCA_SDO | [pecl.php.net](http://pecl.php.net/package/SCA_SDO) |  |  |  |  |  |  |  |
