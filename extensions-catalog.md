@@ -91,11 +91,16 @@ This page holds everything we know about every extension we know about.  Instruc
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
+| amqp  | https://pecl.php.net/package/amqp |  |  |  |  |  |  |  |
+| aop | https://pecl.php.net/package/AOP |  |  |  |  |  |  |  |
+| apc | https://pecl.php.net/package/APC |  |  |  |  |  |  |  |
+| apcu | https://pecl.php.net/package/APCu |  |  |  |  |  |  |  |
 | [[apfd|ext-apfd]] | [pecl.php.net](http://pecl.php.net/package/apfd) | yes |  | [yes](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
 | [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecl.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
 | ~~axis2~~ | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  | [[Superseded by wso2|ext-wso2]] |
 | [[big_int|ext-big_int]] | [pecl.php.net](http://pecl.php.net/package/big_int) | yes | [[provisionally|ext-big_int#tests]] | [[limited|ext-big_int#documentation]] | yes |  |  | Last Release Date: 2005-05-30 | 
 | binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
+| bitset | https://pecl.php.net/package/Bitset |  |  |  |  |  |  |  |
 | bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  |  |
 | bz2_filter | [pecl.php.net](http://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
 | cairo | [pecl.php.net](http://pecl.php.net/package/cairo) |  |  |  |  |  |  |  |
@@ -110,10 +115,12 @@ This page holds everything we know about every extension we know about.  Instruc
 | cybermut | [pecl.php.net](http://pecl.php.net/package/cybermut) |  |  |  |  |  |  |  |
 | ~~date_time~~ | [pecl.php.net](http://pecl.php.net/package/date_time) | no |  |  |  |  |  | Superseded by `ext/datetime` |
 | dazuko | [pecl.php.net](http://pecl.php.net/package/dazuko) |  |  |  |  |  |  |  |
+| dio | https://pecl.php.net/package/dio |  |  |  |  |  |  |  |
 | ~~DTrace~~ | [pecl.php.net](http://pecl.php.net/package/DTrace) | no |  |  |  |  |  | DTrace is now a core feature |
 | ecasound | [pecl.php.net](http://pecl.php.net/package/ecasound) |  |  |  |  |  |  |  |
 | eio | [pecl.php.net](http://pecl.php.net/package/eio) |  |  |  |  |  |  |  |
 | ev | [pecl.php.net](http://pecl.php.net/package/ev) |  |  |  |  |  |  |  |
+| expect | https://pecl.php.net/package/expect |  |  |  |  |  |  |  |
 | fann | [pecl.php.net](http://pecl.php.net/package/fann) |  |  |  |  |  |  |  |
 | ~~filter~~ | [pecl.php.net](http://pecl.php.net/package/filter) | no |  |  |  |  |  | Superseded by `ext/filter` |
 | FliteTTS | [pecl.php.net](http://pecl.php.net/package/FliteTTS) |  |  |  |  |  |  |  |
@@ -145,6 +152,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) |  |  |  |  |  |  |  |
 | libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
 | lua | [pecl.php.net](http://pecl.php.net/package/lua) |  |  |  |  |  |  |  |
+| lzf  | https://pecl.php.net/package/lzf |  |  |  |  |  |  |  |
 | mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
 | ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
 | mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
@@ -153,8 +161,10 @@ This page holds everything we know about every extension we know about.  Instruc
 | ming | [pecl.php.net](http://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
 | mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
 | mogilefs | [pecl.php.net](http://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
+| mosquitto | https://pecl.php.net/package/Mosquitto |  |  |  |  |  |  |  |
 | msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  |  |  |  |  |  |  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
+| mysqlnd_uh  | https://pecl.php.net/package/mysqlnd_uh |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
 | newt | [pecl.php.net](http://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
 | oauth | [pecl.php.net](http://pecl.php.net/package/oauth) |  |  |  |  | no |  | Use phpng branch |
@@ -165,10 +175,12 @@ This page holds everything we know about every extension we know about.  Instruc
 | pcsc | [pecl.php.net](http://pecl.php.net/package/pcsc) |  |  |  |  |  |  |  |
 | PECL_Gen | [pecl.php.net](http://pecl.php.net/package/PECL_Gen) |  |  |  |  |  |  |  |
 | [[pecl_http|ext-pecl_http]] | [pecl.php.net](http://pecl.php.net/package/pecl_http) | yes | yes | yes | yes | no |  | Tests fail. Use the `phpng` branch. |
+| pdo_informix | https://pecl.php.net/package/PDO_INFORMIX |  |  |  |  |  |  |  |
 | perl | [pecl.php.net](http://pecl.php.net/package/perl) |  |  |  |  |  |  |  |
 | phdfs | [pecl.php.net](http://pecl.php.net/package/phdfs) |  |  |  |  |  |  |  |
 | php_xcb | [pecl.php.net](http://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
 | POP3 | [pecl.php.net](http://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
+| pthreads  | https://pecl.php.net/package/pthreads |  |  |  |  |  |  |  |
 | pq | [pecl.php.net](http://pecl.php.net/package/pq)  |  |  |  |  |  |  |  |
 | [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | protocolbuffers | [pecl.php.net](http://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
@@ -176,8 +188,10 @@ This page holds everything we know about every extension we know about.  Instruc
 | quickhash | [pecl.php.net](http://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
 | [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | redis | [pecl.php.net](http://pecl.php.net/package/redis) |  |  |  |  |  |  |  |
+| riak | https://pecl.php.net/package/riak |  |  |  |  |  |  |  |
 | rrd | [pecl.php.net](http://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
 | rsync | [pecl.php.net](http://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
+| runkit  | https://pecl.php.net/package/runkit |  |  |  |  |  |  |  |
 | SCA_SDO | [pecl.php.net](http://pecl.php.net/package/SCA_SDO) |  |  |  |  |  |  |  |
 | scrypt | [pecl.php.net](http://pecl.php.net/package/scrypt) |  |  |  |  |  |  |  |
 | sdl | [pecl.php.net](http://pecl.php.net/package/sdl) |  |  |  |  |  |  |  |
@@ -210,6 +224,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | udis86 | [pecl.php.net](http://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
 | ~~unicode~~ | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
 | unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
+| uopz | https://pecl.php.net/package/uopz |  |  |  |  |  |  |  |
 | uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
 | uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes but unsure if active | yes | yes | yes | yes | yes | Sources in svn/trunk |
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
@@ -227,8 +242,11 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
 | yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
+| yaml | https://pecl.php.net/package/yaml |  |  |  |  |  |  |  |
 | yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
+| zend-opcache | https://pecl.php.net/package/ZendOpcache |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
+| zmq | https://pecl.php.net/package/zmq |  |  |  |  |  |  |  |
 | zookeeper | [pecl.php.net](http://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
 
 # Pecl Extensions from other places
@@ -237,14 +255,38 @@ This page holds everything we know about every extension we know about.  Instruc
 # Other Extensions
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
+| aerospike | http://www.aerospike.com/docs/client/php/install/ |  |  |  |  |  |  |  |
+| blast | https://php4u.co.uk/blast-search-lucene-magento-extension/ |  |  |  |  |  |  |  |
+| blitz | http://alexeyrybak.com/blitz/blitz_en.html |  |  |  |  |  |  |  |
+| clamav | http://sourceforge.net/projects/php-clamav/ |  |  |  |  |  |  |  |
+| com_dotnet | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
+| couchbase | https://pecl.php.net/package/couchbase |  |  |  |  |  |  |  |
+| git2 | https://github.com/libgit2/php-git |  |  |  |  |  |  |  |
+| gorilla | https://github.com/oasynnoum/phpmake_serialport |  |  |  |  |  |  |  |
+| handlebars |  |  |  |  |  |  |  |  |
+| httpparser | https://github.com/dhotson/httpparser-php |  |  |  |  |  |  |  |
+| httprequest | https://github.com/dhotson/httpparser-php |  |  |  |  |  |  |  |
+| incpath | [github](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
 | mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
+| midgard2 | http://midgard-project.org/midgard2/#midgard2-php5 |  |  |  |  |  |  |  |
+| newrelic | http://newrelic.com/  |  |  |  |  |  |  | closed source |
+| oboe | https://docs.appneta.com/configuring-php-instrumentation |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes |  |  |  |
+| phpiredis | https://github.com/nrk/phpiredis |  |  |  |  |  |  |  |
+| phongo | https://github.com/10gen-labs/mongo-php-driver-prototype |  |  |  |  |  |  |  |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
+| protobuf | https://github.com/allegro/php-protobuf |  |  |  |  |  |  |  |
+| pssh | https://github.com/badoo/pssh_extension |  |  |  |  |  |  |  |
 | sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
+| scalar_objects | https://github.com/nikic/scalar_objects |  |  |  |  |  |  |  |
 | sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
+| uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
+| usb | https://github.com/oasynnoum/phpmake_usb |  |  |  |  |  |  |  |
 | wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes |  |  | UTF-8 filename support for PHP >=5.4 on Windows |
+| voltdb | https://github.com/VoltDB/voltdb-client-php |  |  |  |  |  |  |  |
+| win32ps | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
+| win32service | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
-| incpath | [github](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
-| uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
+
