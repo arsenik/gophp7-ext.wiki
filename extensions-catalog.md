@@ -149,7 +149,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | KTaglib | [pecl.php.net](http://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
 | lapack | [pecl.php.net](http://pecl.php.net/package/lapack) |  |  |  |  |  |  |  |
 | libevent | [pecl.php.net](http://pecl.php.net/package/libevent) |  |  |  |  |  |  |  |
-| libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) |  |  |  |  |  |  |  |
+| libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) | Yes | Yes |  | Yes | pending | pending | [Pr #23](https://github.com/jedisct1/libsodium-php/pull/23) |
 | libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
 | lua | [pecl.php.net](http://pecl.php.net/package/lua) |  |  |  |  |  |  |  |
 | lzf  | https://pecl.php.net/package/lzf |  |  |  |  |  |  |  |
