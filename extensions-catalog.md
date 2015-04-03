@@ -137,6 +137,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | html_parse | [pecl.php.net](http://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
 | huffman | [pecl.php.net](http://pecl.php.net/package/huffman) |  |  |  |  |  |  |  |
 | [[imagick|ext-imagick]] | [pecl.php.net](http://pecl.php.net/package/imagick) | yes | yes | yes | no | no |  | Tests fail. Use the `phpseven` branch. |
+| hprose | [pecl.php.net](http://pecl.php.net/package/hprose) | yes | yes |  | yes | yes | yes |  |
 | igbinary | [pecl.php.net](http://pecl.php.net/package/igbinary) |  |  |  |  |  |  |  |
 | inclued | [pecl.php.net](http://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
 | inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
