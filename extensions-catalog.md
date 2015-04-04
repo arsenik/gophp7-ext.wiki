@@ -227,7 +227,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
 | uopz | https://pecl.php.net/package/uopz |  |  |  |  |  |  |  |
 | uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
-| uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes but unsure if active | yes | yes | yes | yes | yes | Sources in svn/trunk |
+| uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes but unsure if active | yes | yes | yes | yes | yes | Version 1.0.4RC1 |
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
 | Valkyrie | [pecl.php.net](http://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
 | vpopmail | [pecl.php.net](http://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
