@@ -153,7 +153,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) | Yes | Yes |  | Yes | pending | pending | [Pr #23](https://github.com/jedisct1/libsodium-php/pull/23) |
 | libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
 | lua | [pecl.php.net](http://pecl.php.net/package/lua) |  |  |  |  |  |  |  |
-| lzf  | https://pecl.php.net/package/lzf |  |  |  |  |  |  |  |
+| lzf  | https://pecl.php.net/package/lzf |  | yes | yes | yes | yes | yes | in SVN |
 | mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
 | ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
 | mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
