@@ -101,7 +101,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[big_int|ext-big_int]] | [pecl.php.net](http://pecl.php.net/package/big_int) | yes | [[provisionally|ext-big_int#tests]] | [[limited|ext-big_int#documentation]] | yes |  |  | Last Release Date: 2005-05-30 | 
 | binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
 | bitset | https://pecl.php.net/package/Bitset |  |  |  |  |  |  |  |
-| bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  |  |
+| bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  | [PR open for 7 support](https://github.com/andreiz/bloomy/pull/5)  |
 | bz2_filter | [pecl.php.net](http://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
 | cairo | [pecl.php.net](http://pecl.php.net/package/cairo) |  |  |  |  |  |  |  |
 | cld | [pecl.php.net](http://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
@@ -282,6 +282,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | pssh | https://github.com/badoo/pssh_extension |  |  |  |  |  |  |  |
 | sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
 | scalar_objects | https://github.com/nikic/scalar_objects |  |  |  |  |  |  |  |
+| secp256k1-php | [github.com](https://github.com/Bit-Wasp/secp256k1-php) | Yes  |  |  |  |  |  |  |
 | sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
 | usb | https://github.com/oasynnoum/phpmake_usb |  |  |  |  |  |  |  |
