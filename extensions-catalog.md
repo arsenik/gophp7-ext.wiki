@@ -163,7 +163,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
 | mogilefs | [pecl.php.net](http://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
 | mosquitto | https://pecl.php.net/package/Mosquitto |  |  |  |  |  |  |  |
-| msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  |  |  |  |  |  |  |
+| msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  | no | yes | yes | no | no | Does not compile on PHP7. [WIP PHP7 SUpport](https://github.com/Sean-Der/msgpack-php/tree/php7-support)  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
 | mysqlnd_uh  | https://pecl.php.net/package/mysqlnd_uh |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
