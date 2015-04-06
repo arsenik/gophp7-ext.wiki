@@ -205,6 +205,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | ~~SPL~~ | [pecl.php.net](http://pecl.php.net/package/SPL) |  |  |  |  |  |  | No releases or commits *ever* |
 | SPL_Types | [pecl.php.net](http://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
 | spplus | [pecl.php.net](http://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
+| ssdeep | [pecl.php.net](https://pecl.php.net/package/ssdeep) | Yes | Yes | Yes | Yes | Yes  | Yes | in git |
 | ssh2 | [pecl.php.net](http://pecl.php.net/package/ssh2) |  |  |  | Yes | No  |  | Doesn't compile on PHP 7 |
 | stats | [pecl.php.net](http://pecl.php.net/package/stats) |  |  |  |  |  |  |  |
 | stomp | [pecl.php.net](http://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
