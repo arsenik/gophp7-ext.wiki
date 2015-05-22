@@ -292,4 +292,4 @@ This page holds everything we know about every extension we know about.  Instruc
 | win32service | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
-
+| yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes |  | yes | yes |  |  |  |
