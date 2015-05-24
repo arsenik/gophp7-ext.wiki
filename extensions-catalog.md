@@ -197,7 +197,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | scrypt | [pecl.php.net](http://pecl.php.net/package/scrypt) |  |  |  |  |  |  |  |
 | sdl | [pecl.php.net](http://pecl.php.net/package/sdl) |  |  |  |  |  |  |  |
 | SeasLog | [pecl.php.net](http://pecl.php.net/package/SeasLog) |  |  |  |  |  |  |  |
-| selinux | [pecl.php.net](http://pecl.php.net/package/selinux) | ? | not enough | no | Yes | Yes | Yes | in SVN |
+| selinux | [pecl.php.net](http://pecl.php.net/package/selinux) | yes | not enough | no | Yes | Yes | Yes | version 0.4.1 |
 | shape | [pecl.php.net](http://pecl.php.net/package/shape) |  |  |  |  |  |  |  |
 | solr | [pecl.php.net](http://pecl.php.net/package/solr) |  |  |  |  |  |  |  |
 | sphinx | [pecl.php.net](http://pecl.php.net/package/sphinx) |  |  |  |  |  |  |  |
