@@ -273,7 +273,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | midgard2 | http://midgard-project.org/midgard2/#midgard2-php5 |  |  |  |  |  |  |  |
 | newrelic | http://newrelic.com/  |  |  |  |  |  |  | closed source |
 | oboe | https://docs.appneta.com/configuring-php-instrumentation |  |  |  |  |  |  |  |
-| pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes | no | no |  |
+| pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
 | phpiredis | https://github.com/nrk/phpiredis |  |  |  |  |  |  |  |
 | phongo | https://github.com/10gen-labs/mongo-php-driver-prototype |  |  |  |  |  |  |  |
