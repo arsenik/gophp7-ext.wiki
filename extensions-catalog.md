@@ -244,7 +244,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
 | yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
-| yaml | https://pecl.php.net/package/yaml |  |  |  |  |  |  |  |
+| yaml | https://pecl.php.net/package/yaml | yes | yes | yes | yes | no | no |  |
 | yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
 | zend-opcache | https://pecl.php.net/package/ZendOpcache |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
