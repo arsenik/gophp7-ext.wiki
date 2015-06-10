@@ -163,7 +163,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
 | mogilefs | [pecl.php.net](http://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
 | mosquitto | https://pecl.php.net/package/Mosquitto |  |  |  |  |  |  |  |
-| msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | no | Compiles, fixing test fails. [php7-support branch](https://github.com/Sean-Der/msgpack-php/tree/php7-support)  |
+| msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | yes | [php7-support branch](https://github.com/Sean-Der/msgpack-php/tree/php7-support)  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
 | mysqlnd_uh  | https://pecl.php.net/package/mysqlnd_uh |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
@@ -244,7 +244,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
 | yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
-| yaml | https://pecl.php.net/package/yaml | yes | yes | yes | yes | no | no |  |
+| yaml | https://pecl.php.net/package/yaml | yes | yes | yes | yes | no | no | [php7-support branch](https://github.com/Sean-Der/pecl-file_formats-yaml/tree/php7-support) |
 | yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
 | zend-opcache | https://pecl.php.net/package/ZendOpcache |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
