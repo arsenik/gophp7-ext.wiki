@@ -15,8 +15,8 @@ François Laupretre &lt;[francois@php.net](mailto:francois@php.net)&gt;
 As this extension is just an accelerator, testing is done using phk and automap :
 
 - Install the phk extension and activate it in php.ini.
-- Download the [Automap software](https://github.com/flaupretre/automap/releases/latest). Uncompress/untar and run 'make test'.
-- Download the [PHK software](https://github.com/flaupretre/phk/releases/latest). Uncompress/untar and run 'make test'.
+- Download the [Automap software](https://github.com/flaupretre/automap/releases/latest). Uncompress/untar and run 'cd test && make test'.
+- Download the [PHK software](https://github.com/flaupretre/phk/releases/latest). Uncompress/untar and run 'cd test && make test'.
 
 # Migration to PHP 7
 
