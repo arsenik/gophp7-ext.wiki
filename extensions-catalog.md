@@ -208,7 +208,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | SPL_Types | [pecl.php.net](http://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
 | spplus | [pecl.php.net](http://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
 | ssdeep | [pecl.php.net](https://pecl.php.net/package/ssdeep) | Yes | Yes | Yes | Yes | Yes  | Yes | in git |
-| ssh2 | [pecl.php.net](http://pecl.php.net/package/ssh2) |  |  |  | Yes | No  | No | [php7 branch](https://github.com/Sean-Der/pecl-networking-ssh2/tree/php7) |
+| ssh2 | [pecl.php.net](http://pecl.php.net/package/ssh2) |  |  |  | Yes | Yes | No | Still some test fails [php7 branch](https://github.com/Sean-Der/pecl-networking-ssh2/tree/php7) |
 | stats | [pecl.php.net](http://pecl.php.net/package/stats) |  |  |  |  |  |  |  |
 | stomp | [pecl.php.net](http://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
 | svm | [pecl.php.net](http://pecl.php.net/package/svm) |  |  |  |  |  |  |  |
