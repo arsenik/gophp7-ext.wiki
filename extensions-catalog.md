@@ -32,7 +32,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | interbase | [php.net](http://php.net/manual/en/intro.ibase.php) |  | yes | yes | yes | yes | no | Appears active [on github](https://github.com/php/php-src/commits/master/ext/interbase). Builds, but all tests fail. |
 | intl | [php.net](http://php.net/manual/en/book.intl.php) |  | yes | yes | yes | yes | yes |  |
 | json | [php.net](http://php.net/manual/en/book.json.php)  |  | yes | yes | yes | yes | yes |  |
-| ldap | [php.net](http://php.net/manual/en/book.ldap.php) |  | yes |  | yes |  | no |  |
+| ldap | [php.net](http://php.net/manual/en/book.ldap.php) | yes | yes |  | yes | yes | no |  |
 | libxml | [php.net](http://php.net/manual/en/book.libxml.php)  |  | yes | yes | yes | yes | yes | [ext-libxml](ext-libxml) |
 | mbstring | [php.net](http://php.net/manual/en/book.mbstring.php) |  | yes | yes | yes | yes | yes | [ext-mbstring](ext-mbstring) |
 | mcrypt | [php.net](http://php.net/manual/en/book.mcrypt.php) |  | yes | yes | yes | yes | yes | [will/should be refactored](https://twitter.com/ircmaxell/status/564919926700658689), [libmcrypt is abandoned since 2003](http://thefsb.tumblr.com/post/110639027905/custodians-of-php-vote-to-keep-a-crypto-lib)
