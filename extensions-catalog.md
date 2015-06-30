@@ -229,6 +229,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | ~~unicode~~ | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
 | unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
 | uopz | https://pecl.php.net/package/uopz |  |  |  |  |  |  |  |
+| uploadprogress | [pecl.php.net](http://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
 | uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
 | uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes but unsure if active | yes | yes | yes | yes | yes | Version 1.0.4RC1 |
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
