@@ -235,7 +235,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
 | Valkyrie | [pecl.php.net](http://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
 | vpopmail | [pecl.php.net](http://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
-| Weakref | [pecl.php.net](hhttps://github.com/ppadron/php-augeas/wikittp://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
+| Weakref | [pecl.php.net](https://github.com/ppadron/php-augeas/wikittp://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
 | win32std | [pecl.php.net](http://pecl.php.net/package/win32std) |  |  |  |  |  |  |  |
 | WinBinder | [pecl.php.net](http://pecl.php.net/package/WinBinder) |  |  |  |  |  |  |  |
 | wincache | [pecl.php.net](http://pecl.php.net/package/WinCache) | yes |  | yes | yes |  |  | Windows cache extension |
@@ -247,7 +247,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
 | xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
 | yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
-| yaml | https://pecl.php.net/package/yaml | yes | yes | yes | yes | yes | yes | [php7 PR](https://github.com/php/pecl-file_formats-yaml/pull/14) |
+| yaml | https://pecl.php.net/package/yaml | yes | yes | yes | yes | yes | yes | [php7 branch](/php/pecl-file_formats-yaml/tree/php7) |
 | yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
 | zend-opcache | https://pecl.php.net/package/ZendOpcache |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
