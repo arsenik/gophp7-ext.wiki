@@ -104,7 +104,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | bitset | https://pecl.php.net/package/Bitset |  |  |  |  |  |  |  |
 | bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  | [PR open for 7 support](https://github.com/andreiz/bloomy/pull/5)  |
 | bz2_filter | [pecl.php.net](http://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
-| cairo | [pecl.php.net](http://pecl.php.net/package/cairo) |  |  |  |  |  |  |  |
+| cairo | [pecl.php.net](http://pecl.php.net/package/cairo) | Yes| Yes| Some | Yes | In Progress | No | |
 | cld | [pecl.php.net](http://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
 | clips | [pecl.php.net](http://pecl.php.net/package/clips) |  |  |  |  |  |  |  |
 | clucene | [pecl.php.net](http://pecl.php.net/package/clucene) |  |  |  |  |  |  |  |
