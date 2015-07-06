@@ -266,6 +266,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | clamav | http://sourceforge.net/projects/php-clamav/ |  |  |  |  |  |  |  |
 | com_dotnet | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
 | couchbase | https://pecl.php.net/package/couchbase |  |  |  |  |  |  |  |
+| excel | [github](https://github.com/iliaal/php_excel) |  | yes | yes | yes | yes |  | branch for PHP7 exists but not compatible with master |
 | git2 | https://github.com/libgit2/php-git |  |  |  |  |  |  |  |
 | gorilla | https://github.com/oasynnoum/phpmake_serialport |  |  |  |  |  |  |  |
 | handlebars |  |  |  |  |  |  |  |  |
