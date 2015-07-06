@@ -147,7 +147,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) | Yes | Yes |  | Yes | No | No | No plan for update, Superseded by `ext/json` |
 | jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  | Integrated into `ext/json` |
 | json_post | [pecl.php.net](http://pecl.php.net/package/json_post) |  |  |  |  |  |  |  |
-| Judy | [pecl.php.net](http://pecl.php.net/package/Judy) |  |  |  |  |  |  |  |
+| Judy | [pecl.php.net](http://pecl.php.net/package/Judy), [github](https://github.com/orieg/php-judy) | Yes | Yes | Yes | Yes | No | No | [issue 23](https://github.com/orieg/php-judy/issues/23) |
 | KTaglib | [pecl.php.net](http://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
 | lapack | [pecl.php.net](http://pecl.php.net/package/lapack) |  |  |  |  |  |  |  |
 | libevent | [pecl.php.net](http://pecl.php.net/package/libevent) |  |  |  |  |  |  |  |
