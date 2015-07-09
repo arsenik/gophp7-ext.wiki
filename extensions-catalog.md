@@ -155,7 +155,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
 | lua | [pecl.php.net](http://pecl.php.net/package/lua), [github](https://github.com/laruence/php-lua) | Yes | Yes | [Yes](http://www.laruence.com/lua/) | Yes | Yes | No | Use php7 branch. Fails 1 test, but problem is in test, not extension. |
 | lzf  | https://pecl.php.net/package/lzf | yes | yes | yes | yes | yes | yes | version 1.6.3 |
-| mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) |  |  |  |  |  |  |  |
+| mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) | no | yes | yes | yes | no | no | [php7 branch](https://github.com/Sean-Der/pecl-mail-mailparse/tree/php7) |
 | ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
 | mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
 | memcached | [pecl.php.net](http://pecl.php.net/package/memcached), [github](https://github.com/php-memcached-dev/php-memcached/tree/php7) |  |  |  |  | yes |  | php7 branch on github |
