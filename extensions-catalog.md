@@ -274,6 +274,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | httpparser | https://github.com/dhotson/httpparser-php |  |  |  |  |  |  |  |
 | httprequest | https://github.com/dhotson/httpparser-php |  |  |  |  |  |  |  |
 | incpath | [github](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
+| lpsolve | [sourceforge](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | no |  |  |
 | mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | midgard2 | http://midgard-project.org/midgard2/#midgard2-php5 |  |  |  |  |  |  |  |
 | newrelic | http://newrelic.com/  |  |  |  |  |  |  | closed source |
