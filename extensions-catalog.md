@@ -243,6 +243,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | wxwidgets | [pecl.php.net](http://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
 | xattr | [pecl.php.net](http://pecl.php.net/package/xattr) | Yes | Yes | Yes | Yes | Yes | Yes | Version 1.2.1 |
 | xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  | "The x.commerce ecosystem will be discontinued by Feb. 2013." |
+| xdiff | [pecl.php.net](https://pecl.php.net/package/xdiff) | No | Yes | Yes | Yes (77.1% test passes) | Yes | Yes (77.1% test passes) | [php7 PR](/Sean-Der/pecl-text-xdiff/pull/2) |
 | xhprof | [pecl.php.net](http://pecl.php.net/package/xhprof) |  |  |  |  |  |  |  |
 | xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  | libxmms has been abandoned since 2004 |
 | xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
