@@ -116,7 +116,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | cybermut | [pecl.php.net](http://pecl.php.net/package/cybermut) |  |  |  |  |  |  |  |
 | ~~date_time~~ | [pecl.php.net](http://pecl.php.net/package/date_time) | no |  |  |  |  |  | Superseded by `ext/datetime` |
 | dazuko | [pecl.php.net](http://pecl.php.net/package/dazuko) |  |  |  |  |  |  |  |
-| dbase | [pecl.php.net](https://pecl.php.net/package/dbase) | |  |  | yes |  |  |  |
+| dbase | [pecl.php.net](https://pecl.php.net/package/dbase) | no |  |  | yes |  |  |  |
 | dio | https://pecl.php.net/package/dio |  |  |  |  |  |  |  |
 | ~~DTrace~~ | [pecl.php.net](http://pecl.php.net/package/DTrace) | no |  |  |  |  |  | DTrace is now a core feature |
 | ecasound | [pecl.php.net](http://pecl.php.net/package/ecasound) |  |  |  |  |  |  |  |
