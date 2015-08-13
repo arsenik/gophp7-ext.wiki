@@ -40,7 +40,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mysqli | [php.net](http://php.net/manual/en/book.mysqli.php) |  | yes | yes | yes | yes | yes | [ext-mysqli](ext-mysqli) |
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  | yes | yes | yes | yes | yes |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 |
-| oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client |
+| oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client on Windows |
 | odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
 | opcache | [php.net](htthttp://devel-m6w6.rhcloud.com/mdref/apfdp://php.net/manual/en/book.opcache.php) |  | yes | yes | yes | yes | yes | [ext-opcache](ext-opcache) |
 | openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  | yes | yes | yes | yes | no | [ext-openssl](ext-openssl) |
@@ -50,7 +50,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | pdo_dblib |  |  |  |  | yes |  |  |  |
 | pdo_firebird | [php.net](http://php.net/manual/en/ref.pdo-firebird.php) |  |  |  | yes |  |  |  |
 | pdo_mysql | [php.net](http://php.net/manual/en/ref.pdo-mysql.php) |  | yes | yes | yes | yes | yes | [ext-pdo_mysql](ext-pdo-mysql) |
-| pdo_oci | [php.net](http://php.net/manual/en/ref.pdo-oci.php) |  |  |  | yes |  |  | Experimental |
+| pdo_oci | [php.net](http://php.net/manual/en/ref.pdo-oci.php) |  |  |  | yes | yes |  | Experimental |
 | pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
 | pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) |  |  |  | yes |  |  |  |
 | pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  | yes | yes | yes | yes | yes | [ext-pdo_sqlite](ext-pdo_sqlite) |
