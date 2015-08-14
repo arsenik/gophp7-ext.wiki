@@ -185,7 +185,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[phk|ext-phk]] | [pecl.php.net](http://pecl.php.net/package/phk) | yes | yes | yes | yes | not yet |  |  |
 | php_xcb | [pecl.php.net](http://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
 | POP3 | [pecl.php.net](http://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
-| pthreads  | https://pecl.php.net/package/pthreads |  |  |  |  |  |  |  |
+| pthreads  | https://pecl.php.net/package/pthreads | yes | yes | yes | yes | yes | yes | Use the `seven` branch |
 | pq | [pecl.php.net](http://pecl.php.net/package/pq)  |  |  |  |  |  |  |  |
 | [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | protocolbuffers | [pecl.php.net](http://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
@@ -230,7 +230,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | udis86 | [pecl.php.net](http://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
 | ~~unicode~~ | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
 | unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
-| uopz | https://pecl.php.net/package/uopz |  |  |  |  |  |  |  |
+| uopz | https://pecl.php.net/package/uopz | yes | yes | yes | yes | yes | no | WIP, use `seven` branch |
 | uploadprogress | [pecl.php.net](http://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
 | uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
 | uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes but unsure if active | yes | yes | yes | yes | yes | Version 1.0.4RC1 |
