@@ -153,7 +153,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | KTaglib | [pecl.php.net](http://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
 | lapack | [pecl.php.net](http://pecl.php.net/package/lapack) |  |  |  |  |  |  |  |
 | libevent | [pecl.php.net](http://pecl.php.net/package/libevent) |  |  |  |  |  |  |  |
-| libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) | Yes | Yes |  | Yes | pending | pending | [Pr #23](https://github.com/jedisct1/libsodium-php/pull/23) |
+| libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) | Yes | Yes |  | Yes | Yes | Yes | Fully supported as of 0.2.0 |
 | libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
 | lua | [pecl.php.net](http://pecl.php.net/package/lua), [github](https://github.com/laruence/php-lua) | Yes | Yes | [Yes](http://www.laruence.com/lua/) | Yes | Yes | No | Use php7 branch. Fails 1 test, but problem is in test, not extension. |
 | lzf  | https://pecl.php.net/package/lzf | yes | yes | yes | yes | yes | yes | version 1.6.3 |
