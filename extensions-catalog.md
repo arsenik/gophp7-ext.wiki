@@ -286,6 +286,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
 | phpiredis | https://github.com/nrk/phpiredis |  |  |  |  |  |  |  |
 | phongo | https://github.com/10gen-labs/mongo-php-driver-prototype |  |  |  |  |  |  |  |
+| pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, Github [#184](https://github.com/silexphp/Pimple/issues/184) |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
 | protobuf | https://github.com/allegro/php-protobuf |  |  |  |  |  |  |  |
 | pssh | https://github.com/badoo/pssh_extension |  |  |  |  |  |  |  |
