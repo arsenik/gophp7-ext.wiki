@@ -278,8 +278,8 @@ This page holds everything we know about every extension we know about.  Instruc
 | incpath | [github](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
 | lpsolve | [sourceforge](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | no |  |  |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
-| mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | midgard2 | http://midgard-project.org/midgard2/#midgard2-php5 |  |  |  |  |  |  |  |
+| mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | newrelic | http://newrelic.com/  |  |  |  |  |  |  | closed source |
 | oboe | https://docs.appneta.com/configuring-php-instrumentation |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
