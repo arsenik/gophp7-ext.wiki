@@ -144,7 +144,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | igbinary | [pecl.php.net](http://pecl.php.net/package/igbinary) |  |  |  |  |  |  |  |
 | inclued | [pecl.php.net](http://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
 | inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
-| intl | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  |  |
+| ~~intl~~ | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  | Superseded by `ext/intl` |
 | ~~json~~ | [pecl.php.net](http://pecl.php.net/package/json) |  |  |  |  |  |  | Superseded by `ext/json` |
 | jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) | Yes | Yes |  | Yes | No | No | No plan for update, Superseded by `ext/json` |
 | jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  | Integrated into `ext/json` |
