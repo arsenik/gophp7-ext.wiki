@@ -233,7 +233,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | uopz | https://pecl.php.net/package/uopz | yes | yes | yes | yes | yes | no | WIP, use `seven` branch |
 | uploadprogress | [pecl.php.net](http://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
 | uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
-| uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes but unsure if active | yes | yes | yes | yes | yes | Version 1.0.4RC1 |
+| uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes | yes | yes | yes | yes | yes | Version 1.0.4 |
 | v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
 | Valkyrie | [pecl.php.net](http://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
 | vpopmail | [pecl.php.net](http://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
