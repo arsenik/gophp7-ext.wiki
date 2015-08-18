@@ -297,6 +297,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | snappy | [github.com](https://github.com/kjdev/php-ext-snappy) | yes | yes | yes | yes | yes | yes | [PR](https://github.com/kjdev/php-ext-snappy/pull/2) |
 | sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
 | stardict | [code.google.com](https://code.google.com/p/php-stardict/) | no| no | no | no |  |  | https://github.com/thestanislav/php-stardict should compile against php5 |
+| stemmer | [code.google.com](https://code.google.com/p/php-stemmer/) | no |  |  | no | no | no | [PHP7-compatible fork](https://github.com/jbboehr/php-stemmer) |
 | vld | https://github.com/derickr/vld | yes | yes | yes | yes | yes | yes | |
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
 | usb | https://github.com/oasynnoum/phpmake_usb |  |  |  |  |  |  |  |
