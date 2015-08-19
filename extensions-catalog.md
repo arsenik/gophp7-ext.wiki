@@ -105,6 +105,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | bloomy | [pecl.php.net](https://pecl.php.net/package/bloomy) |  |  |  |  |  |  | [PR open for 7 support](https://github.com/andreiz/bloomy/pull/5)  |
 | bz2_filter | [pecl.php.net](https://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
 | [[cairo|ext-Cairo]] | [pecl.php.net](https://pecl.php.net/package/cairo) | Yes| Yes| Some | Yes | In Progress | No | |
+| cassandra | [pecl.php.net](https://pecl.php.net/package/cassandra), [github.com](https://github.com/datastax/php-driver) | yes | yes | [yes](https://datastax.github.io/php-driver/) |  |  |  |  |
 | cld | [pecl.php.net](https://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
 | clips | [pecl.php.net](https://pecl.php.net/package/clips) |  |  |  |  |  |  |  |
 | clucene | [pecl.php.net](https://pecl.php.net/package/clucene) |  |  |  |  |  |  |  |
