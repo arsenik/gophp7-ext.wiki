@@ -282,7 +282,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | mustache | [github.com](https://github.com/jbboehr/php-mustache) | yes | yes |  | yes | yes |  | In php7 branch, [PR #11](https://github.com/jbboehr/php-mustache/pull/11) | 
 | newrelic | http://newrelic.com/  |  |  |  |  |  |  | closed source |
-| oath | [github.com](https://github.com/rbakels/oath-php) |  | yes | yes | yes | yes |  | [PR #2](https://github.com/rbakels/oath-php/pull/2)
+| oath | [github.com](https://github.com/rbakels/oath-php) |  | yes | yes | yes | yes | yes | 
 | oboe | https://docs.appneta.com/configuring-php-instrumentation |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
