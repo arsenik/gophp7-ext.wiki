@@ -90,172 +90,175 @@ This page holds everything we know about every extension we know about.  Instruc
 
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| [[amfext|ext-amfext]] | [pecl.php.net](http://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
-| amqp  | https://pecl.php.net/package/amqp https://github.com/pdezwart/php-amqp |  |  |  |  |  |  | [issue 167](https://github.com/pdezwart/php-amqp/issues/167) |
-| aop | https://pecl.php.net/package/AOP |  |  |  |  |  |  |  |
-| apc | https://pecl.php.net/package/APC |  |  |  |  |  |  |  |
-| apcu | https://pecl.php.net/package/APCu |  |  |  |  |  |  |  |
-| [[apfd|ext-apfd]] | [pecl.php.net](http://pecl.php.net/package/apfd) | yes |  | [yes](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
-| [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecl.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
+| [[amfext|ext-amfext]] | [pecl.php.net](https://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
+| amqp  | [pecl.php.net](https://pecl.php.net/package/amqp), [github.com](https://github.com/pdezwart/php-amqp) |  |  |  |  |  |  | [issue 167](https://github.com/pdezwart/php-amqp/issues/167) |
+| aop | [pecl.php.net](https://pecl.php.net/package/AOP) |  |  |  |  |  |  |  |
+| apc | [pecl.php.net](https://pecl.php.net/package/APC) |  |  |  |  |  |  |  |
+| apcu | [pecl.php.net](https://pecl.php.net/package/APCu), [github.com](https://github.com/krakjoe/apcu) |  |  |  |  |  |  |  |
+| [[apfd|ext-apfd]] | [pecl.php.net](https://pecl.php.net/package/apfd) | yes |  | [yes](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
+| [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecls.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
 | ~~automap~~ |  |  |  |  |  |  |  | Now included in `ext/phk` |
-| ~~axis2~~ | [pecl.php.net](http://pecl.php.net/package/axis2) | no |  |  |  |  |  | [[Superseded by wso2|ext-wso2]] |
-| [[big_int|ext-big_int]] | [pecl.php.net](http://pecl.php.net/package/big_int) | yes | [[provisionally|ext-big_int#tests]] | [[limited|ext-big_int#documentation]] | yes |  |  | Last Release Date: 2005-05-30 | 
-| binpack | [pecl.php.net](http://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
-| bitset | https://pecl.php.net/package/Bitset |  |  |  |  |  |  |  |
-| bloomy | [pecl.php.net](http://pecl.php.net/package/bloomy) |  |  |  |  |  |  | [PR open for 7 support](https://github.com/andreiz/bloomy/pull/5)  |
-| bz2_filter | [pecl.php.net](http://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
-| [[cairo|ext-Cairo]] | [pecl.php.net](http://pecl.php.net/package/cairo) | Yes| Yes| Some | Yes | In Progress | No | |
-| cld | [pecl.php.net](http://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
-| clips | [pecl.php.net](http://pecl.php.net/package/clips) |  |  |  |  |  |  |  |
-| clucene | [pecl.php.net](http://pecl.php.net/package/clucene) |  |  |  |  |  |  |  |
-| coin_acceptor | [pecl.php.net](http://pecl.php.net/package/coin_acceptor) |  |  |  |  |  |  |  |
-| crack | [pecl.php.net](http://pecl.php.net/package/crack) |  |  |  |  |  |  |  |
-| crack_dll | [pecl.php.net](http://pecl.php.net/package/crack_dll) |  |  |  |  |  |  |  |
-| crypto | [pecl.php.net](http://pecl.php.net/package/crypto) |  |  |  |  |  |  |  |
-| cybercash | [pecl.php.net](http://pecl.php.net/package/cybercash) | no |  |  |  |  |  |  |
-| cybermut | [pecl.php.net](http://pecl.php.net/package/cybermut) |  |  |  |  |  |  |  |
-| ~~date_time~~ | [pecl.php.net](http://pecl.php.net/package/date_time) | no |  |  |  |  |  | Superseded by `ext/datetime` |
-| dazuko | [pecl.php.net](http://pecl.php.net/package/dazuko) |  |  |  |  |  |  |  |
+| ~~axis2~~ | [pecl.php.net](https://pecl.php.net/package/axis2) | no |  |  |  |  |  | [[Superseded by wso2|ext-wso2]] |
+| [[big_int|ext-big_int]] | [pecl.php.net](https://pecl.php.net/package/big_int) | yes | [[provisionally|ext-big_int#tests]] | [[limited|ext-big_int#documentation]] | yes |  |  | Last Release Date: 2005-05-30 | 
+| binpack | [pecl.php.net](https://pecl.php.net/package/binpack) |  |  |  |  |  |  |  |
+| bitset | [pecl.php.net](https://pecl.php.net/package/Bitset) |  |  |  |  |  |  |  |
+| bloomy | [pecl.php.net](https://pecl.php.net/package/bloomy) |  |  |  |  |  |  | [PR open for 7 support](https://github.com/andreiz/bloomy/pull/5)  |
+| bz2_filter | [pecl.php.net](https://pecl.php.net/package/bz2_filter) |  |  |  |  |  |  |  |
+| [[cairo|ext-Cairo]] | [pecl.php.net](https://pecl.php.net/package/cairo) | Yes| Yes| Some | Yes | In Progress | No | |
+| cld | [pecl.php.net](https://pecl.php.net/package/cld) |  |  |  |  |  |  |  |
+| clips | [pecl.php.net](https://pecl.php.net/package/clips) |  |  |  |  |  |  |  |
+| clucene | [pecl.php.net](https://pecl.php.net/package/clucene) |  |  |  |  |  |  |  |
+| coin_acceptor | [pecl.php.net](https://pecl.php.net/package/coin_acceptor) |  |  |  |  |  |  |  |
+| couchbase | [pecl.php.net](https://pecl.php.net/package/couchbase) |  |  |  |  |  |  |  |
+| crack | [pecl.php.net](https://pecl.php.net/package/crack) |  |  |  |  |  |  |  |
+| crack_dll | [pecl.php.net](https://pecl.php.net/package/crack_dll) |  |  |  |  |  |  |  |
+| crypto | [pecl.php.net](https://pecl.php.net/package/crypto) |  |  |  |  |  |  |  |
+| cybercash | [pecl.php.net](https://pecl.php.net/package/cybercash) | no |  |  |  |  |  |  |
+| cybermut | [pecl.php.net](https://pecl.php.net/package/cybermut) |  |  |  |  |  |  |  |
+| ~~date_time~~ | [pecl.php.net](https://pecl.php.net/package/date_time) | no |  |  |  |  |  | Superseded by `ext/datetime` |
+| dazuko | [pecl.php.net](https://pecl.php.net/package/dazuko) |  |  |  |  |  |  |  |
 | dbase | [pecl.php.net](https://pecl.php.net/package/dbase) | no |  |  | yes |  |  |  |
-| dio | https://pecl.php.net/package/dio |  |  |  |  |  |  |  |
-| ~~DTrace~~ | [pecl.php.net](http://pecl.php.net/package/DTrace) | no |  |  |  |  |  | DTrace is now a core feature |
-| ecasound | [pecl.php.net](http://pecl.php.net/package/ecasound) |  |  |  |  |  |  |  |
-| eio | [pecl.php.net](http://pecl.php.net/package/eio) |  |  |  |  |  |  |  |
-| ev | [pecl.php.net](http://pecl.php.net/package/ev) |  |  |  |  |  |  |  |
-| expect | https://pecl.php.net/package/expect |  |  |  |  |  |  |  |
-| fann | [pecl.php.net](http://pecl.php.net/package/fann) |  |  |  |  |  |  |  |
-| ~~filter~~ | [pecl.php.net](http://pecl.php.net/package/filter) | no |  |  |  |  |  | Superseded by `ext/filter` |
-| FliteTTS | [pecl.php.net](http://pecl.php.net/package/FliteTTS) |  |  |  |  |  |  |  |
-| fribidi | [pecl.php.net](http://pecl.php.net/package/fribidi) |  |  |  |  |  |  |  |
-| functional | [pecl.php.net](http://pecl.php.net/package/functional) |  |  |  |  |  |  |  |
-| fuse | [pecl.php.net](http://pecl.php.net/package/fuse) |  |  |  |  |  |  |  |
-| gearman | [pecl.php.net](http://pecl.php.net/package/gearman) | yes | limited | yes | no | yes | no | [Opening a PR](https://github.com/wcgallego/pecl-gearman) |
-| gender | [pecl.php.net](http://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
+| dio | [pecl.php.net](https://pecl.php.net/package/dio) |  |  |  |  |  |  |  |
+| ~~DTrace~~ | [pecl.php.net](https://pecl.php.net/package/DTrace) | no |  |  |  |  |  | DTrace is now a core feature |
+| ecasound | [pecl.php.net](https://pecl.php.net/package/ecasound) |  |  |  |  |  |  |  |
+| eio | [pecl.php.net](https://pecl.php.net/package/eio) |  |  |  |  |  |  |  |
+| ev | [pecl.php.net](https://pecl.php.net/package/ev) |  |  |  |  |  |  |  |
+| expect | [pecl.php.net](https://pecl.php.net/package/expect) |  |  |  |  |  |  |  |
+| fann | [pecl.php.net](https://pecl.php.net/package/fann) |  |  |  |  |  |  |  |
+| ~~filter~~ | [pecl.php.net](https://pecl.php.net/package/filter) | no |  |  |  |  |  | Superseded by `ext/filter` |
+| FliteTTS | [pecl.php.net](https://pecl.php.net/package/FliteTTS) |  |  |  |  |  |  |  |
+| fribidi | [pecl.php.net](https://pecl.php.net/package/fribidi) |  |  |  |  |  |  |  |
+| functional | [pecl.php.net](https://pecl.php.net/package/functional) |  |  |  |  |  |  |  |
+| fuse | [pecl.php.net](https://pecl.php.net/package/fuse) |  |  |  |  |  |  |  |
+| gearman | [pecl.php.net](https://pecl.php.net/package/gearman) | yes | limited | yes | no | yes | no | [Opening a PR](https://github.com/wcgallego/pecl-gearman) |
+| gender | [pecl.php.net](https://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
 | geoip | [php.net](http://php.net/manual/en/book.geoip.php) |  | yes | yes | yes | yes | yes |  |
 | gmagick | [php.net](http://php.net/manual/en/book.gmagick.php) |  |  | yes | ? | no |  | [bugreport](https://bugs.php.net/bug.php?id=70049)
-| gnupg | [pecl.php.net](http://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
-| graphdat | [pecl.php.net](http://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
-| ~~hash~~ | [pecl.php.net](http://pecl.php.net/package/hash) | no |  |  |  |  |  | Superseded by `ext/hash` |
-| hrtime | [pecl.php.net](http://pecl.php.net/package/hrtime) |  |  |  |  |  |  |  |
-| html_parse | [pecl.php.net](http://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
-| huffman | [pecl.php.net](http://pecl.php.net/package/huffman) |  |  |  |  |  |  |  |
-| [[imagick|ext-imagick]] | [pecl.php.net](http://pecl.php.net/package/imagick) | yes | yes | yes | no | no |  | Tests fail. Use the `phpseven` branch. |
-| hprose | [pecl.php.net](http://pecl.php.net/package/hprose) | yes | yes |  | yes | yes | yes |  |
-| igbinary | [pecl.php.net](http://pecl.php.net/package/igbinary) |  |  |  |  |  |  |  |
-| inclued | [pecl.php.net](http://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
-| inotify | [pecl.php.net](http://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
-| ~~intl~~ | [pecl.php.net](http://pecl.php.net/package/intl) |  |  |  |  |  |  | Superseded by `ext/intl` |
-| ~~json~~ | [pecl.php.net](http://pecl.php.net/package/json) |  |  |  |  |  |  | Superseded by `ext/json` |
-| jsonc | [pecl.php.net](http://pecl.php.net/package/jsonc) | Yes | Yes |  | Yes | No | No | No plan for update, Superseded by `ext/json` |
-| jsond | [pecl.php.net](http://pecl.php.net/package/jsond) |  |  |  |  |  |  | Integrated into `ext/json` |
-| json_post | [pecl.php.net](http://pecl.php.net/package/json_post) |  |  |  |  |  |  |  |
-| Judy | [pecl.php.net](http://pecl.php.net/package/Judy), [github](https://github.com/orieg/php-judy) | Yes | Yes | Yes | Yes | No | No | [issue 23](https://github.com/orieg/php-judy/issues/23) |
-| KTaglib | [pecl.php.net](http://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
-| lapack | [pecl.php.net](http://pecl.php.net/package/lapack) |  |  |  |  |  |  |  |
-| libevent | [pecl.php.net](http://pecl.php.net/package/libevent) |  |  |  |  |  |  |  |
-| libsodium | [pecl.php.net](http://pecl.php.net/package/libsodium) | Yes | Yes |  | Yes | Yes | Yes | Fully supported as of 0.2.0 |
-| libvirt | [pecl.php.net](http://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
-| lua | [pecl.php.net](http://pecl.php.net/package/lua), [github](https://github.com/laruence/php-lua) | Yes | Yes | [Yes](http://www.laruence.com/lua/) | Yes | Yes | No | Use php7 branch. Fails 1 test, but problem is in test, not extension. |
-| lzf  | https://pecl.php.net/package/lzf | yes | yes | yes | yes | yes | yes | version 1.6.3 |
-| mailparse | [pecl.php.net](http://pecl.php.net/package/mailparse) | no | yes | yes | yes | yes | yes | [php7 branch](https://github.com/Sean-Der/pecl-mail-mailparse/pull/1) |
-| ~~mcrypt_filter~~ | [pecl.php.net](http://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
-| mcve | [pecl.php.net](http://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
-| memcached | [pecl.php.net](http://pecl.php.net/package/memcached), [github](https://github.com/php-memcached-dev/php-memcached/tree/php7) |  |  |  |  | yes |  | php7 branch on github |
-| memprof | [pecl.php.net](http://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
-| ming | [pecl.php.net](http://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
-| mnogosearch | [pecl.php.net](http://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
-| mogilefs | [pecl.php.net](http://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
-| mosquitto | https://pecl.php.net/package/Mosquitto |  |  |  |  |  |  |  |
-| msgpack | [pecl.php.net](http://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | yes | [php7 branch](https://github.com/msgpack/msgpack-php/tree/php7)  |
+| gnupg | [pecl.php.net](https://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
+| graphdat | [pecl.php.net](https://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
+| ~~hash~~ | [pecl.php.net](https://pecl.php.net/package/hash) | no |  |  |  |  |  | Superseded by `ext/hash` |
+| hrtime | [pecl.php.net](https://pecl.php.net/package/hrtime) |  |  |  |  |  |  |  |
+| html_parse | [pecl.php.net](https://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
+| huffman | [pecl.php.net](https://pecl.php.net/package/huffman) |  |  |  |  |  |  |  |
+| [[imagick|ext-imagick]] | [pecl.php.net](https://pecl.php.net/package/imagick) | yes | yes | yes | no | no |  | Tests fail. Use the `phpseven` branch. |
+| hprose | [pecl.php.net](https://pecl.php.net/package/hprose) | yes | yes |  | yes | yes | yes |  |
+| igbinary | [pecl.php.net](https://pecl.php.net/package/igbinary) |  |  |  |  |  |  |  |
+| inclued | [pecl.php.net](https://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
+| inotify | [pecl.php.net](https://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
+| ~~intl~~ | [pecl.php.net](https://pecl.php.net/package/intl) |  |  |  |  |  |  | Superseded by `ext/intl` |
+| ~~json~~ | [pecl.php.net](https://pecl.php.net/package/json) |  |  |  |  |  |  | Superseded by `ext/json` |
+| jsonc | [pecl.php.net](https://pecl.php.net/package/jsonc) | Yes | Yes |  | Yes | No | No | No plan for update, Superseded by `ext/json` |
+| jsond | [pecl.php.net](https://pecl.php.net/package/jsond) |  |  |  |  |  |  | Integrated into `ext/json` |
+| json_post | [pecl.php.net](https://pecl.php.net/package/json_post) |  |  |  |  |  |  |  |
+| Judy | [pecl.php.net](https://pecl.php.net/package/Judy), [github.com](https://github.com/orieg/php-judy) | Yes | Yes | Yes | Yes | No | No | [issue 23](https://github.com/orieg/php-judy/issues/23) |
+| KTaglib | [pecl.php.net](https://pecl.php.net/package/KTaglib) |  |  |  |  |  |  |  |
+| lapack | [pecl.php.net](https://pecl.php.net/package/lapack) |  |  |  |  |  |  |  |
+| libevent | [pecl.php.net](https://pecl.php.net/package/libevent) |  |  |  |  |  |  |  |
+| libsodium | [pecl.php.net](https://pecl.php.net/package/libsodium) | Yes | Yes |  | Yes | Yes | Yes | Fully supported as of 0.2.0 |
+| libvirt | [pecl.php.net](https://pecl.php.net/package/libvirt) |  |  |  |  |  |  |  |
+| lua | [pecl.php.net](https://pecl.php.net/package/lua), [github.com](https://github.com/laruence/php-lua) | Yes | Yes | [Yes](http://www.laruence.com/lua/) | Yes | Yes | No | Use php7 branch. Fails 1 test, but problem is in test, not extension. |
+| lzf  | [pecl.php.net](https://pecl.php.net/package/lzf) | yes | yes | yes | yes | yes | yes | version 1.6.3 |
+| mailparse | [pecl.php.net](https://pecl.php.net/package/mailparse) | no | yes | yes | yes | yes | yes | [php7 branch](https://github.com/Sean-Der/pecl-mail-mailparse/pull/1) |
+| ~~mcrypt_filter~~ | [pecl.php.net](https://pecl.php.net/package/mcrypt_filter) |  |  |  |  |  |  | Integrated into `ext/mcrypt` |
+| mcve | [pecl.php.net](https://pecl.php.net/package/mcve) |  |  |  |  |  |  |  |
+| memcached | [pecl.php.net](https://pecl.php.net/package/memcached), [github.com](https://github.com/php-memcached-dev/php-memcached/tree/php7) |  |  |  |  | yes |  | php7 branch on github |
+| memprof | [pecl.php.net](https://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
+| ming | [pecl.php.net](https://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
+| mnogosearch | [pecl.php.net](https://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
+| mogilefs | [pecl.php.net](https://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
+| mosquitto | [pecl.php.net](https://pecl.php.net/package/Mosquitto) |  |  |  |  |  |  |  |
+| msgpack | [pecl.php.net](https://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | yes | [php7 branch](https://github.com/msgpack/msgpack-php/tree/php7)  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
-| mysqlnd_uh  | https://pecl.php.net/package/mysqlnd_uh |  |  |  |  |  |  |  |
-| ncurses | [pecl.php.net](http://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
-| newt | [pecl.php.net](http://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
-| oauth | [pecl.php.net](http://pecl.php.net/package/oauth) |  |  |  |  | no |  | Use phpng branch |
-| oggvorbis | [pecl.php.net](http://pecl.php.net/package/oggvorbis) |  |  |  |  |  |  |  |
-| openal | [pecl.php.net](http://pecl.php.net/package/openal) |  |  |  |  |  |  |  |
-| opengl | [pecl.php.net](http://pecl.php.net/package/opengl) |  |  |  |  |  |  |  |
-| pango | [pecl.php.net](http://pecl.php.net/package/pango) |  |  |  |  |  |  | unstable, git only |
-| pcsc | [pecl.php.net](http://pecl.php.net/package/pcsc) |  |  |  |  |  |  |  |
-| PECL_Gen | [pecl.php.net](http://pecl.php.net/package/PECL_Gen) |  |  |  |  |  |  |  |
-| [[pecl_http|ext-pecl_http]] | [pecl.php.net](http://pecl.php.net/package/pecl_http) | yes | yes | yes | yes | no |  | Tests fail. Use the `phpng` branch. |
-| pdo_informix | https://pecl.php.net/package/PDO_INFORMIX |  |  |  |  |  |  |  |
-| perl | [pecl.php.net](http://pecl.php.net/package/perl) |  |  |  |  |  |  |  |
-| phdfs | [pecl.php.net](http://pecl.php.net/package/phdfs) |  |  |  |  |  |  |  |
-| [[phk|ext-phk]] | [pecl.php.net](http://pecl.php.net/package/phk) | yes | yes | yes | yes | not yet |  |  |
-| php_xcb | [pecl.php.net](http://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
-| POP3 | [pecl.php.net](http://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
-| pthreads  | https://pecl.php.net/package/pthreads | yes | yes | yes | yes | yes | yes | Use the `seven` branch |
-| pq | [pecl.php.net](http://pecl.php.net/package/pq)  |  |  |  |  |  |  |  |
-| [[propro|ext-propro]] | [pecl.php.net](http://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
-| protocolbuffers | [pecl.php.net](http://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
-| python | [pecl.php.net](http://pecl.php.net/package/python) |  |  |  |  |  |  |  |
-| quickhash | [pecl.php.net](http://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
-| [[raphf|ext-raphf]] | [pecl.php.net](http://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
-| redis | [pecl.php.net](http://pecl.php.net/package/redis) |  |  |  |  |  |  |  |
-| riak | https://pecl.php.net/package/riak |  |  |  |  |  |  |  |
-| rrd | [pecl.php.net](http://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
-| rsync | [pecl.php.net](http://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
-| runkit  | https://pecl.php.net/package/runkit |  |  |  |  |  |  |  |
-| SCA_SDO | [pecl.php.net](http://pecl.php.net/package/SCA_SDO) |  |  |  |  |  |  |  |
-| scrypt | [pecl.php.net](http://pecl.php.net/package/scrypt) |  |  |  |  |  |  |  |
-| sdl | [pecl.php.net](http://pecl.php.net/package/sdl) |  |  |  |  |  |  |  |
-| SeasLog | [pecl.php.net](http://pecl.php.net/package/SeasLog) |  |  |  |  |  |  |  |
-| selinux | [pecl.php.net](http://pecl.php.net/package/selinux) | yes | not enough | no | Yes | Yes | Yes | version 0.4.1 |
-| shape | [pecl.php.net](http://pecl.php.net/package/shape) |  |  |  |  |  |  |  |
-| solr | [pecl.php.net](http://pecl.php.net/package/solr) |  |  |  |  |  |  |  |
-| sphinx | [pecl.php.net](http://pecl.php.net/package/sphinx) |  |  |  |  |  |  |  |
-| spidermonkey | [pecl.php.net](http://pecl.php.net/package/spidermonkey) |  |  |  |  |  |  |  |
-| ~~SPL~~ | [pecl.php.net](http://pecl.php.net/package/SPL) |  |  |  |  |  |  | No releases or commits *ever* |
-| SPL_Types | [pecl.php.net](http://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
-| spplus | [pecl.php.net](http://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
+| mysqlnd_uh | [pecl.php.net](https://pecl.php.net/package/mysqlnd_uh) |  |  |  |  |  |  |  |
+| ncurses | [pecl.php.net](https://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
+| newt | [pecl.php.net](https://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
+| oauth | [pecl.php.net](https://pecl.php.net/package/oauth) |  |  |  |  | no |  | Use phpng branch |
+| oggvorbis | [pecl.php.net](https://pecl.php.net/package/oggvorbis) |  |  |  |  |  |  |  |
+| openal | [pecl.php.net](https://pecl.php.net/package/openal) |  |  |  |  |  |  |  |
+| opengl | [pecl.php.net](https://pecl.php.net/package/opengl) |  |  |  |  |  |  |  |
+| pango | [pecl.php.net](https://pecl.php.net/package/pango) |  |  |  |  |  |  | unstable, git only |
+| pcsc | [pecl.php.net](https://pecl.php.net/package/pcsc) |  |  |  |  |  |  |  |
+| PECL_Gen | [pecl.php.net](https://pecl.php.net/package/PECL_Gen) |  |  |  |  |  |  |  |
+| [[pecl_http|ext-pecl_http]] | [pecl.php.net](https://pecl.php.net/package/pecl_http) | yes | yes | yes | yes | no |  | Tests fail. Use the `phpng` branch. |
+| pdo_informix | [pecl.php.net](https://pecl.php.net/package/PDO_INFORMIX) |  |  |  |  |  |  |  |
+| perl | [pecl.php.net](https://pecl.php.net/package/perl) |  |  |  |  |  |  |  |
+| phdfs | [pecl.php.net](https://pecl.php.net/package/phdfs) |  |  |  |  |  |  |  |
+| [[phk|ext-phk]] | [pecl.php.net](https://pecl.php.net/package/phk) | yes | yes | yes | yes | not yet |  |  |
+| php_xcb | [pecl.php.net](https://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
+| POP3 | [pecl.php.net](https://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
+| pthreads  | [pecl.php.net](https://pecl.php.net/package/pthreads) | yes | yes | yes | yes | yes | yes | Use the `seven` branch |
+| pq | [pecl.php.net](https://pecl.php.net/package/pq)  |  |  |  |  |  |  |  |
+| [[propro|ext-propro]] | [pecl.php.net](https://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
+| protocolbuffers | [pecl.php.net](https://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
+| python | [pecl.php.net](https://pecl.php.net/package/python) |  |  |  |  |  |  |  |
+| quickhash | [pecl.php.net](https://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
+| [[raphf|ext-raphf]] | [pecl.php.net](https://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
+| redis | [pecl.php.net](https://pecl.php.net/package/redis) |  |  |  |  |  |  |  |
+| riak | [pecl.php.net](https://pecl.php.net/package/riak) |  |  |  |  |  |  |  |
+| rrd | [pecl.php.net](https://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
+| rsync | [pecl.php.net](https://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
+| runkit  | [pecl.php.net](https://pecl.php.net/package/runkit) |  |  |  |  |  |  |  |
+| SCA_SDO | [pecl.php.net](https://pecl.php.net/package/SCA_SDO) |  |  |  |  |  |  |  |
+| scrypt | [pecl.php.net](https://pecl.php.net/package/scrypt) |  |  |  |  |  |  |  |
+| sdl | [pecl.php.net](https://pecl.php.net/package/sdl) |  |  |  |  |  |  |  |
+| SeasLog | [pecl.php.net](https://pecl.php.net/package/SeasLog) |  |  |  |  |  |  |  |
+| selinux | [pecl.php.net](https://pecl.php.net/package/selinux) | yes | not enough | no | Yes | Yes | Yes | version 0.4.1 |
+| shape | [pecl.php.net](https://pecl.php.net/package/shape) |  |  |  |  |  |  |  |
+| solr | [pecl.php.net](https://pecl.php.net/package/solr) |  |  |  |  |  |  |  |
+| sphinx | [pecl.php.net](https://pecl.php.net/package/sphinx) |  |  |  |  |  |  |  |
+| spidermonkey | [pecl.php.net](https://pecl.php.net/package/spidermonkey) |  |  |  |  |  |  |  |
+| ~~SPL~~ | [pecl.php.net](https://pecl.php.net/package/SPL) |  |  |  |  |  |  | No releases or commits *ever* |
+| SPL_Types | [pecl.php.net](https://pecl.php.net/package/SPL_Types) |  |  |  |  |  |  |  |
+| spplus | [pecl.php.net](https://pecl.php.net/package/spplus) |  |  |  |  |  |  |  |
 | ssdeep | [pecl.php.net](https://pecl.php.net/package/ssdeep) | Yes | Yes | Yes | Yes | Yes  | Yes | in git |
-| ssh2 | [pecl.php.net](http://pecl.php.net/package/ssh2) | No | Yes | No | Yes | Yes | No | e* leaks, needs more tests [php7 branch](https://github.com/Sean-Der/pecl-networking-ssh2/tree/php7) |
-| stats | [pecl.php.net](http://pecl.php.net/package/stats) | No | Yes | Yes | Yes | Yes | Yes | https://github.com/Sean-Der/pecl-math-stats/pull/1 |
-| stomp | [pecl.php.net](http://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
-| svm | [pecl.php.net](http://pecl.php.net/package/svm) |  |  |  |  |  |  |  |
-| svn | [pecl.php.net](http://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
-| swish | [pecl.php.net](http://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
-| swoole | [pecl.php.net](http://pecl.php.net/package/swoole) |  |  |  |  |  |  |  |
-| taint | [pecl.php.net](http://pecl.php.net/package/taint) |  |  |  |  |  |  |  |
-| TCLink | [pecl.php.net](http://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
-| termbox | [pecl.php.net](http://pecl.php.net/package/termbox) | yes | yes |  | yes | yes | yes | in git/master |
-| ~~tidy~~ | [pecl.php.net](http://pecl.php.net/package/tidy) |  |  |  |  |  |  | Superseded by `ext/tidy` |
-| timezonedb | [pecl.php.net](http://pecl.php.net/package/timezonedb) |  |  |  |  |  |  |  |
-| tk | [pecl.php.net](http://pecl.php.net/package/tk) |  |  |  |  |  |  |  |
-| trader | [pecl.php.net](http://pecl.php.net/package/trader) |  |  |  |  |  |  |  |
-| translit | [pecl.php.net](http://pecl.php.net/package/translit) |  |  |  |  |  |  |  |
-| tvision | [pecl.php.net](http://pecl.php.net/package/tvision) |  |  |  |  |  |  |  |
-| txforward | [pecl.php.net](http://pecl.php.net/package/txforward) |  |  |  |  |  |  |  |
-| udis86 | [pecl.php.net](http://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
-| ~~unicode~~ | [pecl.php.net](http://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
-| unicodestring | [pecl.php.net](http://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
-| uopz | https://pecl.php.net/package/uopz | yes | yes | yes | yes | yes | no | WIP, use `seven` branch |
-| uploadprogress | [pecl.php.net](http://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
-| uri_template | [pecl.php.net](http://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
-| uuid | [pecl.php.net](http://pecl.php.net/package/uuid) | yes | yes | yes | yes | yes | yes | Version 1.0.4 |
-| v8js | [pecl.php.net](http://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
-| Valkyrie | [pecl.php.net](http://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
-| vpopmail | [pecl.php.net](http://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
+| ssh2 | [pecl.php.net](https://pecl.php.net/package/ssh2) | No | Yes | No | Yes | Yes | No | e* leaks, needs more tests [php7 branch](https://github.com/Sean-Der/pecl-networking-ssh2/tree/php7) |
+| stats | [pecl.php.net](https://pecl.php.net/package/stats) | No | Yes | Yes | Yes | Yes | Yes | https://github.com/Sean-Der/pecl-math-stats/pull/1 |
+| stomp | [pecl.php.net](https://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
+| svm | [pecl.php.net](https://pecl.php.net/package/svm) |  |  |  |  |  |  |  |
+| svn | [pecl.php.net](https://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
+| swish | [pecl.php.net](https://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
+| swoole | [pecl.php.net](https://pecl.php.net/package/swoole) |  |  |  |  |  |  |  |
+| taint | [pecl.php.net](https://pecl.php.net/package/taint) |  |  |  |  |  |  |  |
+| TCLink | [pecl.php.net](https://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
+| termbox | [pecl.php.net](https://pecl.php.net/package/termbox) | yes | yes |  | yes | yes | yes | in git/master |
+| ~~tidy~~ | [pecl.php.net](https://pecl.php.net/package/tidy) |  |  |  |  |  |  | Superseded by `ext/tidy` |
+| timezonedb | [pecl.php.net](https://pecl.php.net/package/timezonedb) |  |  |  |  |  |  |  |
+| tk | [pecl.php.net](https://pecl.php.net/package/tk) |  |  |  |  |  |  |  |
+| trader | [pecl.php.net](https://pecl.php.net/package/trader) |  |  |  |  |  |  |  |
+| translit | [pecl.php.net](https://pecl.php.net/package/translit) |  |  |  |  |  |  |  |
+| tvision | [pecl.php.net](https://pecl.php.net/package/tvision) |  |  |  |  |  |  |  |
+| txforward | [pecl.php.net](https://pecl.php.net/package/txforward) |  |  |  |  |  |  |  |
+| udis86 | [pecl.php.net](https://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
+| ~~unicode~~ | [pecl.php.net](https://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
+| unicodestring | [pecl.php.net](https://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
+| uopz | [pecl.php.net](https://pecl.php.net/package/uopz) | yes | yes | yes | yes | yes | no | WIP, use `seven` branch |
+| uploadprogress | [pecl.php.net](https://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
+| uri_template | [pecl.php.net](https://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
+| uuid | [pecl.php.net](https://pecl.php.net/package/uuid) | yes | yes | yes | yes | yes | yes | Version 1.0.4 |
+| v8js | [pecl.php.net](https://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
+| Valkyrie | [pecl.php.net](https://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
+| vpopmail | [pecl.php.net](https://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
 | Weakref | [pecl.php.net](https://github.com/ppadron/php-augeas/wikittp://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
-| win32std | [pecl.php.net](http://pecl.php.net/package/win32std) |  |  |  |  |  |  |  |
-| WinBinder | [pecl.php.net](http://pecl.php.net/package/WinBinder) |  |  |  |  |  |  |  |
-| wincache | [pecl.php.net](http://pecl.php.net/package/WinCache) | yes |  | yes | yes |  |  | Windows cache extension |
-| wxwidgets | [pecl.php.net](http://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
-| xattr | [pecl.php.net](http://pecl.php.net/package/xattr) | Yes | Yes | Yes | Yes | Yes | Yes | Version 1.2.1 |
-| xcommerce | [pecl.php.net](http://pecl.php.net/package/xcommerce) |  |  |  |  |  |  | "The x.commerce ecosystem will be discontinued by Feb. 2013." |
+| win32ps | [pecl.php.net](https://pecl.php.net/package/win32ps) |  |  |  |  |  |  |  |
+| win32service | [pecl.php.net](https://pecl.php.net/package/win32service) |  |  |  |  |  |  |  |
+| win32std | [pecl.php.net](https://pecl.php.net/package/win32std) |  |  |  |  |  |  |  |
+| WinBinder | [pecl.php.net](https://pecl.php.net/package/WinBinder) |  |  |  |  |  |  |  |
+| wincache | [pecl.php.net](https://pecl.php.net/package/WinCache) | yes |  | yes | yes |  |  | Windows cache extension |
+| wxwidgets | [pecl.php.net](https://pecl.php.net/package/wxwidgets) |  |  |  |  |  |  |  |
+| xattr | [pecl.php.net](https://pecl.php.net/package/xattr) | Yes | Yes | Yes | Yes | Yes | Yes | Version 1.2.1 |
+| xcommerce | [pecl.php.net](https://pecl.php.net/package/xcommerce) |  |  |  |  |  |  | "The x.commerce ecosystem will be discontinued by Feb. 2013." |
 | xdiff | [pecl.php.net](https://pecl.php.net/package/xdiff) | No | Yes | Yes | Yes (77.1% test passes) | Yes | Yes (77.1% test passes) | [php7 PR](/Sean-Der/pecl-text-xdiff/pull/2) |
-| xhprof | [pecl.php.net](http://pecl.php.net/package/xhprof) |  |  |  |  |  |  |  |
-| xmms | [pecl.php.net](http://pecl.php.net/package/xmms) |  |  |  |  |  |  | libxmms has been abandoned since 2004 |
-| xmp | [pecl.php.net](http://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
-| xrange | [pecl.php.net](http://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
-| yaf | [pecl.php.net](http://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
-| yaml | https://pecl.php.net/package/yaml | yes | yes | yes | yes | yes | yes | [php7 branch](/php/pecl-file_formats-yaml/tree/php7) |
-| yar | [pecl.php.net](http://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
-| zend-opcache | https://pecl.php.net/package/ZendOpcache |  |  |  |  |  |  |  |
-| zlib_filter | [pecl.php.net](http://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
-| zmq | https://pecl.php.net/package/zmq |  |  |  | yes |  |  | https://github.com/mkoppanen/php-zmq |
-| zookeeper | [pecl.php.net](http://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
+| xhprof | [pecl.php.net](https://pecl.php.net/package/xhprof) |  |  |  |  |  |  |  |
+| xmms | [pecl.php.net](https://pecl.php.net/package/xmms) |  |  |  |  |  |  | libxmms has been abandoned since 2004 |
+| xmp | [pecl.php.net](https://pecl.php.net/package/xmp) |  |  |  |  |  |  |  |
+| xrange | [pecl.php.net](https://pecl.php.net/package/xrange) |  |  |  |  |  |  |  |
+| yaf | [pecl.php.net](https://pecl.php.net/package/yaf) |  |  |  |  |  |  | Testing functionality will be tricky, because the only documentation is in Chinese. |
+| yaml | [pecl.php.net](https://pecl.php.net/package/yaml) | yes | yes | yes | yes | yes | yes | [php7 branch](/php/pecl-file_formats-yaml/tree/php7) |
+| yar | [pecl.php.net](https://pecl.php.net/package/yar) |  |  |  |  |  |  |  |
+| zend-opcache | [pecl.php.net](https://pecl.php.net/package/ZendOpcache) |  |  |  |  |  |  |  |
+| zlib_filter | [pecl.php.net](https://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
+| zmq | [pecl.php.net](https://pecl.php.net/package/zmq), [github.com](https://github.com/mkoppanen/php-zmq) |  |  |  | yes |  |  |  |
+| zookeeper | [pecl.php.net](https://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
 
 # Pecl Extensions from other places
 
@@ -263,49 +266,45 @@ This page holds everything we know about every extension we know about.  Instruc
 # Other Extensions
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
-| aerospike | http://www.aerospike.com/docs/client/php/install/ |  |  |  |  |  |  |  |
-| blast | https://php4u.co.uk/blast-search-lucene-magento-extension/ |  |  |  |  |  |  |  |
-| blitz | http://alexeyrybak.com/blitz/blitz_en.html |  |  |  |  |  |  |  |
-| clamav | http://sourceforge.net/projects/php-clamav/ |  |  |  |  |  |  |  |
-| com_dotnet | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
-| couchbase | https://pecl.php.net/package/couchbase |  |  |  |  |  |  |  |
-| excel | [github](https://github.com/iliaal/php_excel) |  | yes | yes | yes | yes |  | branch for PHP7 exists but not compatible with master |
-| git2 | https://github.com/libgit2/php-git |  |  |  |  |  |  |  |
-| gorilla | https://github.com/oasynnoum/phpmake_serialport |  |  |  |  |  |  |  |
+| aerospike | [aerospike.com](http://www.aerospike.com/docs/client/php/install/) |  |  |  |  |  |  |  |
+| blast | [php4u.co.uk](https://php4u.co.uk/blast-search-lucene-magento-extension/) |  |  |  |  |  |  |  |
+| blitz | [alexeyrybak.com](http://alexeyrybak.com/blitz/blitz_en.html) |  |  |  |  |  |  |  |
+| clamav | [sourceforge.net](http://sourceforge.net/projects/php-clamav/) |  |  |  |  |  |  |  |
+| excel | [github.com](https://github.com/iliaal/php_excel) |  | yes | yes | yes | yes |  | branch for PHP7 exists but not compatible with master |
+| git2 | [github.com](https://github.com/libgit2/php-git) |  |  |  |  |  |  |  |
+| gorilla | [github.com](https://github.com/oasynnoum/phpmake_serialport) |  |  |  |  |  |  |  |
 | handlebars | [github.com](https://github.com/jbboehr/php-handlebars) | yes | yes | no | yes | yes | yes |  |
-| httpparser | https://github.com/dhotson/httpparser-php |  |  |  |  |  |  |  |
-| httprequest | https://github.com/dhotson/httpparser-php |  |  |  |  |  |  |  |
-| incpath | [github](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
-| lpsolve | [sourceforge](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | no |  |  |
+| httpparser | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
+| httprequest | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
+| incpath | [github.com](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
+| lpsolve | [sourceforge.net](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | no |  |  |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
-| midgard2 | http://midgard-project.org/midgard2/#midgard2-php5 |  |  |  |  |  |  |  |
+| midgard2 | [midgard-project.org](http://midgard-project.org/midgard2/#midgard2-php5) |  |  |  |  |  |  |  |
 | mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | mustache | [github.com](https://github.com/jbboehr/php-mustache) | yes | yes |  | yes | yes |  | In php7 branch, [PR #11](https://github.com/jbboehr/php-mustache/pull/11) | 
-| newrelic | http://newrelic.com/  |  |  |  |  |  |  | closed source |
+| newrelic | [newrelic.com](https://newrelic.com/) |  |  |  |  |  |  | closed source |
 | oath | [github.com](https://github.com/rbakels/oath-php) |  | yes | yes | yes | yes | yes | 
-| oboe | https://docs.appneta.com/configuring-php-instrumentation |  |  |  |  |  |  |  |
+| oboe | [appneta.com](https://docs.appneta.com/configuring-php-instrumentation) |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
-| phalcon | [phalconphp.com](http://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
-| phpiredis | https://github.com/nrk/phpiredis |  |  |  |  |  |  |  |
-| phongo | https://github.com/10gen-labs/mongo-php-driver-prototype |  |  |  |  |  |  |  |
+| phalcon | [phalconphp.com](https://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
+| phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  |  |
+| phongo | [github.com](https://github.com/10gen-labs/mongo-php-driver-prototype) |  |  |  |  |  |  |  |
 | pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, Github [#184](https://github.com/silexphp/Pimple/issues/184) |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
-| protobuf | https://github.com/allegro/php-protobuf |  |  |  |  |  |  |  |
-| pssh | https://github.com/badoo/pssh_extension |  |  |  |  |  |  |  |
+| protobuf | [github.com](https://github.com/allegro/php-protobuf) |  |  |  |  |  |  |  |
+| pssh | [github.com](https://github.com/badoo/pssh_extension) |  |  |  |  |  |  |  |
 | sapnwrfc | [github.com](https://github.com/piersharding/php-sapnwrfc) |  |  |  | yes |  |  |  |
-| scalar_objects | https://github.com/nikic/scalar_objects |  |  |  |  |  |  |  |
+| scalar_objects | [github.com](https://github.com/nikic/scalar_objects) |  |  |  |  |  |  |  |
 | secp256k1-php | [github.com](https://github.com/Bit-Wasp/secp256k1-php) | Yes  |  |  |  |  |  |  |
 | snappy | [github.com](https://github.com/kjdev/php-ext-snappy) | yes | yes | yes | yes | yes | yes | [PR](https://github.com/kjdev/php-ext-snappy/pull/2) |
 | sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
 | stardict | [code.google.com](https://code.google.com/p/php-stardict/) | no| no | no | no |  |  | https://github.com/thestanislav/php-stardict should compile against php5 |
 | stemmer | [code.google.com](https://code.google.com/p/php-stemmer/) | no |  |  | no | no | no | [PHP7-compatible fork](https://github.com/jbboehr/php-stemmer) |
-| vld | https://github.com/derickr/vld | yes | yes | yes | yes | yes | yes | |
+| vld | [github.com](https://github.com/derickr/vld) | yes | yes | yes | yes | yes | yes | |
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
-| usb | https://github.com/oasynnoum/phpmake_usb |  |  |  |  |  |  |  |
+| usb | [github.com](https://github.com/oasynnoum/phpmake_usb) |  |  |  |  |  |  |  |
 | wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes |  |  | UTF-8 filename support for PHP >=5.4 on Windows |
-| voltdb | https://github.com/VoltDB/voltdb-client-php |  |  |  |  |  |  |  |
-| win32ps | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
-| win32service | http://php.net/manual/en/refs.utilspec.windows.php |  |  |  |  |  |  |  |
+| voltdb | [github.com](https://github.com/VoltDB/voltdb-client-php) |  |  |  |  |  |  |  |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
 | yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes |  | yes | yes |  |  |  |
