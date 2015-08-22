@@ -137,6 +137,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | gmagick | [php.net](http://php.net/manual/en/book.gmagick.php) |  |  | yes | ? | no |  | [bugreport](https://bugs.php.net/bug.php?id=70049)
 | gnupg | [pecl.php.net](https://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
 | graphdat | [pecl.php.net](https://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
+| haru | [pecl.php.net](https://pecl.php.net/package/haru) |  |  |  | yes |  |  |  |
 | ~~hash~~ | [pecl.php.net](https://pecl.php.net/package/hash) | no |  |  |  |  |  | Superseded by `ext/hash` |
 | hrtime | [pecl.php.net](https://pecl.php.net/package/hrtime) |  |  |  |  |  |  |  |
 | html_parse | [pecl.php.net](https://pecl.php.net/package/html_parse) |  |  |  |  |  |  |  |
