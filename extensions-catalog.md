@@ -94,7 +94,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | amqp  | [pecl.php.net](https://pecl.php.net/package/amqp), [github.com](https://github.com/pdezwart/php-amqp) |  |  |  |  |  |  | [issue 167](https://github.com/pdezwart/php-amqp/issues/167) |
 | aop | [pecl.php.net](https://pecl.php.net/package/AOP) |  |  |  |  |  |  |  |
 | apc | [pecl.php.net](https://pecl.php.net/package/APC) |  |  |  |  |  |  |  |
-| apcu | [pecl.php.net](https://pecl.php.net/package/APCu), [github.com](https://github.com/krakjoe/apcu) | singular (begrudging) | yes | yes | yes | yes | tentative yes | use seven branch | 
+| apcu | [pecl.php.net](https://pecl.php.net/package/APCu), [github.com](https://github.com/krakjoe/apcu) | begrudging | yes | yes | yes | yes | tentative yes | use seven branch | 
 | [[apfd|ext-apfd]] | [pecl.php.net](https://pecl.php.net/package/apfd) | yes |  | [yes](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
 | [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecls.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
 | ~~automap~~ |  |  |  |  |  |  |  | Now included in `ext/phk` |
