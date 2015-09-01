@@ -6,7 +6,7 @@ This page holds everything we know about every extension we know about.  Instruc
 
 ## Core Extensions
 
-| Name | Homepage/location | [Has maintainers](gophp7.org/gophp7-ext/extensions-catalog.html#contacting-maintainers) | [Has tests](gophp7.org/gophp7-ext/extensions-catalog.html#has-tests) | [Has docs](gophp7.org/gophp7-ext/extensions-catalog.html#has-documentation) | [Works on PHP5](gophp7.org/gophp7-ext/extensions-catalog.html#works-on-php5) | [Works on PHP7](gophp7.org/gophp7-ext/extensions-catalog.html#works-on-php7) | [Is good on PHP 7](http://gophp7.org/gophp7-ext/extensions-catalog.html#is-good-on-php) | Details |
+| Name | Homepage/location | [Has maintainers](http://gophp7.org/gophp7-ext/extensions-catalog.html#contacting-maintainers) | [Has tests](http://gophp7.org/gophp7-ext/extensions-catalog.html#has-tests) | [Has docs](http://gophp7.org/gophp7-ext/extensions-catalog.html#has-documentation) | [Works on PHP5](http://gophp7.org/gophp7-ext/extensions-catalog.html#works-on-php5) | [Works on PHP7](http://gophp7.org/gophp7-ext/extensions-catalog.html#works-on-php7) | [Is good on PHP 7](http://gophp7.org/gophp7-ext/extensions-catalog.html#is-good-on-php) | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | BC Math | [php.net](http://php.net/manual/en/book.bc.php) |  | yes | yes | yes | yes | yes |  |
 | Bzip2 | [homepage](http://www.bzip.org/), [php.net](http://php.net/manual/en/book.bzip2.php) |  | yes | yes | yes | yes | yes |  |
