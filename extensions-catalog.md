@@ -52,7 +52,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | pdo_mysql | [php.net](http://php.net/manual/en/ref.pdo-mysql.php) |  | yes | yes | yes | yes | yes | [ext-pdo_mysql](ext-pdo-mysql) |
 | pdo_oci | [php.net](http://php.net/manual/en/ref.pdo-oci.php) | yes |yes  | yes | yes | yes | yes | |
 | pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
-| pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) | yes | yes | yes | yes | yes | yes | yes |
+| pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) | yes | yes | yes | yes | yes | yes | |
 | pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  | yes | yes | yes | yes | yes | [ext-pdo_sqlite](ext-pdo_sqlite) |
 | pgsql | [php.net](http://php.net/manual/en/ref.pgsql.php) |  |  |  | yes |  |  |  |
 | phar | [php.net](http://php.net/manual/en/book.phar.php) |  | yes | yes | yes | yes | yes | [ext-phar](ext-phar) |
