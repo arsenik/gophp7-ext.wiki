@@ -54,7 +54,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | pdo_odbc | [php.net](http://php.net/manual/en/ref.pdo-odbc.php) |  |  |  | yes |  |  |  |
 | pdo_pgsql | [php.net](http://php.net/manual/en/ref.pdo-pgsql.php) | yes | yes | yes | yes | yes | yes | |
 | pdo_sqlite | [php.net](http://php.net/manual/en/ref.pdo-sqlite.php) |  | yes | yes | yes | yes | yes | [ext-pdo_sqlite](ext-pdo_sqlite) |
-| pgsql | [php.net](http://php.net/manual/en/ref.pgsql.php) |  |  |  | yes |  |  |  |
+| pgsql | [php.net](http://php.net/manual/en/ref.pgsql.php) |  | yes | yes | yes | yes |  | [ext-pgsql](ext-pgsql) |
 | phar | [php.net](http://php.net/manual/en/book.phar.php) |  | yes | yes | yes | yes | yes | [ext-phar](ext-phar) |
 | posix | [php.net](http://php.net/manual/en/book.posix.php) |  | yes | yes | yes | yes | yes | [ext-posix](ext-posix) |
 | pspell | [php.net](http://php.net/manual/en/book.pspell.php) |  | yes | yes | yes | yes | yes | [ext-pspell](ext-pspell) |
