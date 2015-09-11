@@ -168,7 +168,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | memprof | [pecl.php.net](https://pecl.php.net/package/memprof) |  |  |  |  |  |  |  |
 | ming | [pecl.php.net](https://pecl.php.net/package/ming) |  |  |  |  |  |  |  |
 | mnogosearch | [pecl.php.net](https://pecl.php.net/package/mnogosearch) |  |  |  |  |  |  |  |
-| mogilefs | [pecl.php.net](https://pecl.php.net/package/mogilefs) |  |  |  |  |  |  |  |
+| mogilefs | [pecl.php.net](https://pecl.php.net/package/mogilefs) |  |  |  |  |  |  | [PR](https://github.com/lstrojny/pecl-mogilefs/pull/17) |
 | mosquitto | [pecl.php.net](https://pecl.php.net/package/Mosquitto) |  |  |  |  |  |  |  |
 | msgpack | [pecl.php.net](https://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | yes | [php7 branch](https://github.com/msgpack/msgpack-php/tree/php7)  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
