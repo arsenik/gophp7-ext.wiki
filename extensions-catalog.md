@@ -196,7 +196,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | python | [pecl.php.net](https://pecl.php.net/package/python) |  |  |  |  |  |  |  |
 | quickhash | [pecl.php.net](https://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
 | [[raphf|ext-raphf]] | [pecl.php.net](https://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
-| redis | [pecl.php.net](https://pecl.php.net/package/redis) | yes | yes | yes | yes | yes | yes  | [PR](https://github.com/phpredis/phpredis/pull/654) |
+| redis | [pecl.php.net](https://pecl.php.net/package/redis) | yes | yes | yes | yes | yes | yes  | [Branch](https://github.com/phpredis/phpredis/tree/php7) |
 | riak | [pecl.php.net](https://pecl.php.net/package/riak) |  |  |  |  |  |  |  |
 | rrd | [pecl.php.net](https://pecl.php.net/package/rrd) |  |  |  |  |  |  |  |
 | rsync | [pecl.php.net](https://pecl.php.net/package/rsync) |  |  |  |  |  |  |  |
