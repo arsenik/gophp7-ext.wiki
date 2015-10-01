@@ -172,7 +172,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mosquitto | [pecl.php.net](https://pecl.php.net/package/Mosquitto) |  |  |  |  |  |  |  |
 | msgpack | [pecl.php.net](https://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | yes | [php7 branch](https://github.com/msgpack/msgpack-php/tree/php7)  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
-| myslqnd_ms | [pecl.php.net](http://pecl.php.net/package/mysqlnd_ms) |  |  |  |  |  |  |  |
+| myslqnd_ms | [pecl.php.net](http://pecl.php.net/package/mysqlnd_ms) |  |  |  |  |  |  | [bug](https://bugs.php.net/bug.php?id=70371) |
 | mysqlnd_uh | [pecl.php.net](https://pecl.php.net/package/mysqlnd_uh) |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](https://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
 | newt | [pecl.php.net](https://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
