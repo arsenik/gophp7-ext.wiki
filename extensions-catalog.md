@@ -172,6 +172,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mosquitto | [pecl.php.net](https://pecl.php.net/package/Mosquitto) |  |  |  |  |  |  |  |
 | msgpack | [pecl.php.net](https://pecl.php.net/package/msgpack) |  | no | yes | yes | yes | yes | [php7 branch](https://github.com/msgpack/msgpack-php/tree/php7)  |
 | mysql | [php.net](http://php.net/manual/en/book.mysql.php) |  | yes | yes | yes | yes | yes | [ext-mysql](ext-mysql) |
+| myslqnd_ms | [pecl.php.net](http://pecl.php.net/package/mysqlnd_ms) |  |  |  |  |  |  |  |
 | mysqlnd_uh | [pecl.php.net](https://pecl.php.net/package/mysqlnd_uh) |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](https://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
 | newt | [pecl.php.net](https://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
@@ -303,6 +304,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
 | stardict | [code.google.com](https://code.google.com/p/php-stardict/) | no| no | no | no |  |  | https://github.com/thestanislav/php-stardict should compile against php5 |
 | stemmer | [code.google.com](https://code.google.com/p/php-stemmer/) | no |  |  | no | no | no | [PHP7-compatible fork](https://github.com/jbboehr/php-stemmer) |
+| suhosin | [github.com](https://github.com/stefanesser/suhosin/) |  |  |  |  |  |  |  |
 | vld | [github.com](https://github.com/derickr/vld) | yes | yes | yes | yes | yes | yes | |
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
 | usb | [github.com](https://github.com/oasynnoum/phpmake_usb) |  |  |  |  |  |  |  |
@@ -311,3 +313,4 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
 | yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes |  | yes | yes |  |  |  |
+| zopfli | [github.com](https://github.com/kjdev/php-ext-zopfli) | |  | | |  |  |  |
