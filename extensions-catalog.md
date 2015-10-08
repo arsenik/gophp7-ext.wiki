@@ -284,7 +284,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | lpsolve | [sourceforge.net](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | no |  |  |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
 | midgard2 | [midgard-project.org](http://midgard-project.org/midgard2/#midgard2-php5) |  |  |  |  |  |  |  |
-| mongo | [github.com](https://github.com/mongodb/mongodb-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
+| mongo | [github.com](https://github.com/mongodb/mongo-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
 | mustache | [github.com](https://github.com/jbboehr/php-mustache) | yes | yes |  | yes | yes |  | In php7 branch, [PR #11](https://github.com/jbboehr/php-mustache/pull/11) | 
 | newrelic | [newrelic.com](https://newrelic.com/) |  |  |  |  |  |  | closed source |
 | oath | [github.com](https://github.com/rbakels/oath-php) |  | yes | yes | yes | yes | yes | 
