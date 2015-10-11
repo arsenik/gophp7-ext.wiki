@@ -239,7 +239,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | uploadprogress | [pecl.php.net](https://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
 | uri_template | [pecl.php.net](https://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
 | uuid | [pecl.php.net](https://pecl.php.net/package/uuid) | yes | yes | yes | yes | yes | yes | Version 1.0.4 |
-| v8js | [pecl.php.net](https://pecl.php.net/package/v8js) |  |  |  |  |  |  |  |
+| v8js | [pecl.php.net](https://pecl.php.net/package/v8js) | yes | yes | yes | yes | yes | tentative yes | use [php7 branch](https://github.com/phpv8/v8js/tree/php7) |
 | Valkyrie | [pecl.php.net](https://pecl.php.net/package/Valkyrie) |  |  |  |  |  |  |  |
 | vpopmail | [pecl.php.net](https://pecl.php.net/package/vpopmail) |  |  |  |  |  |  |  |
 | Weakref | [pecl.php.net](https://github.com/ppadron/php-augeas/wikittp://pecl.php.net/package/Weakref) |  |  |  |  |  |  |  |
