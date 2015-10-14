@@ -308,7 +308,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | vld | [github.com](https://github.com/derickr/vld) | yes | yes | yes | yes | yes | yes | |
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
 | usb | [github.com](https://github.com/oasynnoum/phpmake_usb) |  |  |  |  |  |  |  |
-| wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes |  |  | UTF-8 filename support for PHP >=5.4 on Windows |
+| wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes | yes | yes | UTF-8 filename support for PHP >=5.4 on Windows. [Tests pass on PHP7](https://github.com/kenjiuno/php-wfio/commit/e25a3b589f69ce670a05c3f072fbe7d19f9005e0) |
 | voltdb | [github.com](https://github.com/VoltDB/voltdb-client-php) |  |  |  |  |  |  |  |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | not yet |  | It's going to take me (@derickr) quite some time! |
