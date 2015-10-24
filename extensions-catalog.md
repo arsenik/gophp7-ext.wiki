@@ -291,6 +291,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | oboe | [appneta.com](https://docs.appneta.com/configuring-php-instrumentation) |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](https://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
+| phptrace | [github.com](https://github.com/Qihoo360/phptrace)  |  |  |  | yes |  |  |  |
 | phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  |  |
 | phongo | [github.com](https://github.com/10gen-labs/mongo-php-driver-prototype) |  |  |  |  |  |  |  |
 | pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, Github [#184](https://github.com/silexphp/Pimple/issues/184) |
