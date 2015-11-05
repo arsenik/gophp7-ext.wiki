@@ -71,7 +71,6 @@ This page holds everything we know about every extension we know about.  Instruc
 | spl | [php.net](http://php.net/manual/en/book.spl.php) |  | yes | yes | yes | yes | yes |  |
 | sqlite3 | [php.net](http://php.net/manual/en/book.sqlite3.php) |  | yes | yes | yes | yes | yes |  |
 | standard |  | yes | yes | yes | yes | yes | yes |  |
-| sync | [pecl.php.net](https://pecl.php.net/package/sync) |  | yes | yes | yes |  |  |  |
 | sysvmsg |  | yes | yes | yes | yes | yes | yes |  |
 | sysvsem |  | yes | yes | yes | yes | yes | yes | [ext-sysvsem](ext-sysvsem) |
 | sysvshm |  | yes | yes | yes | yes | yes | yes | [ext-sysvshm](ext-sysvshm) |
@@ -223,6 +222,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | svn | [pecl.php.net](https://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
 | swish | [pecl.php.net](https://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
 | swoole | [pecl.php.net](https://pecl.php.net/package/swoole) |  |  |  |  |  |  |  |
+| sync | [pecl.php.net](https://pecl.php.net/package/sync) |  | yes | yes | yes |  |  |  |
 | taint | [pecl.php.net](https://pecl.php.net/package/taint) |  |  |  |  |  |  |  |
 | TCLink | [pecl.php.net](https://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
 | termbox | [pecl.php.net](https://pecl.php.net/package/termbox) | yes | yes |  | yes | yes | yes | in git/master |
