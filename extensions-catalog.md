@@ -282,6 +282,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | httpparser | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
 | httprequest | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
 | incpath | [github.com](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
+| phpkafka | [github.com](https://github.com/EVODelavega/phpkafka) | yes |  |  | yes |  |  |  |
 | lpsolve | [sourceforge.net](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | yes | yes | https://github.com/myfarms/php_lp_solve |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
 | midgard2 | [midgard-project.org](http://midgard-project.org/midgard2/#midgard2-php5) |  |  |  |  |  |  |  |
