@@ -278,6 +278,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | excel | [github.com](https://github.com/iliaal/php_excel) |  | yes | yes | yes | yes |  | branch for PHP7 exists but not compatible with master |
 | git2 | [github.com](https://github.com/libgit2/php-git) |  |  |  |  |  |  |  |
 | gorilla | [github.com](https://github.com/oasynnoum/phpmake_serialport) |  |  |  |  |  |  |  |
+| gmagick | [github.com](https://github.com/wcgallego/pecl-gmagick) |  |  |  |  |  |  |  |
 | handlebars | [github.com](https://github.com/jbboehr/php-handlebars) | yes | yes | no | yes | yes | yes |  |
 | httpparser | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
 | httprequest | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
