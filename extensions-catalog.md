@@ -134,7 +134,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | gearman | [pecl.php.net](https://pecl.php.net/package/gearman) | yes | limited | yes | no | yes | no | [Opening a PR](https://github.com/wcgallego/pecl-gearman) |
 | gender | [pecl.php.net](https://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
 | geoip | [php.net](http://php.net/manual/en/book.geoip.php) |  | yes | yes | yes | yes | yes |  |
-| gmagick | [php.net](http://php.net/manual/en/book.gmagick.php) |  |  | yes | ? | no |  | [bugreport](https://bugs.php.net/bug.php?id=70049)
+| gmagick | [php.net](http://php.net/manual/en/book.gmagick.php) |  |  | yes | ? | no |  | [bugreport](https://bugs.php.net/bug.php?id=70049) [new git repo](https://github.com/wcgallego/pecl-gmagick)
 | gnupg | [pecl.php.net](https://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
 | graphdat | [pecl.php.net](https://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
 | haru | [pecl.php.net](https://pecl.php.net/package/haru) |  |  |  | yes |  |  |  |
@@ -278,7 +278,6 @@ This page holds everything we know about every extension we know about.  Instruc
 | excel | [github.com](https://github.com/iliaal/php_excel) |  | yes | yes | yes | yes |  | branch for PHP7 exists but not compatible with master |
 | git2 | [github.com](https://github.com/libgit2/php-git) |  |  |  |  |  |  |  |
 | gorilla | [github.com](https://github.com/oasynnoum/phpmake_serialport) |  |  |  |  |  |  |  |
-| gmagick | [github.com](https://github.com/wcgallego/pecl-gmagick) |  |  |  |  |  |  |  |
 | handlebars | [github.com](https://github.com/jbboehr/php-handlebars) | yes | yes | no | yes | yes | yes |  |
 | httpparser | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
 | httprequest | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
