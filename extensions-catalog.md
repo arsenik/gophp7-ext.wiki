@@ -134,7 +134,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | gearman | [pecl.php.net](https://pecl.php.net/package/gearman) | yes | limited | yes | no | yes | no | [Opening a PR](https://github.com/wcgallego/pecl-gearman) |
 | gender | [pecl.php.net](https://pecl.php.net/package/gender) |  |  |  |  |  |  |  |
 | geoip | [php.net](http://php.net/manual/en/book.geoip.php) |  | yes | yes | yes | yes | yes |  |
-| gmagick | [php.net](http://php.net/manual/en/book.gmagick.php) |  |  | yes | ? | no |  | [bugreport](https://bugs.php.net/bug.php?id=70049) [new git repo](https://github.com/wcgallego/pecl-gmagick)
+| gmagick | [php.net](http://php.net/manual/en/book.gmagick.php) | yes | yes | yes | no | yes | yes | [bugreport](https://bugs.php.net/bug.php?id=70049) [forked repo from vitoc](https://github.com/wcgallego/gmagick)
 | gnupg | [pecl.php.net](https://pecl.php.net/package/gnupg) |  |  |  |  |  |  |  |
 | graphdat | [pecl.php.net](https://pecl.php.net/package/graphdat) |  |  |  |  |  |  |  |
 | haru | [pecl.php.net](https://pecl.php.net/package/haru) |  |  |  | yes |  |  |  |
