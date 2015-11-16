@@ -176,7 +176,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mysqlnd_uh | [pecl.php.net](https://pecl.php.net/package/mysqlnd_uh) |  |  |  |  |  |  |  |
 | ncurses | [pecl.php.net](https://pecl.php.net/package/ncurses) |  |  |  |  |  |  |  |
 | newt | [pecl.php.net](https://pecl.php.net/package/newt) |  |  |  |  |  |  |  |
-| oauth | [pecl.php.net](https://pecl.php.net/package/oauth) |  |  |  |  | no |  | Use phpng branch |
+| oauth | [pecl.php.net](https://pecl.php.net/package/oauth) |  |  |  |  | no |  | [php7 branch](/Sean-Der/pecl-web_services-oauth/tree/php7) |
 | oggvorbis | [pecl.php.net](https://pecl.php.net/package/oggvorbis) |  |  |  |  |  |  |  |
 | openal | [pecl.php.net](https://pecl.php.net/package/openal) |  |  |  |  |  |  |  |
 | opengl | [pecl.php.net](https://pecl.php.net/package/opengl) |  |  |  |  |  |  |  |
