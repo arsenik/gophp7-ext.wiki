@@ -94,7 +94,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | amqp  | [pecl.php.net](https://pecl.php.net/package/amqp), [github.com](https://github.com/pdezwart/php-amqp) | yes | yes |  | yes |yes| |  |
 | aop | [pecl.php.net](https://pecl.php.net/package/AOP) |  |  |  |  |  |  |  |
 | apc | [pecl.php.net](https://pecl.php.net/package/APC) |  |  |  |  |  |  |  |
-| apcu | [pecl.php.net](https://pecl.php.net/package/APCu), [github.com](https://github.com/krakjoe/apcu) | begrudging | yes | yes | yes | yes | tentative yes | use seven branch | 
+| apcu | [pecl.php.net](https://pecl.php.net/package/APCu), [github.com](https://github.com/krakjoe/apcu) | begrudging | yes | yes | yes | yes | tentative yes | use master branch | 
 | [[apfd|ext-apfd]] | [pecl.php.net](https://pecl.php.net/package/apfd) | yes |  | [yes](http://devel-m6w6.rhcloud.com/mdref/apfd) |  |  |  | inactive? |
 | [[augeas|ext-augeas]] | [homepage](http://augeas.net/), [pecl.php.net](http://pecls.php.net/package/augeas) | yes | yes | [homepage](http://augeas.net/docs/index.html), [github](https://github.com/ppadron/php-augeas/wiki) | unverified |  |  |  |
 | ~~automap~~ |  |  |  |  |  |  |  | Now included in `ext/phk` |
@@ -190,7 +190,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[phk|ext-phk]] | [pecl.php.net](https://pecl.php.net/package/phk) | yes | yes | yes | yes | not yet |  |  |
 | php_xcb | [pecl.php.net](https://pecl.php.net/package/php_xcb) |  |  |  |  |  |  |  |
 | POP3 | [pecl.php.net](https://pecl.php.net/package/POP3) |  |  |  |  |  |  |  |
-| pthreads  | [pecl.php.net](https://pecl.php.net/package/pthreads) | yes | yes | yes | yes | yes | yes | Use the `seven` branch |
+| pthreads  | [pecl.php.net](https://pecl.php.net/package/pthreads) | yes | yes | yes | yes | yes | yes | Use the master branch |
 | pq | [pecl.php.net](https://pecl.php.net/package/pq)  |  |  |  |  |  |  |  |
 | [[propro|ext-propro]] | [pecl.php.net](https://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | protocolbuffers | [pecl.php.net](https://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
@@ -236,7 +236,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | udis86 | [pecl.php.net](https://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
 | ~~unicode~~ | [pecl.php.net](https://pecl.php.net/package/unicode) |  |  |  |  |  |  | No updated for 7 years. No releases *ever* |
 | unicodestring | [pecl.php.net](https://pecl.php.net/package/unicodestring) |  |  |  |  |  |  |  |
-| uopz | [pecl.php.net](https://pecl.php.net/package/uopz) | yes | yes | yes | yes | yes | no | WIP, use `seven` branch |
+| uopz | [pecl.php.net](https://pecl.php.net/package/uopz) | yes | yes | yes | yes | yes | no | WIP, use `master` branch |
 | uploadprogress | [pecl.php.net](https://pecl.php.net/package/uploadprogress) |  | no | no | yes | no | no | Last updated in 2011 |
 | uri_template | [pecl.php.net](https://pecl.php.net/package/uri_template) |  |  |  |  |  |  |  |
 | uuid | [pecl.php.net](https://pecl.php.net/package/uuid) | yes | yes | yes | yes | yes | yes | Version 1.0.4 |
