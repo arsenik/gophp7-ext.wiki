@@ -91,7 +91,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | [[amfext|ext-amfext]] | [pecl.php.net](https://pecl.php.net/package/amfext) | yes |  |  |  |  |  | inactive? |
-| amqp  | [pecl.php.net](https://pecl.php.net/package/amqp), [github.com](https://github.com/pdezwart/php-amqp) | yes | yes |  | yes |yes| |  |
+| amqp  | [pecl.php.net](https://pecl.php.net/package/amqp), [github.com](https://github.com/pdezwart/php-amqp) | yes | yes |  | yes |yes| | nov2015 refactored to 1.7.0 with php7 support |
 | aop | [pecl.php.net](https://pecl.php.net/package/AOP) |  |  |  |  |  |  |  |
 | apc | [pecl.php.net](https://pecl.php.net/package/APC) |  |  |  |  |  |  |  |
 | apcu | [pecl.php.net](https://pecl.php.net/package/APCu), [github.com](https://github.com/krakjoe/apcu) | begrudging | yes | yes | yes | yes | tentative yes | use master branch | 
