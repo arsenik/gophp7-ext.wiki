@@ -41,7 +41,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | mysqlnd | [php.net](http://php.net/manual/en/book.mysqlnd.php) |  | yes | yes | yes | yes | yes |  |
 | oci8 | [php.net](http://php.net/manual/en/book.oci8.php) |  yes | yes | yes | yes | yes |  | Oracle OCI8. Most tests pass on PHP 7 |
 | oci8_11g | [php.net](http://php.net/manual/en/book.oci8.php) |  |  |  | yes |  |  | Oracle OCI8 - used with Oracle 11gR2 Instant Client on Windows |
-| odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes |  |  |  |
+| odbc | [php.net](http://php.net/manual/en/book.uodbc.php) |  |  |  | yes | yes |  | ODBC support is built in, so no dll is needed for it. | 
 | opcache | [php.net](htthttp://devel-m6w6.rhcloud.com/mdref/apfdp://php.net/manual/en/book.opcache.php) |  | yes | yes | yes | yes | yes | [ext-opcache](ext-opcache) |
 | openssl | [php.net](http://php.net/manual/en/book.openssl.php) |  | yes | yes | yes | yes | no | [ext-openssl](ext-openssl) |
 | pcntl | [php.net](http://php.net/manual/en/book.pcntl.php) |  | yes | yes | yes | yes | yes | [ext-pcntl](ext-pcntl) |
