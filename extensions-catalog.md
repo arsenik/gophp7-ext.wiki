@@ -196,6 +196,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | protocolbuffers | [pecl.php.net](https://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
 | python | [pecl.php.net](https://pecl.php.net/package/python) |  |  |  |  |  |  |  |
 | quickhash | [pecl.php.net](https://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
+| rar | [pecl.php.net](https://pecl.php.net/package/rar) | | yes | yes | yes | | | Inactive? Last activity in 2003 |
 | [[raphf|ext-raphf]] | [pecl.php.net](https://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | redis | [pecl.php.net](https://pecl.php.net/package/redis) | yes | yes | yes | yes | yes | yes  | [Branch](https://github.com/phpredis/phpredis/tree/php7) |
 | riak | [pecl.php.net](https://pecl.php.net/package/riak) |  |  |  |  |  |  |  |
