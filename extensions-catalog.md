@@ -297,7 +297,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | phptrace | [github.com](https://github.com/Qihoo360/phptrace)  |  |  |  | yes |  |  |  |
 | phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  |  |
 | phongo | [github.com](https://github.com/10gen-labs/mongo-php-driver-prototype) |  |  |  |  |  |  |  |
-| pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, Github [#184](https://github.com/silexphp/Pimple/issues/184) |
+| pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, [PR](https://github.com/silexphp/Pimple/pull/187) |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
 | protobuf | [github.com](https://github.com/allegro/php-protobuf) |  |  |  |  |  |  |  |
 | pssh | [github.com](https://github.com/badoo/pssh_extension) |  |  |  |  |  |  |  |
