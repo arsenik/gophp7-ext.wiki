@@ -209,7 +209,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | SeasLog | [pecl.php.net](https://pecl.php.net/package/SeasLog) |  |  |  |  |  |  |  |
 | selinux | [pecl.php.net](https://pecl.php.net/package/selinux) | yes | not enough | no | Yes | Yes | Yes | version 0.4.1 |
 | shape | [pecl.php.net](https://pecl.php.net/package/shape) |  |  |  |  |  |  |  |
-| solr | [pecl.php.net](https://pecl.php.net/package/solr) |  yes | yes | yes | yes | not yet |  |  |
+| solr | [pecl.php.net](https://pecl.php.net/package/solr) |  yes | yes | yes | yes | in progress |  |  |
 | sphinx | [pecl.php.net](https://pecl.php.net/package/sphinx) |  |  |  |  |  |  |  |
 | spidermonkey | [pecl.php.net](https://pecl.php.net/package/spidermonkey) |  |  |  |  |  |  |  |
 | ~~SPL~~ | [pecl.php.net](https://pecl.php.net/package/SPL) |  |  |  |  |  |  | No releases or commits *ever* |
