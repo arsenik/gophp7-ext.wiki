@@ -309,6 +309,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | stardict | [code.google.com](https://code.google.com/p/php-stardict/) | no| no | no | no |  |  | https://github.com/thestanislav/php-stardict should compile against php5 |
 | stemmer | [code.google.com](https://code.google.com/p/php-stemmer/) | no |  |  | no | no | no | [PHP7-compatible fork](https://github.com/jbboehr/php-stemmer) |
 | suhosin | [github.com](https://github.com/stefanesser/suhosin/) |  |  |  |  |  |  |  |
+| twig | [twig.sensiolabs.org](http://twig.sensiolabs.org/) | yes  |  | no  | yes  |  no |  |  |
 | vld | [github.com](https://github.com/derickr/vld) | yes | yes | yes | yes | yes | yes | |
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
 | usb | [github.com](https://github.com/oasynnoum/phpmake_usb) |  |  |  |  |  |  |  |
