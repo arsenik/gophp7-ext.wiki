@@ -274,7 +274,7 @@ This page holds everything we know about every extension we know about.  Instruc
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | aerospike | [aerospike.com](http://www.aerospike.com/docs/client/php/install/) |  |  |  |  |  |  |  |
 | blast | [php4u.co.uk](https://php4u.co.uk/blast-search-lucene-magento-extension/) |  |  |  |  |  |  |  |
-| blitz | [alexeyrybak.com](http://alexeyrybak.com/blitz/blitz_en.html) |  |  |  |  |  |  |  |
+| blitz | [alexeyrybak.com](http://alexeyrybak.com/blitz/blitz_en.html), [github.com](https://github.com/alexeyrybak/blitz) |  | yes |  | yes | yes |  | In [php7](https://github.com/alexeyrybak/blitz/tree/php7) branch |
 | clamav | [sourceforge.net](http://sourceforge.net/projects/php-clamav/) |  |  |  |  |  |  |  |
 | excel | [github.com](https://github.com/iliaal/php_excel) |  | yes | yes | yes | yes |  | branch for PHP7 exists but not compatible with master |
 | git2 | [github.com](https://github.com/libgit2/php-git) |  |  |  |  |  |  |  |
