@@ -295,7 +295,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](https://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
 | phptrace | [github.com](https://github.com/Qihoo360/phptrace)  |  |  |  | yes |  |  |  |
-| phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  |  |
+| phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  | [PR](https://github.com/nrk/phpiredis/pull/39) |
 | phongo | [github.com](https://github.com/10gen-labs/mongo-php-driver-prototype) |  |  |  |  |  |  |  |
 | pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, [PR](https://github.com/silexphp/Pimple/pull/187) |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
