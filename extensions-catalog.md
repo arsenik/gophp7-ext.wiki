@@ -319,4 +319,4 @@ This page holds everything we know about every extension we know about.  Instruc
 | xapian | [xapian.org](http://xapian.org/docs/bindings/php/) | no | no | yes | yes |  |  |  |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | yes |  | Use Xdebug 2.4.0beta1 |
 | yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes |  | yes | yes |  |  |  |
-| zopfli | [github.com](https://github.com/kjdev/php-ext-zopfli) | |  | | |  |  | [PR](https://github.com/kjdev/php-ext-zopfli/pull/4) |
+| zopfli | [github.com](https://github.com/kjdev/php-ext-zopfli) | | yes | yes | yes | yes | yes | In master branch |
