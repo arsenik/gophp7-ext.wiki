@@ -283,7 +283,6 @@ This page holds everything we know about every extension we know about.  Instruc
 | httpparser | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
 | httprequest | [github.com](https://github.com/dhotson/httpparser-php) |  |  |  |  |  |  |  |
 | incpath | [github.com](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
-| phpkafka | [github.com](https://github.com/EVODelavega/phpkafka) | yes |  |  | yes |  |  |  |
 | lpsolve | [sourceforge.net](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | yes | yes | https://github.com/myfarms/php_lp_solve |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
 | midgard2 | [midgard-project.org](http://midgard-project.org/midgard2/#midgard2-php5) |  |  |  |  |  |  |  |
@@ -294,9 +293,11 @@ This page holds everything we know about every extension we know about.  Instruc
 | oboe | [appneta.com](https://docs.appneta.com/configuring-php-instrumentation) |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](https://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
-| phptrace | [github.com](https://github.com/Qihoo360/phptrace)  |  |  |  | yes |  |  |  |
-| phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  | [PR](https://github.com/nrk/phpiredis/pull/39) |
 | phongo | [github.com](https://github.com/10gen-labs/mongo-php-driver-prototype) |  |  |  |  |  |  |  |
+| php-rdkafka | [pecl.php.net](https://pecl.php.net/package/rdkafka), [github.com](https://github.com/arnaud-lb/php-rdkafka) | yes | yes | yes | yes | yes | yes | use [php7](https://github.com/arnaud-lb/php-rdkafka/tree/php7) branch |
+| phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  | [PR](https://github.com/nrk/phpiredis/pull/39) |
+| phpkafka | [github.com](https://github.com/EVODelavega/phpkafka) | yes |  |  | yes |  |  |  |
+| phptrace | [github.com](https://github.com/Qihoo360/phptrace)  |  |  |  | yes |  |  |  |
 | pimple | [github.com](https://github.com/silexphp/Pimple) |  |  |  | yes | no | no | In [ext/pimple](https://github.com/silexphp/Pimple/tree/master/ext/pimple) directory, [PR](https://github.com/silexphp/Pimple/pull/187) |
 | proonga | [github.com](https://github.com/Yujiro3/proonga) | yes |  |  | yes |  |  |  |
 | protobuf | [github.com](https://github.com/allegro/php-protobuf) |  |  |  |  |  |  |  |
