@@ -264,7 +264,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | zend-opcache | [pecl.php.net](https://pecl.php.net/package/ZendOpcache) |  |  |  |  |  |  |  |
 | zlib_filter | [pecl.php.net](https://pecl.php.net/package/zlib_filter) |  |  |  |  |  |  |  |
 | zmq | [pecl.php.net](https://pecl.php.net/package/zmq), [github.com](https://github.com/mkoppanen/php-zmq) |  |  |  | yes |  |  |  |
-| zookeeper | [pecl.php.net](https://pecl.php.net/package/zookeeper) |  |  |  |  |  |  |  |
+| zookeeper | [pecl.php.net](https://pecl.php.net/package/zookeeper), [github.com](https://github.com/andreiz/php-zookeeper) |  |  |  |  |  |  | [PR](https://github.com/andreiz/php-zookeeper/pull/68) |
 
 # Pecl Extensions from other places
 
