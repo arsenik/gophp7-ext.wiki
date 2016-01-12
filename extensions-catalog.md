@@ -319,5 +319,5 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xapian | [xapian.org](http://xapian.org/docs/bindings/php/) | no | no | yes | yes |  |  |  |
 | xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | yes |  | Use Xdebug 2.4.0beta1 |
-| yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes |  | yes | yes |  |  |  |
+| yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes | yes | yes | yes | yes | yes | PHP7 works as of version 1.1.0 |
 | zopfli | [github.com](https://github.com/kjdev/php-ext-zopfli) | | yes | yes | yes | yes | yes | In master branch |
