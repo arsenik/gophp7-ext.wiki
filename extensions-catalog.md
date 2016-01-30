@@ -146,7 +146,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | hprose | [pecl.php.net](https://pecl.php.net/package/hprose) | yes | yes |  | yes | yes | yes |  |
 | igbinary | [pecl.php.net](https://pecl.php.net/package/igbinary) |  |  |  |  |  |  |  |
 | inclued | [pecl.php.net](https://pecl.php.net/package/inclued) |  |  |  |  |  |  |  |
-| inotify | [pecl.php.net](https://pecl.php.net/package/inotify) |  |  |  |  |  |  |  |
+| inotify | [pecl.php.net](https://pecl.php.net/package/inotify), [github](https://github.com/arnaud-lb/php-inotify) | yes | yes | yes | yes | yes | yes |  |
 | ~~intl~~ | [pecl.php.net](https://pecl.php.net/package/intl) |  |  |  |  |  |  | Superseded by `ext/intl` |
 | ~~json~~ | [pecl.php.net](https://pecl.php.net/package/json) |  |  |  |  |  |  | Superseded by `ext/json` |
 | jsonc | [pecl.php.net](https://pecl.php.net/package/jsonc) | Yes | Yes |  | Yes | No | No | No plan for update, Superseded by `ext/json` |
