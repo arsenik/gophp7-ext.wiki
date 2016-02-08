@@ -195,7 +195,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | [[propro|ext-propro]] | [pecl.php.net](https://pecl.php.net/package/propro) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | protocolbuffers | [pecl.php.net](https://pecl.php.net/package/protocolbuffers) |  |  |  |  |  |  |  |
 | python | [pecl.php.net](https://pecl.php.net/package/python) |  |  |  |  |  |  |  |
-| quickhash | [pecl.php.net](https://pecl.php.net/package/quickhash) |  |  |  | yes | yes |  | Tests fail in both PHP5 and PHP7 |
+| quickhash | [pecl.php.net](https://pecl.php.net/package/quickhash) | yes (@derickr) | yes | yes | yes | no | no | Tests fail in both PHP 5 and PHP 7 |
 | rar | [pecl.php.net](https://pecl.php.net/package/rar) | | yes | yes | yes | | | Inactive? Last activity in 2003 |
 | [[raphf|ext-raphf]] | [pecl.php.net](https://pecl.php.net/package/raphf) | yes | yes | yes | yes | yes |  | Use the `phpng` branch |
 | redis | [pecl.php.net](https://pecl.php.net/package/redis) | yes | yes | yes | yes | yes | yes  | [Branch](https://github.com/phpredis/phpredis/tree/php7) |
@@ -228,10 +228,10 @@ This page holds everything we know about every extension we know about.  Instruc
 | TCLink | [pecl.php.net](https://pecl.php.net/package/TCLink) |  |  |  |  |  |  |  |
 | termbox | [pecl.php.net](https://pecl.php.net/package/termbox) | yes | yes |  | yes | yes | yes | in git/master |
 | ~~tidy~~ | [pecl.php.net](https://pecl.php.net/package/tidy) |  |  |  |  |  |  | Superseded by `ext/tidy` |
-| timezonedb | [pecl.php.net](https://pecl.php.net/package/timezonedb) |  |  |  |  |  |  |  |
+| timezonedb | [pecl.php.net](https://pecl.php.net/package/timezonedb) | yes (@derickr) | yes | yes | yes | yes | yes |  |
 | tk | [pecl.php.net](https://pecl.php.net/package/tk) |  |  |  |  |  |  |  |
 | trader | [pecl.php.net](https://pecl.php.net/package/trader) |  |  |  |  |  |  |  |
-| translit | [pecl.php.net](https://pecl.php.net/package/translit) |  |  |  |  |  |  |  |
+| translit | [pecl.php.net](https://pecl.php.net/package/translit) | yes (@derickr) | yes | yes | yes | yes | yes | since 0.6.2 |
 | tvision | [pecl.php.net](https://pecl.php.net/package/tvision) |  |  |  |  |  |  |  |
 | txforward | [pecl.php.net](https://pecl.php.net/package/txforward) |  |  |  |  |  |  |  |
 | udis86 | [pecl.php.net](https://pecl.php.net/package/udis86) |  |  |  |  |  |  |  |
@@ -286,14 +286,14 @@ This page holds everything we know about every extension we know about.  Instruc
 | lpsolve | [sourceforge.net](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | yes | yes | https://github.com/myfarms/php_lp_solve |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
 | midgard2 | [midgard-project.org](http://midgard-project.org/midgard2/#midgard2-php5) |  |  |  |  |  |  |  |
-| mongo | [github.com](https://github.com/mongodb/mongo-php-driver) | yes | yes | | yes | no | no | A new driver for PHP 5/PHP 7/HHVM is being written: [blogpost](http://www.mongodb.com/blog/post/call-feedback-new-php-and-hhvm-drivers) |
+| mongo | [github.com](https://github.com/mongodb/mongo-php-driver-legacy) | yes | yes | yes | yes | no | no | Superseeded by [ext/mongodb](http://pecl.php.net/mongodb) | |
+| mongodb | [github.com](https://github.com/mongodb/mongo-php-driver) | yes | yes | yes | yes | yes | yes | A new driver for PHP 5/PHP 7/HHVM has being written: [blogpost](https://derickrethans.nl/new-drivers-part2.html) |
 | mustache | [github.com](https://github.com/jbboehr/php-mustache) | yes | yes |  | yes | yes |  | >= v0.6.1 | 
 | newrelic | [newrelic.com](https://newrelic.com/) |  |  |  |  |  |  | closed source |
 | oath | [github.com](https://github.com/rbakels/oath-php) |  | yes | yes | yes | yes | yes | 
 | oboe | [appneta.com](https://docs.appneta.com/configuring-php-instrumentation) |  |  |  |  |  |  |  |
 | pharext | [github.com](https://github.com/m6w6/pharext) | yes |  |  | yes |  |  |  |
 | phalcon | [phalconphp.com](https://phalconphp.com/) |  |  |  | yes | no | no | Github [#10378](https://github.com/phalcon/cphalcon/issues/10378) |
-| phongo | [github.com](https://github.com/10gen-labs/mongo-php-driver-prototype) |  |  |  |  |  |  |  |
 | php-rdkafka | [pecl.php.net](https://pecl.php.net/package/rdkafka), [github.com](https://github.com/arnaud-lb/php-rdkafka) | yes | yes | yes | yes | yes | yes | use [php7](https://github.com/arnaud-lb/php-rdkafka/tree/php7) branch |
 | phpiredis | [github.com](https://github.com/nrk/phpiredis) |  |  |  |  |  |  | [PR](https://github.com/nrk/phpiredis/pull/39) |
 | phpkafka | [github.com](https://github.com/EVODelavega/phpkafka) | yes |  |  | yes |  |  |  |
@@ -308,16 +308,16 @@ This page holds everything we know about every extension we know about.  Instruc
 | snappy | [github.com](https://github.com/kjdev/php-ext-snappy) | yes | yes | yes | yes | yes | yes | [PR](https://github.com/kjdev/php-ext-snappy/pull/2) |
 | sqlsrv | [github.com](https://github.com/azure/msphpsql) | yes |  | yes | yes |  |  | Windows only |
 | stardict | [code.google.com](https://code.google.com/p/php-stardict/) | no| no | no | no |  |  | https://github.com/thestanislav/php-stardict should compile against php5 |
-| stemmer | [code.google.com](https://code.google.com/p/php-stemmer/) | no |  |  | no | no | no | [PHP7-compatible fork](https://github.com/jbboehr/php-stemmer) |
+| stemmer | [code.google.com](https://code.google.com/p/php-stemmer/) | no |  |  | no | no | no | [PHP 7-compatible fork](https://github.com/jbboehr/php-stemmer) |
 | suhosin | [github.com](https://github.com/stefanesser/suhosin/) |  |  |  |  |  |  |  |
 | twig | [twig.sensiolabs.org](http://twig.sensiolabs.org/) | yes  |  | no  | yes  |  no |  |  |
-| vld | [github.com](https://github.com/derickr/vld) | yes | yes | yes | yes | yes | yes | |
+| vld | [github.com](https://github.com/derickr/vld) | yes | yes | yes | yes | yes | yes ||
 | uprofiler| [github](https://github.com/FriendsOfPHP/uprofiler) | yes |  |  |  |  |  |  |
 | usb | [github.com](https://github.com/oasynnoum/phpmake_usb) |  |  |  |  |  |  |  |
-| wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes | yes | yes | UTF-8 filename support for PHP >=5.4 on Windows. [Tests pass on PHP7](https://github.com/kenjiuno/php-wfio/commit/e25a3b589f69ce670a05c3f072fbe7d19f9005e0) |
+| wfio | [github.com](https://github.com/kenjiuno/php-wfio) | yes | yes | yes | yes | yes | yes | UTF-8 filename support for PHP >= 5.4 on Windows. [Tests pass on PHP7](https://github.com/kenjiuno/php-wfio/commit/e25a3b589f69ce670a05c3f072fbe7d19f9005e0) |
 | voltdb | [github.com](https://github.com/VoltDB/voltdb-client-php) |  |  |  |  |  |  |  |
 | [[wso2|ext-wso2]] | [official github](https://github.com/wso2/wsf), [most recent fork](https://github.com/gillesgagniard/wso2-wsf-cpp-gg), [homepage](http://wso2.com/products/web-services-framework/php/) | no | no | [[yes (see details)|ext-wso2]] | unverified |  |  | Abandoned? |
 | xapian | [xapian.org](http://xapian.org/docs/bindings/php/) | no | no | yes | yes |  |  |  |
-| xdebug | [xdebug.org](http://xdebug.org/) | yes | yes | yes | yes | yes |  | Use Xdebug 2.4.0beta1 |
-| yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes | yes | yes | yes | yes | yes | PHP7 works as of version 1.1.0 |
+| xdebug | [xdebug.org](http://xdebug.org/) | yes (@derickr) | yes | yes | yes | yes | nearly | Use Xdebug 2.4.0RC4 |
+| yrmcds | [github.com](https://github.com/cybozu/php-yrmcds) | yes | yes | yes | yes | yes | yes | PHP 7 works as of version 1.1.0 |
 | zopfli | [github.com](https://github.com/kjdev/php-ext-zopfli) | | yes | yes | yes | yes | yes | In master branch |
