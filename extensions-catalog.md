@@ -219,7 +219,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | ssh2 | [pecl.php.net](https://pecl.php.net/package/ssh2) | No | Yes | No | Yes | Yes | No | e* leaks, needs more tests [php7 branch](https://github.com/Sean-Der/pecl-networking-ssh2/tree/php7) |
 | stats | [pecl.php.net](https://pecl.php.net/package/stats) | No | Yes | Yes | Yes | Yes | Yes | https://github.com/Sean-Der/pecl-math-stats/pull/1 |
 | stomp | [pecl.php.net](https://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
-| svm | [pecl.php.net](https://pecl.php.net/package/svm) |  |  |  |  |  |  |  |
+| svm | [pecl.php.net](https://pecl.php.net/package/svm) |  |  | yes | yes | no | no |  |
 | svn | [pecl.php.net](https://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
 | swish | [pecl.php.net](https://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
 | swoole | [pecl.php.net](https://pecl.php.net/package/swoole) |  |  |  |  |  |  |  |
