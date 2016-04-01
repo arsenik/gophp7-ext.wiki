@@ -218,7 +218,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | ssdeep | [pecl.php.net](https://pecl.php.net/package/ssdeep) | Yes | Yes | Yes | Yes | Yes  | Yes | in git |
 | ssh2 | [pecl.php.net](https://pecl.php.net/package/ssh2) | No | Yes | No | Yes | Yes | No | e* leaks, needs more tests [php7 branch](https://github.com/Sean-Der/pecl-networking-ssh2/tree/php7) |
 | stats | [pecl.php.net](https://pecl.php.net/package/stats) | No | Yes | Yes | Yes | Yes | Yes | https://github.com/Sean-Der/pecl-math-stats/pull/1 |
-| stomp | [pecl.php.net](https://pecl.php.net/package/stomp) | yes | yes | yes | yes | no |  |  |
+| stomp | [pecl.php.net](https://pecl.php.net/package/stomp) | yes | yes | yes | yes | In progress | Some tests aren't currently passing. | There's a PHP7 compatibility commit [here](https://github.com/php/pecl-tools-stomp/commit/f2cf97412b97bdd79a108251671ca53f6757ac81) from [Bob Weinand](https://github.com/bwoebi) |
 | svm | [pecl.php.net](https://pecl.php.net/package/svm) |  |  | yes | yes | no | no |  |
 | svn | [pecl.php.net](https://pecl.php.net/package/svn) |  |  |  |  |  |  |  |
 | swish | [pecl.php.net](https://pecl.php.net/package/swish) |  |  |  |  |  |  |  |
