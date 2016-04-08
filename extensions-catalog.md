@@ -286,6 +286,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | incpath | [github.com](https://github.com/etsy/incpath/tree/php7) | yes |  |  | yes | yes |  |  |
 | lpsolve | [sourceforge.net](http://lpsolve.sourceforge.net/5.5/PHP.htm) | no | yes | yes | yes (with one small change) | yes | yes | https://github.com/myfarms/php_lp_solve |
 | maxminddb | [github.com](https://github.com/maxmind/MaxMind-DB-Reader-php) | yes | yes |  | yes | yes | yes | In [ext](https://github.com/maxmind/MaxMind-DB-Reader-php/tree/master/ext) directory
+| meminfo | [github.com](https://github.com/BitOne/php-meminfo) |  |  |  | yes | no | no |  |
 | midgard2 | [midgard-project.org](http://midgard-project.org/midgard2/#midgard2-php5) |  |  |  |  |  |  |  |
 | mongo | [github.com](https://github.com/mongodb/mongo-php-driver-legacy) | yes | yes | yes | yes | no | no | Superseeded by [ext/mongodb](http://pecl.php.net/mongodb) | |
 | mongodb | [github.com](https://github.com/mongodb/mongo-php-driver) | yes | yes | yes | yes | yes | yes | A new driver for PHP 5/PHP 7/HHVM has being written: [blogpost](https://derickrethans.nl/new-drivers-part2.html) |
