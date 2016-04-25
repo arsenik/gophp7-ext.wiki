@@ -273,7 +273,7 @@ This page holds everything we know about every extension we know about.  Instruc
 | Name | Homepage | Maintainers | Tests | Docs | Works on PHP5 | Works on PHP7 | Good on PHP 7 | Details |
 |----------------|-------|--------|--------|-----------|----------|---------|-------------------------------------------------------|---------|
 | aerospike | [aerospike.com](http://www.aerospike.com/docs/client/php/install/) |  |  |  |  |  |  |  |
-| apn | [github.com](https://github.com/adobkin/php-apn) |  | No | Yes |  | No | No |  |
+| apn | [github.com](https://github.com/adobkin/php-apn) |  | no | yes |  | no | no |  |
 | blackfire | [blackfire.io](https://blackfire.io/) |  |  |  | yes | yes | yes |  |
 | blast | [php4u.co.uk](https://php4u.co.uk/blast-search-lucene-magento-extension/) |  |  |  |  |  |  |  |
 | blitz | [alexeyrybak.com](http://alexeyrybak.com/blitz/blitz_en.html), [github.com](https://github.com/alexeyrybak/blitz) |  | yes |  | yes | yes |  | In [php7](https://github.com/alexeyrybak/blitz/tree/php7) branch |
