@@ -2,7 +2,7 @@
 
 ```
 $ sudo apt-get update
-$ sudo apt-get install libboost-all-dev gperf libevent-dev
+$ sudo apt-get install libboost-all-dev gperf libevent-dev uuid-dev
 $ cd ~/src
 $ wget https://launchpad.net/gearmand/1.2/1.1.12/+download/gearmand-1.1.12.tar.gz
 $ tar xzvf gearmand-1.1.12.tar.gz
